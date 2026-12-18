@@ -2,7 +2,7 @@
 
 > **11 个大模型 × 90 分钟闭卷写 Python Bot × 4 类地图 × 3,120 局六边形中世纪 RTS 对决**
 >
-> 本仓库完整开源《史诗 AI 战争模拟器》第一期（EP1 · Lite）的**确定性对战引擎、Bot SDK、全部 11 位正式在榜 AI 与强/弱双档陪练源码、考场日志、3,120 局完整正式赛榜单与原始战绩、25 场精选名局离线 3D 回放器、交互式网页总榜（GitHub Pages 就绪）以及一键复现脚本**。
+> 本仓库完整开源《史诗 AI 战争模拟器》第一期（EP1 · Lite）的**确定性对战引擎、Bot SDK、全部 11 位正式在榜 AI 与强/弱双档陪练源码、考场日志、3,120 局完整正式赛榜单与逐局对局数据、交互式网页总榜（GitHub Pages 就绪）以及一键复现脚本**。
 
 ---
 
@@ -11,7 +11,6 @@
 | 想做什么 | 怎么做 |
 |---|---|
 | **浏览交互式总榜 + 胜率矩阵 + 帕累托图 + 3D 回放** | 直接双击打开 `docs/index.html`（纯离线可用），或运行 `python scripts/serve_portal.py` 浏览器访问 `http://127.0.0.1:8000/` |
-| **零服务离线看 25 场 EP1 精选 3D 名局** | 直接双击打开 `docs/highlights_offline.html`（内嵌 Three.js 与全部 25 场精选录像，离线即播） |
 | **拖入观看任意 `.jsonl.gz` 回放** | 打开 `viewer/player.html`（3D WebGL2）或 `viewer/player2d.html`（2D 插画备用） |
 | **2 秒验证引擎 + 精确重算 3,120 局官方榜单** | `python scripts/reproduce.py --verify` |
 | **15 秒快速跑一轮可复现对局并导出 3D 回放** | `python scripts/reproduce.py --smoke` |
@@ -106,10 +105,10 @@ python scripts/reproduce.py --smoke --bots my_bot sparring_strong sparring_weak 
 本仓库提供多种即开即用的回放方式：
 
 1. **交互式总榜与回放门户（`docs/index.html`）**：
-   - 包含交互式排序总榜（一键切换 0 分基准 / 传统 BT）、13×13 胜率热力图矩阵、API vs 订阅双视角帕累托散点图、90 分钟考场三色时间线、兵种打法统计、11→1 真实赛后访谈、25 场精选名局一键回放以及全部 3,120 局可筛选检索表。
+   - 包含交互式排序总榜（一键切换 0 分基准 / 传统 BT）、13×13 胜率热力图矩阵、API vs 订阅双视角帕累托散点图、90 分钟考场三色时间线、兵种打法统计、11→1 真实赛后访谈，以及全部 3,120 局可筛选检索表。
    - **部署为 GitHub Pages**：本期位于仓库的 `EP1/` 子目录。在 `Settings → Pages → Source` 选择 `Deploy from a branch`，分支选 `main`、目录选 **`/ (root)`**，门户地址即为 `https://<用户名>.github.io/Arena_game/EP1/docs/`，零构建、零外部 CDN 依赖。
-   - **本地打开**：运行 `python scripts/serve_portal.py`，或直接双击 `docs/index.html` 离线浏览（在 `file://` 下点击任意精选回放会自动跳至离线 3D 包 `docs/highlights_offline.html`）。
-2. **离线 25 场精选 3D 对战中心（`docs/highlights_offline.html`）**：内嵌全部 25 场 EP1 高光名局（共 1.76 MB），无需任何服务器，双击即播。
+   - **本地打开**：运行 `python scripts/serve_portal.py`，或直接双击 `docs/index.html` 离线浏览。
+2. **任意一局的 3D 回放**：本仓库不附带回放文件，用 `python scripts/reproduce.py --match <先手> <后手> --theme <地图> --seed <种子> --html` 即可现场重跑并导出。
 3. **通用离线回放器**：`viewer/player.html`（3D WebGL2，内联 Three.js）与 `viewer/player2d.html`（2D 插画，无 WebGL2 备用），支持直接拖入任意 `.jsonl.gz` / `.jsonl` 对局录像。
 
 ---
@@ -134,7 +133,7 @@ python scripts/reproduce.py --smoke --bots my_bot sparring_strong sparring_weak 
 ├── tools/                            # 完整循环赛、策略对测、工作区生成、统计、回放导出工具链
 ├── viewer/                           # 3D/2D 回放器源码与独立离线播放器（player.html / player2d.html）
 ├── tests/                            # 引擎规则、建筑占地、8 兵种与确定性回归测试套件
-├── docs/                             # GitHub Pages 门户（index.html / viewer.html / highlights_offline.html / replays/ / 文档）
+├── docs/                             # GitHub Pages 门户（index.html / viewer.html / 文档）
 └── characters/                       # 11 位参赛 AI 的角色立绘（CC BY-NC-SA 4.0，见 characters/README.md）
 ```
 

@@ -86,4 +86,3 @@ $$p_i^{(k+1)} = \frac{w_i + \frac{\text{prior}}{2}}{\frac{\text{prior}}{p_i^{(k)
 
 - **引擎确定性**：给定相同的地图种子、双方指令序列，`arena/engine.py` 全程采用整数运算且平局破除规则完全确定（见 `tests/test_rules.py` 与 `tests/test_strategy.py` 的确定性与镜像对称单元测试），跨平台（Windows / Linux / macOS）结果逐字节一致。
 - **50 ms 实时超时抖动**：正式赛与复现测试均开启每回合 50 ms 真实墙钟时限（`arena/match.py`）。不同 CPU 主频、内存带宽或高并行 `workers` 数下，耗时接近 50 ms 的 bot（如 `luna` 平均 16.1 ms、偶发超时）可能在不同回合触发超时，从而导致个别对局回合数或胜负出现小幅波动；在单进程或低并发（`--workers 1` 或 `2`）下复现最稳定。
-- **高光回放标注**：`docs/replays/manifest.json` 对 25 场精选高光录像均标注了 `exact_official_match` 与 `official_rounds` / `rounds`，确保数据完全透明。

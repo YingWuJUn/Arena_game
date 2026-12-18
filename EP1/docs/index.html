@@ -282,7 +282,6 @@ footer { max-width: 1280px; margin: 0 auto; padding: 0 20px 36px; color: var(--m
         </div>
       </div>
       <div class="hero-actions">
-        <a class="btn primary" href="highlights_offline.html">▶ 离线 3D 精选全集 (25 场)</a>
         <a class="btn" href="viewer.html">📂 3D 独立回放器</a>
         <a class="btn" href="../viewer/player2d.html">🗺 2D 备用回放器</a>
       </div>
@@ -296,7 +295,6 @@ footer { max-width: 1280px; margin: 0 auto; padding: 0 20px 36px; color: var(--m
   <div class="tab-bar">
     <button class="tab-btn active" data-tab="board">🏆 完整总榜</button>
     <button class="tab-btn" data-tab="matrix">📊 13×13 胜率矩阵</button>
-    <button class="tab-btn" data-tab="highlights">🎬 精选 3D 名局 (25)</button>
     <button class="tab-btn" data-tab="pareto">💰 双视角帕累托</button>
     <button class="tab-btn" data-tab="exam">⏱ 考场时间线与打法</button>
     <button class="tab-btn" data-tab="games">📜 3,120 局检索与访谈</button>
@@ -355,25 +353,6 @@ footer { max-width: 1280px; margin: 0 auto; padding: 0 20px 36px; color: var(--m
       </div>
       <div class="scroll"><table class="mat-table" id="matTable"></table></div>
       <div id="matInspector">点击上方矩阵任意单元格，查看该组对手在平原 / 沼泽 / 边境要塞 / 双城围攻的详细交手记录。</div>
-    </div>
-  </section>
-
-  <!-- TAB 3: HIGHLIGHTS -->
-  <section class="panel" id="tab-highlights">
-    <div class="card">
-      <div class="card-head">
-        <div>
-          <h2>EP1 精选 25 场高光名局 · 3D 交互回放</h2>
-          <div class="desc" id="hlModeHint">点击任意卡片的「▶ 3D 回放」即刻观看。支持旋转缩放、切换蓝红战争迷雾、查看圣地进度、建筑占地禁建圈与每回合战报。</div>
-        </div>
-        <a class="btn primary" href="highlights_offline.html">📦 打开 25 场离线合集播放器</a>
-      </div>
-      <div class="filters">
-        <label>地图 <select id="hlMap"><option value="">全部 4 类地图</option><option value="plain">平原</option><option value="swamp">沼泽</option><option value="guild">边境要塞</option><option value="bastion">双城围攻</option></select></label>
-        <label>选手 <select id="hlBot"><option value="">全部选手</option></select></label>
-        <input type="search" id="hlQuery" placeholder="搜索标题、亮点或种子…" style="min-width:210px">
-      </div>
-      <div class="hl-grid" id="hlGrid"></div>
     </div>
   </section>
 
@@ -450,7 +429,6 @@ footer { max-width: 1280px; margin: 0 auto; padding: 0 20px 36px; color: var(--m
         <label>结局 <select id="gReason"></select></label>
         <label>排序 <select id="gSort">
           <option value="id">默认编号</option>
-          <option value="hl">精选录像优先</option>
           <option value="r-">回合多 → 少</option>
           <option value="r+">回合少 → 多</option>
         </select></label>
@@ -520,22 +498,14 @@ const BY_ID = Object.fromEntries(ALL_ROWS.map(r => [r.id, r]));
 const IS_FILE = location.protocol === 'file:';
 const $ = id => document.getElementById(id);
 
-function replayHref(tag, file) {
-  return IS_FILE ? ('highlights_offline.html#tag=' + encodeURIComponent(tag))
-                 : ('viewer.html?r=' + encodeURIComponent('replays/' + file));
-}
 
 // ---- Hero KPIs ----
 $('kpis').innerHTML = [
   ['正式赛总对局', LB.total_games.toLocaleString() + ' 局', `11 AI + 2 基准 · 4 图 × 5 种子 × 换边 · 0 崩溃`],
   ['总榜冠军', 'Gemini 4 Hydrogen', `983.1 分 (447-0-33) · 全场唯一越过强档陪练`],
   ['并列基准线', 'Terra == 强档陪练', `同为 793.4 分 · 精确同为 378 胜 0 平 102 负`],
-  ['11 AI 考场总花销', `¥${LB.pricing.total_api_cny.toFixed(2)} API`, `最高档订阅折算 ¥${LB.pricing.total_sub_cny.toFixed(2)} · 25 场 3D 名局即点即看`],
+  ['11 AI 考场总花销', `¥${LB.pricing.total_api_cny.toFixed(2)} API`, `最高档订阅折算 ¥${LB.pricing.total_sub_cny.toFixed(2)} · 全部 3,120 局战绩可检索`],
 ].map(([l, v, h]) => `<div class="kpi"><div class="label">${l}</div><div class="val">${v}</div><div class="hint">${h}</div></div>`).join('');
-
-if (IS_FILE) {
-  $('hlModeHint').textContent = '检测到当前为本地离线打开（file://）：点击「▶ 3D 回放」将自动跳转至内嵌 25 场录像的离线 3D 播放器，无需启动服务器！';
-}
 
 // ---- Tabs ----
 document.querySelectorAll('.tab-btn').forEach(btn => {
@@ -706,45 +676,6 @@ $('matTable').onclick = e => {
 };
 renderMatrix();
 
-// ---- Tab 3: Highlight Replays ----
-$('hlBot').innerHTML = '<option value="">全部选手</option>' + LB.order_all_13.map(id => `<option value="${id}">${BY_ID[id].name}</option>`).join('');
-
-function renderHighlights() {
-  const mf = $('hlMap').value, bf = $('hlBot').value, q = $('hlQuery').value.trim().toLowerCase();
-  const list = DATA.highlights.filter(h =>
-    (!mf || h.theme === mf) &&
-    (!bf || h.bots.includes(bf)) &&
-    (!q || (h.title + ' ' + h.description + ' ' + h.tag).toLowerCase().includes(q))
-  );
-  $('hlGrid').innerHTML = list.map(h => {
-    const b0 = BY_ID[h.bots[0]]?.short || h.bots[0];
-    const b1 = BY_ID[h.bots[1]]?.short || h.bots[1];
-    const w0 = h.winner === 0 ? 'win-mark' : '', w1 = h.winner === 1 ? 'win-mark' : '';
-    const resStr = h.winner === -1 ? '平局' : ((h.winner === 0 ? b0 : b1) + ' 胜');
-    const diffNote = h.exact_official_match ? '' : ` <span title="重跑时受 50ms 实时超时抖动影响，官方记录为 ${h.official_rounds} 回合，胜者一致" style="color:var(--amber)">(官方 ${h.official_rounds}r)</span>`;
-    return `<div class="hl-card">
-      <div class="hl-top">
-        <span class="badge ${h.theme}">${h.theme_cn} #${h.seed}</span>
-        <span style="font-size:12px;color:var(--muted)">#${String(h.index).padStart(2,'0')} · ${h.rounds} 回合${diffNote}</span>
-      </div>
-      <div class="hl-title">${h.title}</div>
-      <div class="hl-vs">
-        <span class="p0 ${w0}">${b0}</span>
-        <span style="color:var(--muted)">vs</span>
-        <span class="p1 ${w1}">${b1}</span>
-        <span style="margin-left:auto;font-size:12px;color:var(--gold)">${resStr} · ${REASON_CN[h.reason] || h.reason}</span>
-      </div>
-      <div class="hl-desc">${h.description}</div>
-      <div class="hl-foot">
-        <span style="font-size:11.5px;color:var(--muted)">血量 ${h.base_hp[0]}:${h.base_hp[1]} · ${h.size_kb} KB</span>
-        <a class="btn primary" style="padding:5px 11px;font-size:12.5px" href="${replayHref(h.tag, h.file)}" target="_blank">▶ 3D 回放</a>
-      </div>
-    </div>`;
-  }).join('') || '<div style="color:var(--muted)">没有匹配的精选录像</div>';
-}
-for (const id of ['hlMap', 'hlBot', 'hlQuery']) $(id).oninput = renderHighlights;
-renderHighlights();
-
 // ---- Tab 4: Pareto Scatter + Cost Table ----
 let costMode = 'api';
 
@@ -902,7 +833,6 @@ $('gReason').innerHTML = optHtml(GM.reasons, r => REASON_CN[r] || r);
 
 let gPage = 0;
 const G_PAGE_SIZE = 60;
-const HL_MAP = Object.fromEntries(DATA.highlights.map(h => [h.tag, h]));
 
 function renderGames() {
   const a = $('gA').value === '' ? null : Number($('gA').value);
@@ -922,7 +852,6 @@ function renderGames() {
 
   if (srt === 'r-') list = list.slice().sort((x, y) => y[7] - x[7]);
   else if (srt === 'r+') list = list.slice().sort((x, y) => x[7] - y[7]);
-  else if (srt === 'hl') list = list.slice().sort((x, y) => y[12] - x[12] || x[0] - y[0]);
 
   if (a !== null && b !== null && a !== b) {
     let w = 0, d = 0, l = 0;
@@ -944,7 +873,6 @@ function renderGames() {
     const [id, ti, seed, i0, i1, win, ri, rds, hp0, hp1, to0, to1, hasHl] = g;
     const b0 = GM.bots[i0], b1 = GM.bots[i1], th = GM.themes[ti];
     const tag = `${b0}__vs__${b1}__${th}${seed}`;
-    const hl = hasHl ? HL_MAP[tag] : null;
     const winTxt = win === -1 ? '平局' : (BY_ID[win === 0 ? b0 : b1].short + ' 胜');
     return `<tr>
       <td class="num">${id}</td>
@@ -955,7 +883,7 @@ function renderGames() {
       <td class="num">${rds}</td>
       <td>${hp0} : ${hp1}</td>
       <td style="color:var(--muted)">${to0} / ${to1}</td>
-      <td>${hl ? `<a class="btn primary" style="padding:3px 9px;font-size:12px" href="${replayHref(tag, hl.file)}" target="_blank">▶ 3D 回放</a>` : `<span style="color:var(--muted);font-size:11.5px" title="运行 python scripts/reproduce.py --match ${b0} ${b1} --theme ${th} --seed ${seed} --html 可本地复现">可命令行复现</span>`}</td>
+      <td><span style="color:var(--muted);font-size:11.5px" title="运行 python scripts/reproduce.py --match ${b0} ${b1} --theme ${th} --seed ${seed} --html 可本地复现">可命令行复现</span></td>
     </tr>`;
   }).join('') || '<tr><td colspan="9" style="color:var(--muted)">没有符合条件的对局</td></tr>';
   $('gPageInfo').textContent = `第 ${gPage + 1} / ${pages} 页`;

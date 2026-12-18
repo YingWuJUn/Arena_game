@@ -1249,7 +1249,7 @@ else {
         if (b[0] === 0x1f && b[1] === 0x8b) return new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
         return new TextDecoder().decode(buf);
       })
-      .then(load).catch(e => { $('drop').textContent = '回放加载失败（如通过 file:// 打开请直接拖入 .jsonl.gz，或打开 docs/highlights_offline.html）：' + e; });
+      .then(load).catch(e => { $('drop').textContent = '回放加载失败（如通过 file:// 打开请直接拖入 .jsonl.gz，或运行 python scripts/serve_portal.py 后从门户打开）：' + e; });
   }
 }
 }

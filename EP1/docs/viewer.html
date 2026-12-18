@@ -71,7 +71,7 @@ body.cinema main{grid-template-columns:1fr}body.cinema aside{display:none}
 <body>
 <header>
 <svg viewBox="0 0 36 40" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2 34 11V29L18 38 2 29V11Z"/><path fill="currentColor" d="m9 14 5 4 4-8 4 8 5-4-2 11H11Z"/><path d="M11 29H25"/></svg>
-<a href="index.html" style="color:#f1cf84;text-decoration:none;font-weight:600;border:1px solid #3c4b5b;padding:4px 10px;border-radius:5px;background:#202e3b">← 返回 EP1 总榜</a><select id="hlPick" aria-label="选择 EP1 精选回放" style="max-width:340px"></select><h1>史诗AI战争模拟器 · 3D 回放</h1><span id="title"></span><span id="result"></span>
+<a href="index.html" style="color:#f1cf84;text-decoration:none;font-weight:600;border:1px solid #3c4b5b;padding:4px 10px;border-radius:5px;background:#202e3b">← 返回 EP1 总榜</a><h1>史诗AI战争模拟器 · 3D 回放</h1><span id="title"></span><span id="result"></span>
 <button hidden id="league">对战中心</button>
 <dialog id="arenaLab">
 <div class="head"><h2>策略对测 <small id="scope"></small></h2><button id="closeLab">返回战场　×</button></div>
@@ -1238,23 +1238,6 @@ if(lab){
   const pick=lab.games.find(g=>g.theme==='bastion'&&!g.flags.length&&g.names.includes('strong'))||lab.games.filter(g=>g.pack!=null).sort((a,b)=>Number(!!a.flags.length)-Number(!!b.flags.length)||b.rounds-a.rounds)[0];
   openGame(lab.games.indexOf(pick));
 }
-const HL_LIST = [{"tag": "hydrogen__vs__sparring_strong__guild679780", "file": "hydrogen__vs__sparring_strong__guild679780.jsonl.gz", "label": "#01 [边境要塞] 冠军统治力 · 冷开场 (hydrogen vs sparring_strong, 111r)"}, {"tag": "hydrogen__vs__sparring_strong__plain905032", "file": "hydrogen__vs__sparring_strong__plain905032.jsonl.gz", "label": "#02 [平原] 平原示范局 (hydrogen vs sparring_strong, 171r)"}, {"tag": "ergo10__vs__terra__plain806846", "file": "ergo10__vs__terra__plain806846.jsonl.gz", "label": "#03 [平原] 平原工兵奇袭 (ergo10 vs terra, 127r)"}, {"tag": "terra__vs__ergo10__plain806846", "file": "terra__vs__ergo10__plain806846.jsonl.gz", "label": "#04 [平原] 平原 650 血大逆转 (terra vs ergo10, 338r)"}, {"tag": "sparring_strong__vs__hydrogen__swamp577043", "file": "sparring_strong__vs__hydrogen__swamp577043.jsonl.gz", "label": "#05 [沼泽] 沼泽示范局 · 强档反杀 (sparring_strong vs hydrogen, 249r)"}, {"tag": "ember11__vs__haiku55__swamp806846", "file": "ember11__vs__haiku55__swamp806846.jsonl.gz", "label": "#06 [沼泽] 沼泽纯一本围剿 (ember11 vs haiku55, 209r)"}, {"tag": "haiku55__vs__dsflash_api__swamp905032", "file": "haiku55__vs__dsflash_api__swamp905032.jsonl.gz", "label": "#07 [沼泽] 沼泽十倍资产天罚奇迹 (haiku55 vs dsflash_api, 569r)"}, {"tag": "hydrogen__vs__sparring_strong__guild144978", "file": "hydrogen__vs__sparring_strong__guild144978.jsonl.gz", "label": "#08 [边境要塞] 边境要塞天花板 (hydrogen vs sparring_strong, 188r)"}, {"tag": "dsflash_api__vs__hydrogen__guild806846", "file": "dsflash_api__vs__hydrogen__guild806846.jsonl.gz", "label": "#09 [边境要塞] 要塞最大冷门 · 斩落冠军 (dsflash_api vs hydrogen, 192r)"}, {"tag": "luna__vs__ember11__guild577043", "file": "luna__vs__ember11__guild577043.jsonl.gz", "label": "#10 [边境要塞] 边超时边控图名局 (luna vs ember11, 197r)"}, {"tag": "haiku55__vs__dsflash_api__guild679780", "file": "haiku55__vs__dsflash_api__guild679780.jsonl.gz", "label": "#11 [边境要塞] 纯圣地天罚烧穿基地 (haiku55 vs dsflash_api, 396r)"}, {"tag": "ember11__vs__sparring_strong__bastion679780", "file": "ember11__vs__sparring_strong__bastion679780.jsonl.gz", "label": "#12 [双城围攻] 双城示范局 · 黑马登顶 (ember11 vs sparring_strong, 149r)"}, {"tag": "hydrogen__vs__ember11__bastion806846", "file": "hydrogen__vs__ember11__bastion806846.jsonl.gz", "label": "#13 [双城围攻] 双城王座正面交锋 (hydrogen vs ember11, 140r)"}, {"tag": "dspro_api__vs__ember11__bastion806846", "file": "dspro_api__vs__ember11__bastion806846.jsonl.gz", "label": "#14 [双城围攻] 双城十滴血惊天反杀 (dspro_api vs ember11, 90r)"}, {"tag": "sonnet55__vs__sparring_strong__bastion679780", "file": "sonnet55__vs__sparring_strong__bastion679780.jsonl.gz", "label": "#15 [双城围攻] 双城贴城防线高光 (sonnet55 vs sparring_strong, 142r)"}, {"tag": "terra__vs__sparring_strong__guild577043", "file": "terra__vs__sparring_strong__guild577043.jsonl.gz", "label": "#16 [边境要塞] 精确同分并线实证 (terra vs sparring_strong, 183r)"}, {"tag": "dsflash_api__vs__sparring_strong__bastion905032", "file": "dsflash_api__vs__sparring_strong__bastion905032.jsonl.gz", "label": "#17 [双城围攻] 1214 新版斩落强档 (dsflash_api vs sparring_strong, 238r)"}, {"tag": "dsflash_api__vs__dspro_api__guild679780", "file": "dsflash_api__vs__dspro_api__guild679780.jsonl.gz", "label": "#18 [边境要塞] DeepSeek 同门对决 (dsflash_api vs dspro_api, 148r)"}, {"tag": "minimaxm4__vs__dsflash_api__bastion806846", "file": "minimaxm4__vs__dsflash_api__bastion806846.jsonl.gz", "label": "#19 [双城围攻] 600 回合稀世平局 (minimaxm4 vs dsflash_api, 600r)"}, {"tag": "sparring_strong__vs__dspro_api__bastion577043", "file": "sparring_strong__vs__dspro_api__bastion577043.jsonl.gz", "label": "#20 [双城围攻] 427 回合韧性翻盘强档 (sparring_strong vs dspro_api, 427r)"}, {"tag": "sparring_strong__vs__sparring_weak__bastion905032", "file": "sparring_strong__vs__sparring_weak__bastion905032.jsonl.gz", "label": "#21 [双城围攻] 弱档反杀强档彩蛋 (sparring_strong vs sparring_weak, 119r)"}, {"tag": "sparring_weak__vs__qwen4max__plain905032", "file": "sparring_weak__vs__qwen4max__plain905032.jsonl.gz", "label": "#22 [平原] 入门基准一波流 (sparring_weak vs qwen4max, 124r)"}, {"tag": "hydrogen__vs__terra__bastion905032", "file": "hydrogen__vs__terra__bastion905032.jsonl.gz", "label": "#23 [双城围攻] 冠亚军巅峰速决战 (hydrogen vs terra, 74r)"}, {"tag": "qwen4max__vs__sparring_strong__guild905032", "file": "qwen4max__vs__sparring_strong__guild905032.jsonl.gz", "label": "#24 [边境要塞] 边境要塞极值对照 (qwen4max vs sparring_strong, 95r)"}, {"tag": "sonnet55__vs__sparring_strong__swamp144978", "file": "sonnet55__vs__sparring_strong__swamp144978.jsonl.gz", "label": "#25 [沼泽] 沼泽地形卡位诊断 (sonnet55 vs sparring_strong, 217r)"}];
-(function initHlPicker() {
-  const sel = $('hlPick');
-  if (!sel) return;
-  sel.add(new Option('选择 25 场 EP1 精选名局…', ''));
-  for (const item of HL_LIST) sel.add(new Option(item.label, 'replays/' + item.file));
-  sel.onchange = () => {
-    if (!sel.value) return;
-    if (location.protocol === 'file:') {
-      const hit = HL_LIST.find(x => 'replays/' + x.file === sel.value);
-      if (hit) location.href = 'highlights_offline.html#tag=' + encodeURIComponent(hit.tag);
-      return;
-    }
-    loadRemote(sel.value);
-    history.replaceState(null, '', '?r=' + encodeURIComponent(sel.value));
-  };
-})();
 function loadRemote(url) {
   $('drop').hidden = false; $('drop').textContent = '回放加载中…';
   fetch(url).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.arrayBuffer(); })
@@ -1263,7 +1246,7 @@ function loadRemote(url) {
       if (b[0] === 0x1f && b[1] === 0x8b) return new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
       return new TextDecoder().decode(buf);
     })
-    .then(load).catch(e => { $('drop').textContent = '回放加载失败（如直接双击本地文件请改用 highlights_offline.html，或拖入 .jsonl.gz）：' + e; });
+    .then(load).catch(e => { $('drop').textContent = '回放加载失败（本地双击打开时请先运行 python scripts/serve_portal.py，或直接拖入 .jsonl.gz 回放文件）：' + e; });
 }
 if (EMBED) load(EMBED);
 else {
