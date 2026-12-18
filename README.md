@@ -22,6 +22,11 @@ python scripts/reproduce.py --smoke    # 现场跑 8 局并生成离线 3D 回�
 
 只需要 Python 3.11+ 标准库。详细说明、完整榜单和目录结构见 [EP1/README.md](EP1/README.md)。
 
+## 免责声明
+
+成绩只代表本场对决胜负，不代表模型在其他环境下的实力。
+本栏目纯属娱乐和学习交流，欢迎大家来看个热闹。
+
 ## 协议
 
 - 代码与数据：[MIT](LICENSE)

@@ -146,6 +146,11 @@ python scripts/reproduce.py --smoke --bots my_bot sparring_strong sparring_weak 
 
 ---
 
+## 免责声明
+
+成绩只代表本场对决胜负，不代表模型在其他环境下的实力。
+本栏目纯属娱乐和学习交流，欢迎大家来看个热闹。
+
 ## 开源协议与署名
 
 - 本仓库全部引擎、SDK、测试工具、回放器及数据脚本采用 **[MIT License](LICENSE)** 开源。
