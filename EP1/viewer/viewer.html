@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>史诗AI战争模拟器 · 回放</title>
+<meta name="claude:search" content="六边形地图回合制即时战略对战的回放播放器。可以播放、暂停、拖动时间轴，查看双方部队、建筑、晶矿、圣地和每回合的攻击连线，以及双方 bot 的想法。深色网格画面，类似战棋游戏的复盘录像。">
+<style>
+  :root { --bg:#14161a; --panel:#1d2026; --ink:#e8e6df; --mute:#9a978f; --p0:#4f8fe6; --p1:#e0694f; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:14px/1.5 system-ui, "Microsoft YaHei", sans-serif; }
+  header { display:flex; gap:16px; align-items:center; padding:10px 16px; background:var(--panel); flex-wrap:wrap; }
+  header h1 { font-size:16px; margin:0; font-weight:600; }
+  .p0 { color:var(--p0); } .p1 { color:var(--p1); }
+  main { display:flex; gap:12px; padding:12px; }
+  #wrap { flex:1; min-width:0; }
+  canvas { width:100%; height:auto; background:#22262d; border-radius:6px; display:block; }
+  aside { width:300px; flex-shrink:0; display:flex; flex-direction:column; gap:10px; }
+  .card { background:var(--panel); border-radius:6px; padding:10px 12px; }
+  .card h2 { font-size:13px; margin:0 0 6px; color:var(--mute); font-weight:500; }
+  .row { display:flex; justify-content:space-between; gap:8px; }
+  #controls { display:flex; gap:8px; align-items:center; padding:8px 0; }
+  #controls input[type=range] { flex:1; }
+  button, select { background:#2b3038; color:var(--ink); border:1px solid #3a404a; border-radius:4px; padding:4px 10px; cursor:pointer; font:inherit; }
+  .thought { min-height:42px; font-size:13px; }
+  #legend span { display:inline-block; margin-right:10px; }
+  #drop { border:2px dashed #3a404a; padding:24px; text-align:center; color:var(--mute); border-radius:6px; }
+  #log { font-size:12px; color:var(--mute); max-height:200px; overflow:auto; white-space:pre-line; }
+</style>
+</head>
+<body>
+<header>
+  <h1>史诗AI战争模拟器 · 回放</h1>
+  <span id="title"></span>
+  <span id="result" style="margin-left:auto"></span>
+</header>
+<main>
+  <div id="wrap">
+    <div id="drop">把 <b>.jsonl.gz</b> 回放文件拖到这里，或 <input type="file" id="file" accept=".gz,.jsonl"></div>
+    <canvas id="cv" width="1200" height="900" hidden></canvas>
+    <div id="controls" hidden>
+      <button id="play">▶ 播放</button>
+      <input type="range" id="slider" min="0" max="0" value="0">
+      <span id="tlabel">0</span>
+      <select id="speed"><option value="500">1×（0.5 秒/回合）</option><option value="125">4×</option><option value="40">12×</option><option value="10">50×</option></select>
+    </div>
+  </div>
+  <aside>
+    <div class="card"><h2>双方</h2>
+      <div class="row"><b class="p0" id="n0"></b><span id="s0"></span></div>
+      <div class="row"><b class="p1" id="n1"></b><span id="s1"></span></div>
+    </div>
+    <div class="card"><h2>debug_thought</h2>
+      <div class="thought p0" id="t0"></div>
+      <div class="thought p1" id="t1"></div>
+    </div>
+    <div class="card" id="legend"><h2>图例</h2>
+      <span>枪 长枪</span><span>盾 刀盾</span><span>弓 弓手</span><span>骑 骑士</span><span>弩 弩炮</span><br>
+      <span>基 基地</span><span>营 兵营</span><span>采 采集场</span><span>塔 哨塔</span><br>
+      <span>◆ 晶矿</span><span>✚ 圣地</span><span>灰 障碍</span><span>绿 沼泽</span>
+    </div>
+    <div class="card"><h2>本回合事件</h2><div id="log"></div></div>
+  </aside>
+</main>
+<script>
+const EMBED = /*REPLAY_DATA*/null;
+const SPRITES = /*SPRITE_DATA*/null;   // {name: dataURI}; null -> old flat drawing
+const IMG = {};
+function loadSprites() {
+  if (!SPRITES) return Promise.resolve();
+  return Promise.all(Object.entries(SPRITES).map(([k, v]) => new Promise(ok => {
+    const im = new Image(); im.onload = () => { IMG[k] = im; ok(); }; im.onerror = ok; im.src = v; })));
+}
+const KIND = {scout:'斥',medic:'医',sapper:'工',beacon:'烽',castle:'堡',depot:'仓',workshop:'坊',spear:'枪', shield:'盾', archer:'弓', knight:'骑', ballista:'弩', base:'基', barracks:'营', collector:'采', tower:'塔'};
+const COL = ['#4f8fe6', '#e0694f'];
+let H = null, frames = [], result = null, cur = 0, timer = null, hexR = 14, map = null, rubble = [], facing = [];
+const cv = document.getElementById('cv'), ctx = cv.getContext('2d');
+
+function load(text) {
+  const lines = text.split('\n').filter(l => l.trim()).map(l => JSON.parse(l));
+  H = lines[0]; map = H.map;
+  for(const [k,v] of Object.entries({...H.rules?.UNITS,...H.rules?.BUILDINGS})) MAXHP[k]=v.hp;
+  frames = lines.filter(l => l.t !== undefined);
+  result = lines.find(l => l.type === 'result');
+  document.getElementById('drop').hidden = true;
+  cv.hidden = false; document.getElementById('controls').hidden = false;
+  document.getElementById('n0').textContent = H.bots[0];
+  document.getElementById('n1').textContent = H.bots[1];
+  document.getElementById('title').textContent = `${map.theme} #${map.seed}`;
+  if (result) {
+    const w = result.winner === -1 ? '平局' : `${H.bots[result.winner]} 胜`;
+    document.getElementById('result').textContent = `${w}（${result.reason}，${result.rounds} 回合）`;
+  }
+  const sl = document.getElementById('slider'); sl.max = frames.length - 1; sl.value = 0;
+  setup(); draw(0);
+}
+async function loadFile(f) {
+  let text;
+  if (f.name.endsWith('.gz')) {
+    const ds = f.stream().pipeThrough(new DecompressionStream('gzip'));
+    text = await new Response(ds).text();
+  } else text = await f.text();
+  load(text);
+}
+document.getElementById('file').onchange = e => loadFile(e.target.files[0]);
+const drop = document.getElementById('drop');
+drop.ondragover = e => { e.preventDefault(); };
+drop.ondrop = e => { e.preventDefault(); loadFile(e.dataTransfer.files[0]); };
+
+let terrain = {}, ores = {}, holy = {};
+const key = (q, r) => q + ',' + r;
+function setup() {
+  terrain = {}; ores = {}; holy = {};
+  map.obstacles.forEach(c => terrain[key(...c)] = '#');
+  map.swamps.forEach(c => terrain[key(...c)] = '~');
+  map.ores.forEach((c, i) => ores[key(...c)] = i);
+  map.holy.forEach((s, i) => s.forEach(c => holy[key(...c)] = i));
+  if (SPRITES) hexR = 24;
+  precompute();
+  const w = Math.sqrt(3) * hexR;
+  cv.width = Math.ceil(w * (map.W + 0.5) + 20);
+  cv.height = Math.ceil(hexR * 1.5 * (map.H - 1) + hexR * 2 + 20);
+}
+function px(q, r) {   // pointy-top axial -> pixel
+  const w = Math.sqrt(3) * hexR;
+  return [10 + w * (q + r / 2) + w / 2, 10 + hexR + r * hexR * 1.5];
+}
+function hex(x, y, rr, fill, stroke) {
+  ctx.beginPath();
+  for (let i = 0; i < 6; i++) {
+    const a = Math.PI / 180 * (60 * i - 30);
+    ctx.lineTo(x + rr * Math.cos(a), y + rr * Math.sin(a));
+  }
+  ctx.closePath();
+  if (fill) { ctx.fillStyle = fill; ctx.fill(); }
+  if (stroke) { ctx.strokeStyle = stroke; ctx.stroke(); }
+}
+function pads(f,id,o,kind,q,r,building) {
+  const footprint=kind==='base'&&map.base_cells?map.base_cells[o]:f.footprints?.[id]||[[q,r]];
+  ctx.save();
+  ctx.lineWidth=1.5;
+  for(const c of footprint){
+    ctx.globalAlpha=building ? .52:.8;
+    hex(...px(...c),hexR-.9,building?'#464742':COL[o],COL[o]);
+  }
+  ctx.restore();
+  return footprint.length;
+}
+function draw(i) {
+  cur = i;
+  const f = frames[i];
+  document.getElementById('slider').value = i;
+  document.getElementById('tlabel').textContent = `第 ${f.t} 回合`;
+  ctx.clearRect(0, 0, cv.width, cv.height);
+  ctx.lineWidth = 1;
+  const pos = {};
+  if (SPRITES) drawArt(i, f, pos); else {
+  for (let r = 0; r < map.H; r++) for (let q = -(r >> 1); q < -(r >> 1) + map.W; q++) {
+    const [x, y] = px(q, r), k = key(q, r), t = terrain[k];
+    let fill = '#2c313a';
+    if (t === '#') fill = '#5a5a5a';
+    else if (t === '~') fill = '#2f4a3a';
+    if (holy[k] !== undefined) {
+      const h = f.holy[holy[k]];
+      fill = h === null ? '#6b5b2a' : (h === 0 ? '#2f4f7a' : '#7a3f32');
+    }
+    hex(x, y, hexR - 0.5, fill, '#23272e');
+    if (ores[k] !== undefined) { ctx.fillStyle = '#7fe3ff'; ctx.font = `${hexR}px sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('◆', x, y); }
+    if (holy[k] !== undefined) { ctx.fillStyle = '#ffd86b'; ctx.font = `${hexR * 0.9}px sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('✚', x, y); }
+  }
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  for (const [id, o, kind, q, r, hp, bl] of f.b) {
+    const [x, y] = px(q, r); pos[id] = [x, y];
+    pads(f,id,o,kind,q,r,bl);
+    ctx.fillStyle = '#fff'; ctx.font = `bold ${hexR * 0.95}px "Microsoft YaHei", sans-serif`;
+    ctx.fillText(KIND[kind], x, y + 1);
+    bar(x, y, hp / MAXHP[kind]);
+  }
+  for (const [id, o, kind, q, r, hp] of f.u) {
+    const [x, y] = px(q, r); pos[id] = [x, y];
+    ctx.beginPath(); ctx.arc(x, y, hexR * 0.72, 0, 7); ctx.fillStyle = COL[o]; ctx.fill();
+    ctx.fillStyle = '#fff'; ctx.font = `${hexR * 0.85}px "Microsoft YaHei", sans-serif`;
+    ctx.fillText(KIND[kind], x, y + 1);
+    bar(x, y, hp / MAXHP[kind]);
+  }
+  }
+  // attacks: draw from previous positions when known
+  const prev = i > 0 ? frames[i - 1] : null, ppos = {};
+  if (prev) { for (const u of prev.u) ppos[u[0]] = px(u[3], u[4]); for (const b of prev.b) ppos[b[0]] = px(b[3], b[4]); }
+  const log = [];
+  for (const e of f.ev) {
+    if (e[0] === 'hit' || e[0] === 'splash' || e[0] === 'charge') {
+      const a = ppos[e[1]] || pos[e[1]], b = ppos[e[2]] || pos[e[2]];
+      if (a && b) {
+        ctx.strokeStyle = e[0] === 'charge' ? '#ffe066' : (e[0] === 'splash' ? '#ff9f43' : 'rgba(255,255,255,0.55)');
+        ctx.lineWidth = e[0] === 'hit' ? 1 : 2;
+        ctx.beginPath(); ctx.moveTo(...a); ctx.lineTo(...b); ctx.stroke();
+      }
+    } else if (e[0] === 'die') log.push(`#${e[1]} 阵亡/被毁`);
+    else if (e[0] === 'spawn') log.push(`${H.bots[e[2]]} 训练出 ${KIND[e[3]]} #${e[1]}`);
+    else if (e[0] === 'build') log.push(`${H.bots[e[2]]} 开始建造 ${KIND[e[3]]} #${e[1]}`);
+    else if (e[0] === 'built') log.push(`#${e[1]} 建成`);
+    else if (e[0] === 'upgraded') log.push(`${H.bots[e[1]]} 升级完成`);
+  }
+  document.getElementById('log').textContent = log.join('\n') || '—';
+  holyBars(f);
+  for (const p of [0, 1]) {
+    const nu = f.u.filter(u => u[1] === p).length;
+    const base = f.b.find(b => b[1] === p && b[2] === 'base');
+    document.getElementById('s' + p).textContent = `晶矿 ${f.cr[p]} · 部队 ${nu} · 基地 ${base ? base[5] : 0}`;
+    document.getElementById('t' + p).textContent = f.th[p] || '';
+  }
+}
+const UNIT_SCALE = {scout:1.65,medic:1.65,sapper:1.65,spear:2.45, shield:2.45, archer:2.45, knight:3.0, ballista:2.9};
+function fortIcon(x,y,o){
+  ctx.save();ctx.translate(x,y);ctx.scale(hexR,hexR);
+  ctx.fillStyle='#333949';ctx.fillRect(-1.1,-.4,2.2,1.3);
+  for(const dx of [-1,0,1]){
+    const h=dx?1.46:2.08;
+    ctx.fillStyle='#f5e5c5';ctx.fillRect(dx-.34,.9-h,.68,h);
+    ctx.fillStyle=COL[o];ctx.fillRect(dx-.34,1.03-h,.68,.22);
+    ctx.fillStyle='#263242';ctx.fillRect(dx-.08,1.4-h,.16,.31);
+    for(let t=-1;t<=1;t++)ctx.fillRect(dx+t*.22-.066,.71-h,.132,.21);
+  }
+  ctx.fillStyle='#a87c47';ctx.fillRect(-.21,.28,.42,.62);ctx.restore();
+}
+const MAXHP = {spear:100, shield:150, archer:60, knight:300, ballista:90, base:1500, barracks:600, collector:300, tower:500};
+let pat = {};
+function precompute() {
+  rubble = []; facing = [];
+  const midX = px(0, map.H / 2)[0] + Math.sqrt(3) * hexR * map.W / 2;
+  let last = {}, face = {};
+  for (let i = 0; i < frames.length; i++) {
+    const f = frames[i], now = {};
+    for (const b of f.b) now[b[0]] = b;
+    for (const id in last) if (!now[id] && last[id].length > 6) rubble.push({t: i, q: last[id][3], r: last[id][4], kind: last[id][2]});
+    last = now;
+    const fm = {};
+    for (const u of f.u) {
+      const x = px(u[3], u[4])[0], pv = face[u[0]];
+      let d = pv ? pv.d : (x < midX ? 1 : -1);
+      if (pv && Math.abs(x - pv.x) > 1) d = x > pv.x ? 1 : -1;
+      face[u[0]] = {x, d}; fm[u[0]] = d;
+    }
+    facing.push(fm);
+  }
+  // mark buildings as 'b' entries (length 7), so the check above only sees buildings
+}
+function texPattern(name, scale) {
+  if (pat[name]) return pat[name];
+  const im = IMG[name]; if (!im) return null;
+  const c = document.createElement('canvas'), n = Math.round(hexR * scale);
+  c.width = c.height = n; const g = c.getContext('2d'); g.filter = name === 'ground' ? 'saturate(0.75) brightness(0.78)' : 'saturate(0.85) brightness(0.9)'; g.drawImage(im, 0, 0, n, n);
+  return pat[name] = ctx.createPattern(c, 'repeat');
+}
+function hexPath(x, y, rr) {
+  ctx.beginPath();
+  for (let k = 0; k < 6; k++) { const a = Math.PI / 180 * (60 * k - 30); ctx.lineTo(x + rr * Math.cos(a), y + rr * Math.sin(a)); }
+  ctx.closePath();
+}
+function sprite(name, x, y, h, flip, alpha) {
+  const im = IMG[name];
+  if(!im){
+    const [k,p]=name.split('_');
+    if(!KIND[k])return false;
+    ctx.save();hex(x,y-hexR*.56,hexR*.84,COL[p],'#f3ead5');
+    ctx.fillStyle='white';ctx.font='bold 18px sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';
+    ctx.fillText(KIND[k],x,y-hexR*.56);ctx.restore();return true;
+  }
+  const w = h * im.width / im.height;
+  ctx.save(); if (alpha !== undefined) ctx.globalAlpha = alpha;
+  ctx.translate(x, y); if (flip) ctx.scale(-1, 1);
+  ctx.drawImage(im, -w / 2, -h, w, h);   // anchored at bottom centre
+  ctx.restore(); return true;
+}
+function ring(x, y, o, rx) {
+  ctx.beginPath(); ctx.ellipse(x, y, rx, rx * 0.45, 0, 0, 7);
+  ctx.fillStyle = o === 0 ? 'rgba(79,143,230,0.55)' : 'rgba(224,105,79,0.55)'; ctx.fill();
+  ctx.lineWidth = 1.5; ctx.strokeStyle = COL[o]; ctx.stroke();
+}
+function drawArt(i, f, pos) {
+  const ground = texPattern('ground', 5), swamp = texPattern('swamp', 4), holyT = texPattern('holyground', 4);
+  const shrineDone = {}, items = [];
+  for (let r = 0; r < map.H; r++) for (let q = -(r >> 1); q < -(r >> 1) + map.W; q++) {
+    const [x, y] = px(q, r), k = key(q, r), t = terrain[k];
+    hexPath(x, y, hexR + 0.6);
+    ctx.fillStyle = (t === '~' ? swamp : holy[k] !== undefined ? holyT : ground) || '#3d4a33'; ctx.fill();
+    if (holy[k] !== undefined) {
+      const h = f.holy[holy[k]];
+      if (h !== null) { hexPath(x, y, hexR); ctx.fillStyle = h === 0 ? 'rgba(79,143,230,0.35)' : 'rgba(224,105,79,0.35)'; ctx.fill(); }
+      hexPath(x, y, hexR - 1); ctx.lineWidth = 2; ctx.strokeStyle = h === null ? '#e8c35a' : COL[h]; ctx.stroke();
+      if (!shrineDone[holy[k]]) { shrineDone[holy[k]] = 1; items.push([y + hexR * 0.55, () => sprite('shrine', x, y + hexR * 0.55, hexR * 1.9)]); }
+    }
+    hexPath(x, y, hexR); ctx.lineWidth = 1; ctx.strokeStyle = 'rgba(0,0,0,0.13)'; ctx.stroke();
+    if (t === '#') items.push([y + hexR * 0.6, () => sprite('rocks', x, y + hexR * 0.6, hexR * 2.0)]);
+    if (ores[k] !== undefined) items.push([y + hexR * 0.6, () => sprite('ore', x, y + hexR * 0.6, hexR * 1.9)]);
+  }
+  for (const rb of rubble) if (rb.t <= i) { const [x, y] = px(rb.q, rb.r); items.push([y + hexR * 0.5 - 0.1, () => sprite('rubble', x, y + hexR * 0.55, hexR * 1.7)]); }
+  for (const [id, o, kind, q, r, hp, bl] of f.b) {
+    const [x, y] = px(q, r); pos[id] = [x, y];
+    const size=pads(f,id,o,kind,q,r,bl);
+    items.push([y + hexR * 0.6, () => {
+      const name=bl?'scaffold':kind+'_'+o;
+      const im=IMG[name],ratio=im?im.width/im.height:1;
+      const h=hexR*(size===7?3.63:1.57)/Math.hypot(1,ratio);
+      if(kind==='castle'&&!bl)fortIcon(x,y,o);
+      else sprite(name,x,y+(im?h/2:hexR*.56),h,o===1);
+      bar(x,y-(size===7?1.65:.84)*hexR,hp/MAXHP[kind],hexR*1.32);
+    }]);
+  }
+  const fm = facing[i] || {};
+  for (const [id, o, kind, q, r, hp] of f.u) {
+    const [x, y] = px(q, r); pos[id] = [x, y];
+    items.push([y + hexR * 0.6 + 0.01, () => {
+      ring(x, y + hexR * 0.45, o, hexR * 0.62);
+      const h = hexR * UNIT_SCALE[kind];
+      sprite(kind + '_' + o, x, y + hexR * 0.55, h, (fm[id] || 1) < 0);
+      bar(x, y - h + hexR * 0.5, hp / MAXHP[kind], hexR * 1.2);
+    }]);
+  }
+  items.sort((a, b) => a[0] - b[0]);
+  for (const it of items) it[1]();
+}
+// holy capture progress: a bar above each holy site, team colour, filled to |progress| / HOLY_CAPTURE
+function holyBars(f) {
+  if (!f.hp) return;
+  const full = (H.rules && H.rules.HOLY_CAPTURE) || 10;
+  map.holy.forEach((cells, i) => {
+    const v = f.hp[i] || 0; if (!v) return;
+    const [x, y0] = px(...cells[0]), w = hexR * 3, y = y0 - hexR * 2.1;
+    ctx.fillStyle = 'rgba(10,12,16,0.85)'; ctx.fillRect(x - w / 2 - 2, y - 2, w + 4, 9);
+    ctx.fillStyle = v > 0 ? '#4f8fe6' : '#e0694f'; ctx.fillRect(x - w / 2, y, w * Math.min(1, Math.abs(v) / full), 5);
+    ctx.strokeStyle = '#ffd86b'; ctx.lineWidth = 1; ctx.strokeRect(x - w / 2 - 2, y - 2, w + 4, 9);
+  });
+}
+function bar(x, y, frac, wOverride) {
+  if (wOverride) {
+    const w = wOverride;
+    ctx.fillStyle = 'rgba(0,0,0,0.75)'; ctx.fillRect(x - w / 2 - 1, y - 1, w + 2, 5);
+    ctx.fillStyle = frac > 0.5 ? '#7bd88f' : frac > 0.25 ? '#f6c85f' : '#ef6f6c';
+    ctx.fillRect(x - w / 2, y, w * Math.max(0, Math.min(1, frac)), 3);
+    return;
+  }
+  const w = hexR * 1.3;
+  ctx.fillStyle = '#000'; ctx.fillRect(x - w / 2, y + hexR * 0.6, w, 3);
+  ctx.fillStyle = frac > 0.5 ? '#7bd88f' : frac > 0.25 ? '#f6c85f' : '#ef6f6c';
+  ctx.fillRect(x - w / 2, y + hexR * 0.6, w * Math.max(0, Math.min(1, frac)), 3);
+}
+document.getElementById('slider').oninput = e => draw(+e.target.value);
+document.getElementById('play').onclick = () => {
+  if (timer) { clearInterval(timer); timer = null; document.getElementById('play').textContent = '▶ 播放'; return; }
+  document.getElementById('play').textContent = '⏸ 暂停';
+  timer = setInterval(() => { if (cur >= frames.length - 1) { document.getElementById('play').click(); return; } draw(cur + 1); },
+                      +document.getElementById('speed').value);
+};
+document.getElementById('speed').onchange = () => { if (timer) { document.getElementById('play').click(); document.getElementById('play').click(); } };
+loadSprites().then(() => { if (EMBED) load(EMBED); });
+</script>
+</body>
+</html>

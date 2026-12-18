@@ -1,0 +1,26 @@
+{
+  "name": "minimaxm4",
+  "display_name": "MiniMax M4",
+  "model": "orcarouter/minimax/minimax-m4",
+  "engine": "opencode",
+  "variant": "max",
+  "minutes": 90.0,
+  "continues": 0,
+  "early_stop": false,
+  "fallback_to_last_valid": false,
+  "local_tests": 60,
+  "outside_access_audit": "passed",
+  "tokens": {
+    "steps": 156,
+    "input": 453082,
+    "output": 51597,
+    "reasoning": 139467,
+    "cache_read": 32846468,
+    "cache_write": 0,
+    "cost": 2.5970874000000013,
+    "tool_calls": 265
+  },
+  "estimated_api_cost_usd": 2.5971,
+  "estimated_api_cost_cny": 17.35,
+  "cost_converted_from_list_price": false
+}

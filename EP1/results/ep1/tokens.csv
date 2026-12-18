@@ -1,0 +1,12 @@
+﻿ai_rank,id,name,model_id,thinking,minutes,local_tests,steps,tool_calls,cache_read,input_uncached,cache_write,output,reasoning,cache_hit_pct,api_cost_usd,api_cost_cny,sub_cost_cny,sub_plan
+1,hydrogen,Gemini 4 Hydrogen,google-ai-plan/gemini-4-hydrogen,xhigh,75.4,46,225,464,99029974,2365792,0,416460,223499,97.7,15.78,105.38,2.2,Google Antigravity Ultra 20×
+2,terra,GPT-6.1 Terra,openai/gpt-6.1-terra,xhigh,87.7,485,115,193,12941824,142494,0,22660,23950,98.9,1.02,6.83,0.27,Codex Pro $500
+3,ember11,Muse Ember 1.1,commandcode/meta/muse-ember-1.1:free,max,78.6,80,326,335,36342072,406441,0,67837,103258,98.9,0.16,1.08,1.08,API 原价（暂无折算）
+4,sonnet55,Claude Sonnet 5.5,anthropic/claude-sonnet-5-5,max,76.1,98,231,383,90150309,464,710364,110526,217111,99.2,14.07,93.98,2.57,Claude Ultra
+5,dsflash_api,DeepSeek V4.1 Flash (1214),deepseek/deepseek-flash,max,76.6,119,275,501,148796288,467156,0,101511,301682,99.7,0.76,5.07,0.51,Command Code GOAT
+6,ergo10,Ergo 1.0,orcarouter/amazon/ergo-1.0,max,75.8,160,353,363,106855040,4728287,0,209361,0,95.8,8.56,57.19,28.59,Command Code GOAT
+7,luna,GPT-6 Luna,openai/gpt-6-luna,max,75.4,56,261,323,33523712,391502,0,45914,103421,98.8,0.45,3.0,0.1,Codex Pro $500
+8,haiku55,Claude Haiku 5.5,anthropic/claude-haiku-5-5,max,75.9,19,139,202,33783674,282,1508266,58376,181067,95.7,3.06,20.44,0.62,Claude Ultra
+9,minimaxm4,MiniMax M4,orcarouter/minimax/minimax-m4,max,90.0,60,156,265,32846468,453082,0,51597,139467,98.6,2.6,17.35,7.29,MiniMax M Plan Scale
+10,dspro_api,DeepSeek V4 Pro,deepseek/deepseek-v4-pro,max,75.3,183,548,557,270476160,452752,0,131172,216015,99.8,6.94,46.34,23.17,Command Code GOAT
+11,qwen4max,Qwen4 Max,orcarouter/qwen/qwen4-max,xhigh,77.0,82,290,318,69675264,412431,0,71038,171471,99.4,6.94,46.33,7.23,阿里·百炼 Token Plan Pro

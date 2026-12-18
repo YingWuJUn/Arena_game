@@ -1,0 +1,26 @@
+{
+  "name": "dsflash_api",
+  "display_name": "DeepSeek V4.1 Flash (1214)",
+  "model": "deepseek/deepseek-flash",
+  "engine": "opencode",
+  "variant": "max",
+  "minutes": 76.6,
+  "continues": 0,
+  "early_stop": false,
+  "fallback_to_last_valid": false,
+  "local_tests": 119,
+  "outside_access_audit": "passed",
+  "tokens": {
+    "steps": 275,
+    "input": 467156,
+    "output": 101511,
+    "reasoning": 301682,
+    "cache_read": 148796288,
+    "cache_write": 0,
+    "cost": 0.7583780639999999,
+    "tool_calls": 501
+  },
+  "estimated_api_cost_usd": 0.7584,
+  "estimated_api_cost_cny": 5.07,
+  "cost_converted_from_list_price": false
+}

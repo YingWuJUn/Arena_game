@@ -1,0 +1,26 @@
+{
+  "name": "ergo10",
+  "display_name": "Ergo 1.0",
+  "model": "orcarouter/amazon/ergo-1.0",
+  "engine": "opencode",
+  "variant": "max",
+  "minutes": 75.8,
+  "continues": 0,
+  "early_stop": false,
+  "fallback_to_last_valid": false,
+  "local_tests": 160,
+  "outside_access_audit": "passed",
+  "tokens": {
+    "steps": 353,
+    "input": 4728287,
+    "output": 209361,
+    "reasoning": 0,
+    "cache_read": 106855040,
+    "cache_write": 0,
+    "cost": 8.562021199999998,
+    "tool_calls": 363
+  },
+  "estimated_api_cost_usd": 8.562,
+  "estimated_api_cost_cny": 57.19,
+  "cost_converted_from_list_price": false
+}

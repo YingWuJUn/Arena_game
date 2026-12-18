@@ -1,0 +1,26 @@
+{
+  "name": "sonnet55",
+  "display_name": "Claude Sonnet 5.5",
+  "model": "anthropic/claude-sonnet-5-5",
+  "engine": "opencode",
+  "variant": "max",
+  "minutes": 76.1,
+  "continues": 0,
+  "early_stop": false,
+  "fallback_to_last_valid": false,
+  "local_tests": 98,
+  "outside_access_audit": "passed",
+  "tokens": {
+    "steps": 231,
+    "input": 464,
+    "output": 110526,
+    "reasoning": 217111,
+    "cache_read": 90150309,
+    "cache_write": 710364,
+    "cost": 14.068238899999995,
+    "tool_calls": 383
+  },
+  "estimated_api_cost_usd": 14.0682,
+  "estimated_api_cost_cny": 93.98,
+  "cost_converted_from_list_price": false
+}

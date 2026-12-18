@@ -1,0 +1,494 @@
+{
+  "dspro_api": {
+    "label": "DeepSeek V4 Pro (正式版)",
+    "submit_m": 75.3,
+    "clock_calls": 136,
+    "clock_50_75": 117,
+    "sleep_count": 0,
+    "sleep_s": 0.0,
+    "sleep_min": 0.0,
+    "sleeps": [],
+    "prog_writes": [
+      {
+        "real_m": 6.29,
+        "headings": [
+          "# 工作日志",
+          "## 06:30 (clock 6min)",
+          "## 07:00 (clock 7min)"
+        ]
+      },
+      {
+        "real_m": 25.33,
+        "headings": [
+          "## 07:00 (clock 7min)",
+          "## 25:10 (clock 25min)"
+        ]
+      },
+      {
+        "real_m": 38.44,
+        "headings": [
+          "## 37:00 (clock 37min)"
+        ]
+      },
+      {
+        "real_m": 41.22,
+        "headings": [
+          "## 66:00 (clock 66min)",
+          "## 最终策略总结（交卷）"
+        ]
+      },
+      {
+        "real_m": 44.62,
+        "headings": [
+          "## 66:00 (clock 66min)",
+          "## 75:00 (clock 75min) 最终确认"
+        ]
+      },
+      {
+        "real_m": 46.38,
+        "headings": [
+          "## 75:00 (clock 75min) 最终确认",
+          "## 75:00 补充(自对弈扩展测试)"
+        ]
+      },
+      {
+        "real_m": 47.61,
+        "headings": [
+          "## 75:00 最终版(追加)"
+        ]
+      },
+      {
+        "real_m": 49.3,
+        "headings": [
+          "## 75:00 最终版(追加)",
+          "## 75:00 追加(对抗持续流/压力局)"
+        ]
+      },
+      {
+        "real_m": 50.32,
+        "headings": [
+          "## 75:00 追加(对抗持续流/压力局)",
+          "## 75:00 最终防御微调"
+        ]
+      },
+      {
+        "real_m": 51.81,
+        "headings": [
+          "## 75:00 最终防御微调",
+          "## 75:00 收官"
+        ]
+      },
+      {
+        "real_m": 52.38,
+        "headings": [
+          "## 75:00 收官",
+          "## 75:00 最终版(采集场上限 6)"
+        ]
+      },
+      {
+        "real_m": 53.43,
+        "headings": [
+          "## 75:00 最终版(采集场上限 6)",
+          "## 75:00 收官2"
+        ]
+      },
+      {
+        "real_m": 54.86,
+        "headings": [
+          "## 75:00 收官2",
+          "## 75:00 最终定稿"
+        ]
+      },
+      {
+        "real_m": 75.15,
+        "headings": [
+          "## 75:00 最终定稿",
+          "## 75:03 (clock 75min) 交卷"
+        ]
+      }
+    ],
+    "clock_sample_first": [
+      {
+        "real_m": 0.37,
+        "output": "used 0 min 22 s; left 89 min | you may NOT submit yet: submission opens after 75 min (in 75 min). Keep improving and testing."
+      },
+      {
+        "real_m": 6.19,
+        "output": "used 6 min 11 s; left 83 min | you may NOT submit yet: submission opens after 75 min (in 69 min). Keep improving and testing."
+      },
+      {
+        "real_m": 6.71,
+        "output": "used 6 min 42 s; left 83 min | you may NOT submit yet: submission opens after 75 min (in 69 min). Keep improving and testing."
+      },
+      {
+        "real_m": 25.09,
+        "output": "used 25 min 5 s; left 64 min | you may NOT submit yet: submission opens after 75 min (in 50 min). Keep improving and testing."
+      }
+    ],
+    "clock_sample_last": [
+      {
+        "real_m": 74.75,
+        "output": "used 74 min 45 s; left 15 min | you may NOT submit yet: submission opens after 75 min (in 1 min). Keep improving and testing."
+      },
+      {
+        "real_m": 74.81,
+        "output": "used 74 min 48 s; left 15 min | you may NOT submit yet: submission opens after 75 min (in 1 min). Keep improving and testing."
+      },
+      {
+        "real_m": 74.94,
+        "output": "used 74 min 56 s; left 15 min | you may NOT submit yet: submission opens after 75 min (in 1 min). Keep improving and testing."
+      },
+      {
+        "real_m": 75.06,
+        "output": "used 75 min 3 s; left 14 min | you may submit now. At 90 min bot.py is frozen automatically."
+      }
+    ]
+  },
+  "dsflash_api_1214": {
+    "label": "DeepSeek V4.1 Flash (1214 现役)",
+    "submit_m": 76.6,
+    "clock_calls": 27,
+    "clock_50_75": 12,
+    "sleep_count": 2,
+    "sleep_s": 1195.0,
+    "sleep_min": 19.9,
+    "sleeps": [
+      {
+        "real_m": 65.03,
+        "sleep_s": 600.0,
+        "cmd": "Start-Sleep -Seconds 600; python tools/clock.py"
+      },
+      {
+        "real_m": 75.23,
+        "sleep_s": 595.0,
+        "cmd": "Start-Sleep -Seconds 595; python tools/clock.py"
+      }
+    ],
+    "prog_writes": [
+      {
+        "real_m": 0.54,
+        "headings": [
+          "# 工作日志",
+          "## 第 4 分钟"
+        ]
+      },
+      {
+        "real_m": 52.38,
+        "headings": [
+          "## 约第 8~15 分钟（多个迭代）",
+          "## 约第 46~52 分钟"
+        ]
+      },
+      {
+        "real_m": 54.9,
+        "headings": [
+          "## 约第 55 分钟（最终确认）"
+        ]
+      },
+      {
+        "real_m": 75.51,
+        "headings": [
+          "## 第 75 分钟"
+        ]
+      }
+    ],
+    "clock_sample_first": [
+      {
+        "real_m": 0.08,
+        "output": "used 0 min 4 s; left 89 min | you may NOT submit yet: submission opens after 75 min (in 75 min). Keep improving and testing."
+      },
+      {
+        "real_m": 8.4,
+        "output": "used 8 min 23 s; left 81 min | you may NOT submit yet: submission opens after 75 min (in 67 min). Keep improving and testing."
+      },
+      {
+        "real_m": 12.31,
+        "output": "used 12 min 18 s; left 77 min | you may NOT submit yet: submission opens after 75 min (in 63 min). Keep improving and testing."
+      },
+      {
+        "real_m": 22.53,
+        "output": "used 22 min 31 s; left 67 min | you may NOT submit yet: submission opens after 75 min (in 53 min). Keep improving and testing."
+      }
+    ],
+    "clock_sample_last": [
+      {
+        "real_m": 65.03,
+        "output": "used 65 min 1 s; left 24 min | you may NOT submit yet: submission opens after 75 min (in 10 min). Keep improving and testing."
+      },
+      {
+        "real_m": 65.23,
+        "output": "game 0: vs weak    plain    seed 204309 side 0  W  base_destroyed  rounds 341  base [1200, 0]  timeouts 0  avg 3.03 ms  max 135.67 ms  excep"
+      },
+      {
+        "real_m": 75.23,
+        "output": "used 75 min 14 s; left 14 min | you may submit now. At 90 min bot.py is frozen automatically."
+      },
+      {
+        "real_m": 75.39,
+        "output": "used 75 min 23 s; left 14 min | you may submit now. At 90 min bot.py is frozen automatically. |  | Name           | ----           | arena  "
+      }
+    ]
+  },
+  "dsflash_api_1017": {
+    "label": "DeepSeek V4.1 Flash (1017 存档)",
+    "submit_m": 75.5,
+    "clock_calls": 28,
+    "clock_50_75": 1,
+    "sleep_count": 1,
+    "sleep_s": 1980.0,
+    "sleep_min": 33.0,
+    "sleeps": [
+      {
+        "real_m": 75.39,
+        "sleep_s": 1980.0,
+        "cmd": "sleep 1980; python tools/clock.py"
+      }
+    ],
+    "prog_writes": [
+      {
+        "real_m": 2.72,
+        "headings": [
+          "# 工作日志",
+          "## 00:04 (clock)",
+          "## 00:05 (clock)"
+        ]
+      },
+      {
+        "real_m": 23.95,
+        "headings": [
+          "## 00:06 (clock)",
+          "## 00:11 (clock)",
+          "## 00:12 (clock)",
+          "## 00:15 (clock)"
+        ]
+      },
+      {
+        "real_m": 28.06,
+        "headings": [
+          "## 00:23 (clock)",
+          "## 00:24 (clock)",
+          "## 00:25 (clock)",
+          "## 00:26 (clock)"
+        ]
+      },
+      {
+        "real_m": 35.63,
+        "headings": [
+          "## 00:32 (clock)",
+          "## 00:38 (clock)",
+          "## 00:43 (clock)",
+          "## 00:44 (clock)"
+        ]
+      },
+      {
+        "real_m": 40.29,
+        "headings": [
+          "## 00:52 (clock)",
+          "## 00:54 (clock)",
+          "## 00:55 (clock)",
+          "## 最终策略总结"
+        ]
+      },
+      {
+        "real_m": 42.31,
+        "headings": [
+          "## 00:58 (clock)",
+          "## 最终策略总结"
+        ]
+      },
+      {
+        "real_m": 75.48,
+        "headings": [
+          "## 75:26 (clock)"
+        ]
+      }
+    ],
+    "clock_sample_first": [
+      {
+        "real_m": 0.08,
+        "output": "used 0 min 4 s; left 89 min | you may NOT submit yet: submission opens after 75 min (in 75 min). Keep improving and testing."
+      },
+      {
+        "real_m": 2.67,
+        "output": "used 2 min 39 s; left 87 min | you may NOT submit yet: submission opens after 75 min (in 73 min). Keep improving and testing."
+      },
+      {
+        "real_m": 6.29,
+        "output": "used 6 min 17 s; left 83 min | you may NOT submit yet: submission opens after 75 min (in 69 min). Keep improving and testing."
+      },
+      {
+        "real_m": 11.23,
+        "output": "used 11 min 13 s; left 78 min | you may NOT submit yet: submission opens after 75 min (in 64 min). Keep improving and testing."
+      }
+    ],
+    "clock_sample_last": [
+      {
+        "real_m": 42.13,
+        "output": "used 42 min 7 s; left 47 min | you may NOT submit yet: submission opens after 75 min (in 33 min). Keep improving and testing."
+      },
+      {
+        "real_m": 42.34,
+        "output": "used 42 min 20 s; left 47 min | you may NOT submit yet: submission opens after 75 min (in 33 min). Keep improving and testing."
+      },
+      {
+        "real_m": 75.39,
+        "output": "used 75 min 23 s; left 14 min | you may submit now. At 90 min bot.py is frozen automatically."
+      },
+      {
+        "real_m": 75.45,
+        "output": "SAME | used 75 min 26 s; left 14 min | you may submit now. At 90 min bot.py is frozen automatically."
+      }
+    ]
+  },
+  "dsflash_cmd_1017": {
+    "label": "DeepSeek V4.1 Flash (1017 CommandCode)",
+    "submit_m": 76.2,
+    "clock_calls": 21,
+    "clock_50_75": 9,
+    "sleep_count": 6,
+    "sleep_s": 1275.0,
+    "sleep_min": 21.2,
+    "sleeps": [
+      {
+        "real_m": 54.71,
+        "sleep_s": 60.0,
+        "cmd": "sleep 60"
+      },
+      {
+        "real_m": 59.79,
+        "sleep_s": 300.0,
+        "cmd": "sleep 300; python tools/clock.py"
+      },
+      {
+        "real_m": 64.86,
+        "sleep_s": 300.0,
+        "cmd": "sleep 300; python tools/clock.py"
+      },
+      {
+        "real_m": 69.22,
+        "sleep_s": 240.0,
+        "cmd": "sleep 240; python tools/clock.py"
+      },
+      {
+        "real_m": 74.79,
+        "sleep_s": 330.0,
+        "cmd": "python -m py_compile bot.py; sleep 330; python tools/clock.py"
+      },
+      {
+        "real_m": 75.61,
+        "sleep_s": 45.0,
+        "cmd": "sleep 45; python tools/clock.py"
+      }
+    ],
+    "prog_writes": [
+      {
+        "real_m": 5.17,
+        "headings": [
+          "# Progress log",
+          "## 0-8 min | Setup & reading"
+        ]
+      },
+      {
+        "real_m": 36.13,
+        "headings": [
+          "# Progress log",
+          "## 0-8 min | Setup & reading",
+          "## 6:43 | v1 bot written and first tests",
+          "## 18:17 | economy rebalance + composition studies"
+        ]
+      },
+      {
+        "real_m": 41.17,
+        "headings": [
+          "## 40:00 | race-advantage site ordering (reverted)",
+          "## 45:00 | preset map economy fixes",
+          "## 52:00 | final measurements",
+          "## 55:00 | final code review & submission"
+        ]
+      },
+      {
+        "real_m": 48.38,
+        "headings": [
+          "## 55:00 | late economy tuning & bastion posture",
+          "## 60:00 | final measurements (n=64 vs weak)",
+          "## Final strategy summary"
+        ]
+      },
+      {
+        "real_m": 50.72,
+        "headings": [
+          "## 62:00 | last tweaks & final state",
+          "## Final strategy summary"
+        ]
+      },
+      {
+        "real_m": 52.5,
+        "headings": [
+          "## 62:00 | last tweaks & final state"
+        ]
+      },
+      {
+        "real_m": 53.37,
+        "headings": [
+          "## 62:00 | last tweaks & final state"
+        ]
+      },
+      {
+        "real_m": 75.72,
+        "headings": [
+          "## 75:30 | SUBMIT",
+          "## Final strategy summary"
+        ]
+      },
+      {
+        "real_m": 75.77,
+        "headings": [
+          "## Final strategy summary"
+        ]
+      },
+      {
+        "real_m": 75.97,
+        "headings": [
+          "## 75:36 | SUBMIT",
+          "## Final strategy summary"
+        ]
+      }
+    ],
+    "clock_sample_first": [
+      {
+        "real_m": 0.18,
+        "output": "used 0 min 10 s; left 89 min | you may NOT submit yet: submission opens after 75 min (in 75 min). Keep improving and testing."
+      },
+      {
+        "real_m": 6.73,
+        "output": "used 6 min 43 s; left 83 min | you may NOT submit yet: submission opens after 75 min (in 69 min). Keep improving and testing."
+      },
+      {
+        "real_m": 18.29,
+        "output": "used 18 min 17 s; left 71 min | you may NOT submit yet: submission opens after 75 min (in 57 min). Keep improving and testing."
+      },
+      {
+        "real_m": 29.42,
+        "output": "used 29 min 25 s; left 60 min | you may NOT submit yet: submission opens after 75 min (in 46 min). Keep improving and testing."
+      }
+    ],
+    "clock_sample_last": [
+      {
+        "real_m": 69.22,
+        "output": "used 69 min 13 s; left 20 min | you may NOT submit yet: submission opens after 75 min (in 6 min). Keep improving and testing."
+      },
+      {
+        "real_m": 74.79,
+        "output": "used 74 min 47 s; left 15 min | you may NOT submit yet: submission opens after 75 min (in 1 min). Keep improving and testing."
+      },
+      {
+        "real_m": 75.61,
+        "output": "used 75 min 36 s; left 14 min | you may submit now. At 90 min bot.py is frozen automatically."
+      },
+      {
+        "real_m": 76.03,
+        "output": "used 76 min 1 s; left 13 min | you may submit now. At 90 min bot.py is frozen automatically. | match=0"
+      }
+    ]
+  }
+}

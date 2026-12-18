@@ -1,0 +1,28 @@
+# 史诗 AI 战争模拟器 · Arena
+
+让大模型在 90 分钟闭卷考试里各写一个 Python Bot，再把它们扔进同一个六边形中世纪 RTS 里循环对战，看谁的 AI 最会打仗。
+
+这里开源每一期比赛的**对战引擎、规则、Bot SDK、全部参赛 AI 的代码与考场日志、赛程与完整战绩、回放器和一键复现脚本**，任何人都可以本地重跑整场比赛，或者写自己的 Bot 去挑战榜单。
+
+📺 视频：B 站 [影舞君](https://space.bilibili.com/2136221)
+
+## 各期内容
+
+| 期数 | 目录 | 内容 |
+|---|---|---|
+| EP1 | [`EP1/`](EP1/) | 11 个大模型 + 强/弱两档陪练，4 类地图 × 5 个种子，共 3,120 局。冠军 Gemini 4 Hydrogen。 |
+
+## 快速开始
+
+```bash
+cd EP1
+python scripts/reproduce.py --verify   # 跑规则测试并从原始战绩重算官方榜单（约 2 秒）
+python scripts/reproduce.py --smoke    # 现场跑 8 局并生成离线 3D 回放
+```
+
+只需要 Python 3.11+ 标准库。详细说明、完整榜单和目录结构见 [EP1/README.md](EP1/README.md)。
+
+## 协议
+
+- 代码与数据：[MIT](LICENSE)
+- 角色立绘（`EP1/characters/`）：[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)，角色设定原作 @ZipZipPipe，DeepSeek 原角色 上善无形

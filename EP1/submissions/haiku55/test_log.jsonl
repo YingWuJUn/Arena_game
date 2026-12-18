@@ -1,0 +1,19 @@
+{"n": 1, "time": "20261213-040625", "games": 16, "score": {"strong": [0, 0, 8], "weak": [0, 0, 8]}, "errors": 0, "timeouts": 0, "avg_ms": 0.376}
+{"n": 2, "time": "20261213-041101", "games": 16, "score": {"strong": [0, 0, 8], "weak": [1, 0, 7]}, "errors": 0, "timeouts": 0, "avg_ms": 1.421}
+{"n": 3, "time": "20261213-041206", "games": 16, "score": {"strong": [0, 0, 8], "weak": [1, 0, 7]}, "errors": 0, "timeouts": 0, "avg_ms": 1.054}
+{"n": 4, "time": "20261213-041401", "games": 16, "score": {"strong": [0, 0, 8], "weak": [0, 0, 8]}, "errors": 0, "timeouts": 0, "avg_ms": 5.547}
+{"n": 5, "time": "20261213-041429", "games": 16, "score": {"strong": [0, 0, 8], "weak": [1, 0, 7]}, "errors": 0, "timeouts": 0, "avg_ms": 6.174}
+{"n": 6, "time": "20261213-041610", "games": 16, "score": {"strong": [0, 0, 8], "weak": [1, 0, 7]}, "errors": 0, "timeouts": 0, "avg_ms": 2.617}
+{"n": 7, "time": "20261213-041659", "games": 16, "score": {"strong": [2, 0, 6], "weak": [6, 0, 2]}, "errors": 0, "timeouts": 0, "avg_ms": 2.487}
+{"n": 8, "time": "20261213-041801", "games": 16, "score": {"strong": [0, 0, 8], "weak": [1, 0, 7]}, "errors": 0, "timeouts": 0, "avg_ms": 2.723}
+{"n": 9, "time": "20261213-041811", "games": 48, "score": {"strong": [0, 0, 24], "weak": [6, 0, 18]}, "errors": 0, "timeouts": 0, "avg_ms": 2.836}
+{"n": 10, "time": "20261213-042035", "games": 8, "score": {"strong": [0, 0, 8]}, "errors": 0, "timeouts": 0, "avg_ms": 2.448}
+{"n": 11, "time": "20261213-042323", "games": 4, "score": {"strong": [0, 0, 4]}, "errors": 0, "timeouts": 0, "avg_ms": 2.788}
+{"n": 12, "time": "20261213-042617", "games": 2, "score": {"strong": [0, 0, 2]}, "errors": 0, "timeouts": 0, "avg_ms": 2.02}
+{"n": 13, "time": "20261213-042922", "games": 2, "score": {"strong": [0, 0, 2]}, "errors": 0, "timeouts": 0, "avg_ms": 1.87}
+{"n": 14, "time": "20261213-043748", "games": 16, "score": {"strong": [2, 0, 6], "weak": [8, 0, 0]}, "errors": 0, "timeouts": 0, "avg_ms": 2.356}
+{"n": 15, "time": "20261213-044014", "games": 4, "score": {"strong": [0, 0, 4]}, "errors": 0, "timeouts": 0, "avg_ms": 1.89}
+{"n": 16, "time": "20261213-044156", "games": 40, "score": {"strong": [1, 0, 19], "weak": [20, 0, 0]}, "errors": 0, "timeouts": 0, "avg_ms": 2.051}
+{"n": 17, "time": "20261213-044444", "games": 16, "score": {"strong": [0, 0, 8], "weak": [7, 0, 1]}, "errors": 0, "timeouts": 0, "avg_ms": 1.811}
+{"n": 18, "time": "20261213-044546", "games": 40, "score": {"strong": [0, 0, 20], "weak": [19, 0, 1]}, "errors": 0, "timeouts": 0, "avg_ms": 1.838}
+{"n": 19, "time": "20261213-052037", "games": 16, "score": {"strong": [0, 0, 8], "weak": [7, 0, 1]}, "errors": 0, "timeouts": 0, "avg_ms": 2.959}

@@ -1,0 +1,26 @@
+{
+  "name": "luna",
+  "display_name": "GPT-6 Luna",
+  "model": "openai/gpt-6-luna",
+  "engine": "opencode",
+  "variant": "max",
+  "minutes": 75.4,
+  "continues": 0,
+  "early_stop": false,
+  "fallback_to_last_valid": false,
+  "local_tests": 56,
+  "outside_access_audit": "passed",
+  "tokens": {
+    "steps": 261,
+    "input": 391502,
+    "output": 45914,
+    "reasoning": 103421,
+    "cache_read": 33523712,
+    "cache_write": 0,
+    "cost": 0.0,
+    "tool_calls": 323
+  },
+  "estimated_api_cost_usd": 0.4491,
+  "estimated_api_cost_cny": 3.0,
+  "cost_converted_from_list_price": true
+}

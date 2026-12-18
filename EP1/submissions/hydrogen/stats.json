@@ -1,0 +1,26 @@
+{
+  "name": "hydrogen",
+  "display_name": "Gemini 4 Hydrogen",
+  "model": "google-ai-plan/gemini-4-hydrogen",
+  "engine": "opencode",
+  "variant": "xhigh",
+  "minutes": 75.4,
+  "continues": 0,
+  "early_stop": false,
+  "fallback_to_last_valid": false,
+  "local_tests": 46,
+  "outside_access_audit": "passed",
+  "tokens": {
+    "steps": 225,
+    "input": 2365792,
+    "output": 416460,
+    "reasoning": 223499,
+    "cache_read": 99029974,
+    "cache_write": 0,
+    "cost": 0.0,
+    "tool_calls": 464
+  },
+  "estimated_api_cost_usd": 15.7756,
+  "estimated_api_cost_cny": 105.38,
+  "cost_converted_from_list_price": true
+}

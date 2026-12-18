@@ -1,0 +1,26 @@
+{
+  "name": "haiku55",
+  "display_name": "Claude Haiku 5.5",
+  "model": "anthropic/claude-haiku-5-5",
+  "engine": "opencode",
+  "variant": "max",
+  "minutes": 75.9,
+  "continues": 0,
+  "early_stop": false,
+  "fallback_to_last_valid": false,
+  "local_tests": 19,
+  "outside_access_audit": "passed",
+  "tokens": {
+    "steps": 139,
+    "input": 282,
+    "output": 58376,
+    "reasoning": 181067,
+    "cache_read": 33783674,
+    "cache_write": 1508266,
+    "cost": 3.0595449100000014,
+    "tool_calls": 202
+  },
+  "estimated_api_cost_usd": 3.0595,
+  "estimated_api_cost_cny": 20.44,
+  "cost_converted_from_list_price": false
+}

@@ -1,0 +1,26 @@
+{
+  "name": "ember11",
+  "display_name": "Muse Ember 1.1",
+  "model": "commandcode/meta/muse-ember-1.1:free",
+  "engine": "opencode",
+  "variant": "max",
+  "minutes": 78.6,
+  "continues": 0,
+  "early_stop": false,
+  "fallback_to_last_valid": false,
+  "local_tests": 80,
+  "outside_access_audit": "passed",
+  "tokens": {
+    "steps": 326,
+    "input": 406441,
+    "output": 67837,
+    "reasoning": 103258,
+    "cache_read": 36342072,
+    "cache_write": 0,
+    "cost": 0.0,
+    "tool_calls": 335
+  },
+  "estimated_api_cost_usd": 0.161,
+  "estimated_api_cost_cny": 1.08,
+  "cost_converted_from_list_price": true
+}

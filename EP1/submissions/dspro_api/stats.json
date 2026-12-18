@@ -1,0 +1,26 @@
+{
+  "name": "dspro_api",
+  "display_name": "DeepSeek V4 Pro",
+  "model": "deepseek/deepseek-v4-pro",
+  "engine": "opencode",
+  "variant": "max",
+  "minutes": 75.3,
+  "continues": 0,
+  "early_stop": false,
+  "fallback_to_last_valid": false,
+  "local_tests": 183,
+  "outside_access_audit": "passed",
+  "tokens": {
+    "steps": 548,
+    "input": 452752,
+    "output": 131172,
+    "reasoning": 216015,
+    "cache_read": 270476160,
+    "cache_write": 0,
+    "cost": 6.936722099999995,
+    "tool_calls": 557
+  },
+  "estimated_api_cost_usd": 6.9367,
+  "estimated_api_cost_cny": 46.34,
+  "cost_converted_from_list_price": false
+}

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>史诗AI战争模拟器 · 积分榜与回放</title>
+<style>
+  :root { --bg:#14161a; --panel:#1d2026; --line:#2b3038; --ink:#e8e6df; --mute:#9a978f; --p0:#4f8fe6; --p1:#e0694f; --up:#7cc47a; --down:#d9786a; }
+  * { box-sizing:border-box; min-width:0; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:14px/1.55 system-ui, "Microsoft YaHei", sans-serif; }
+  header { padding:18px 20px 10px; max-width:1180px; margin:0 auto; }
+  header h1 { margin:0; font-size:20px; font-weight:600; }
+  header p { margin:4px 0 0; color:var(--mute); }
+  main { max-width:1180px; margin:0 auto; padding:0 20px 40px; display:flex; flex-direction:column; gap:18px; }
+  section { background:var(--panel); border-radius:8px; padding:14px 16px; }
+  h2 { font-size:15px; margin:0 0 10px; font-weight:600; }
+  table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; }
+  th, td { padding:7px 8px; text-align:left; border-bottom:1px solid var(--line); white-space:nowrap; }
+  th { color:var(--mute); font-weight:500; font-size:12px; }
+  td.num, th.num { text-align:right; }
+  tbody tr:hover { background:#232730; }
+  #board tbody tr { cursor:pointer; }
+  #board tr.sel { background:#2a3140; }
+  .note { color:var(--mute); font-size:12px; margin-left:6px; }
+  .spar td:nth-child(2) b { color:var(--mute); font-weight:500; }
+  .up { color:var(--up); } .down { color:var(--down); }
+  .p0 { color:var(--p0); } .p1 { color:var(--p1); }
+  .win { font-weight:700; } .lose { opacity:.6; }
+  .bar { display:inline-block; height:8px; border-radius:2px; vertical-align:middle; margin-left:6px; }
+  .filters { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-bottom:10px; }
+  label { color:var(--mute); font-size:13px; display:flex; gap:6px; align-items:center; }
+  select, button { background:#2b3038; color:var(--ink); border:1px solid #3a404a; border-radius:4px; padding:4px 8px; font:inherit; min-height:32px; cursor:pointer; }
+  a.play { color:var(--ink); background:#2f4a6e; padding:3px 10px; border-radius:4px; text-decoration:none; }
+  a.play:hover { background:#3c5f8c; }
+  #h2h { color:var(--mute); margin:0 0 8px; min-height:22px; }
+  #pager { display:flex; gap:8px; align-items:center; justify-content:flex-end; margin-top:10px; color:var(--mute); }
+  .scroll { overflow-x:auto; }
+  .rounds { display:inline-block; min-width:38px; text-align:right; }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="ttl">史诗AI战争模拟器</h1>
+  <p id="sub"></p>
+</header>
+<main>
+  <section>
+    <h2>积分榜</h2>
+    <p class="note" style="margin:0 0 8px" id="rule"></p>
+    <div class="scroll"><table id="board">
+      <thead><tr><th class="num">名次</th><th>bot</th><th class="num">积分</th><th class="num">胜</th><th class="num">平</th><th class="num">负</th><th class="num">胜率</th><th class="num">BT 评分</th><th class="num">平均回合</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+    <p class="note" style="margin:8px 0 0">点一行可以只看这个 bot 的对局。</p>
+  </section>
+
+  <section>
+    <h2>全部对局</h2>
+    <div class="filters">
+      <label>选手 <select id="fa"></select></label>
+      <label>对手 <select id="fb"></select></label>
+      <label>地图 <select id="ft"></select></label>
+      <label>结束方式 <select id="fr"></select></label>
+      <label>排序 <select id="fs">
+        <option value="id">按编号</option><option value="r-">回合数 多→少</option><option value="r+">回合数 少→多</option>
+      </select></label>
+      <button id="reset">清空筛选</button>
+    </div>
+    <p id="h2h"></p>
+    <div class="scroll"><table id="games">
+      <thead><tr><th class="num">#</th><th>地图</th><th>蓝方</th><th></th><th>红方</th><th>结果</th><th class="num">回合数</th><th></th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+    <div id="pager"><span id="pinfo"></span><button id="prev">上一页</button><button id="next">下一页</button></div>
+  </section>
+</main>
+<script>
+const D = /*SITE_DATA*/null;
+const $ = id => document.getElementById(id);
+const nm = b => D.names[b] || b;
+const PAGE = 60;
+let page = 0;
+
+$('ttl').textContent = `史诗AI战争模拟器 · ${D.title} 积分榜与回放`;
+$('sub').textContent = `${D.board.length} 个 bot 循环赛，共 ${D.games.length} 局（每对 ${D.games.length * 2 / D.board.length / (D.board.length - 1)} 局：20 张图 × 交换出生点）`;
+$('rule').textContent = `积分 = 胜场 − ${nm(D.baseline)}的胜场（${D.baseline_wins}）。每个 bot 场次相同，平局不计分。`;
+
+// leaderboard
+const maxAbs = Math.max(...D.board.map(r => Math.abs(r.score)), 1);
+let rank = 0, prev = null;
+$('board').tBodies[0].innerHTML = D.board.map((r, i) => {
+  if (r.score !== prev) { rank = i + 1; prev = r.score; }
+  const cls = r.score > 0 ? 'up' : r.score < 0 ? 'down' : '';
+  const w = Math.round(60 * Math.abs(r.score) / maxAbs);
+  return `<tr data-bot="${r.bot}" class="${r.sparring ? 'spar' : ''}">
+    <td class="num">${rank}</td>
+    <td><b>${r.name}</b><span class="note">${r.note}</span></td>
+    <td class="num ${cls}">${r.score > 0 ? '+' : ''}${r.score}<span class="bar" style="width:${w}px;background:${r.score >= 0 ? 'var(--up)' : 'var(--down)'}"></span></td>
+    <td class="num">${r.w}</td><td class="num">${r.d}</td><td class="num">${r.l}</td>
+    <td class="num">${(100 * (r.w + r.d / 2) / r.n).toFixed(1)}%</td>
+    <td class="num">${r.rating == null ? '' : r.rating.toFixed(0)}</td>
+    <td class="num">${r.avg_rounds}</td></tr>`;
+}).join('');
+$('board').tBodies[0].onclick = e => {
+  const tr = e.target.closest('tr'); if (!tr) return;
+  $('fa').value = tr.dataset.bot; $('fb').value = ''; page = 0; render();
+  $('games').scrollIntoView({ behavior: 'smooth' });
+};
+
+// filters
+const bots = D.board.map(r => r.bot);
+const opt = (v, t) => `<option value="${v}">${t}</option>`;
+$('fa').innerHTML = opt('', '全部') + bots.map(b => opt(b, nm(b))).join('');
+$('fb').innerHTML = opt('', '全部') + bots.map(b => opt(b, nm(b))).join('');
+$('ft').innerHTML = opt('', '全部') + Object.entries(D.themes).map(([k, v]) => opt(k, v)).join('');
+const reasons = [...new Set(D.games.map(g => g[6]))];
+$('fr').innerHTML = opt('', '全部') + reasons.map(k => opt(k, D.reasons[k] || k)).join('');
+for (const id of ['fa', 'fb', 'ft', 'fr', 'fs']) $(id).onchange = () => { page = 0; render(); };
+$('reset').onclick = () => { for (const id of ['fa', 'fb', 'ft', 'fr']) $(id).value = ''; $('fs').value = 'id'; page = 0; render(); };
+$('prev').onclick = () => { if (page > 0) { page--; render(); } };
+$('next').onclick = () => { page++; render(); };
+
+function filtered() {
+  const a = $('fa').value, b = $('fb').value, t = $('ft').value, r = $('fr').value;
+  let g = D.games.filter(x =>
+    (!a || x[3] === a || x[4] === a) &&
+    (!b || x[3] === b || x[4] === b) &&
+    (!t || x[1] === t) && (!r || x[6] === r));
+  const s = $('fs').value;
+  if (s === 'r-') g = g.slice().sort((p, q) => q[7] - p[7]);
+  if (s === 'r+') g = g.slice().sort((p, q) => p[7] - q[7]);
+  return g;
+}
+
+function render() {
+  for (const tr of $('board').tBodies[0].rows) tr.classList.toggle('sel', tr.dataset.bot === $('fa').value);
+  const g = filtered();
+  const a = $('fa').value, b = $('fb').value;
+  if (a && b && a !== b) {
+    let w = 0, l = 0, d = 0;
+    for (const x of g) { const s = x[3] === a ? 0 : 1; if (x[5] === -1) d++; else if (x[5] === s) w++; else l++; }
+    $('h2h').innerHTML = `<b>${nm(a)}</b> 对 <b>${nm(b)}</b>：${w} 胜 ${d} 平 ${l} 负`;
+  } else if (a) {
+    let w = 0, n = 0, rr = 0;
+    for (const x of g) { n++; rr += x[7]; if (x[5] !== -1 && (x[5] === 0 ? x[3] : x[4]) === a) w++; }
+    $('h2h').innerHTML = `<b>${nm(a)}</b>：${n} 局，${w} 胜，平均 ${n ? (rr / n).toFixed(1) : 0} 回合`;
+  } else $('h2h').textContent = `共 ${g.length} 局，平均 ${(g.reduce((s, x) => s + x[7], 0) / (g.length || 1)).toFixed(1)} 回合`;
+
+  const pages = Math.max(1, Math.ceil(g.length / PAGE));
+  page = Math.min(page, pages - 1);
+  const rows = g.slice(page * PAGE, (page + 1) * PAGE);
+  $('games').tBodies[0].innerHTML = rows.map(x => {
+    const [id, th, seed, b0, b1, win, why, rounds, file] = x;
+    const c0 = win === 0 ? 'win' : win === 1 ? 'lose' : '', c1 = win === 1 ? 'win' : win === 0 ? 'lose' : '';
+    const res = win === -1 ? '平局' : `${nm(win === 0 ? b0 : b1)} 胜`;
+    return `<tr><td class="num">${id}</td><td>${D.themes[th] || th} #${seed}</td>
+      <td class="p0 ${c0}">${nm(b0)}</td><td style="color:var(--mute)">vs</td><td class="p1 ${c1}">${nm(b1)}</td>
+      <td>${res}<span class="note">${D.reasons[why] || why}</span></td>
+      <td class="num"><span class="rounds">${rounds}</span> 回合</td>
+      <td><a class="play" href="viewer.html?r=${encodeURIComponent(file)}" target="_blank">▶ 回放</a></td></tr>`;
+  }).join('') || `<tr><td colspan="8" style="color:var(--mute)">没有符合条件的对局</td></tr>`;
+  $('pinfo').textContent = `第 ${page + 1} / ${pages} 页`;
+  $('prev').disabled = page === 0; $('next').disabled = page >= pages - 1;
+}
+render();
+</script>
+</body>
+</html>

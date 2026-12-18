@@ -1,0 +1,14 @@
+﻿ai_rank,id,name,is_benchmark,model_id,thinking,score_0base,plain_0base,swamp_0base,guild_0base,bastion_0base,score_1000base,plain_1000base,swamp_1000base,guild_1000base,bastion_1000base,wins,draws,losses,win_rate_pct,vs_strong_w,vs_strong_l,timeouts,timeout_pct,avg_ms,local_tests,exam_minutes,api_cost_usd,api_cost_cny,sub_cost_cny,sub_plan
+1,hydrogen,Gemini 4 Hydrogen,False,google-ai-plan/gemini-4-hydrogen,xhigh,983.1,1264.0,1075.6,1989.5,889.0,1512.0,1593.5,1605.7,1817.3,1570.1,447,0,33,93.12,34,6,2034,2.41,11.36,46,75.4,15.78,105.38,2.2,Google Antigravity Ultra 20×
+2,terra,GPT-6.1 Terra,False,openai/gpt-6.1-terra,xhigh,793.4,1117.1,947.7,1863.3,489.0,1283.6,1416.6,1451.8,1665.4,1088.5,378,0,102,78.75,18,22,28,0.02,2.6,485,87.7,1.02,6.83,0.27,Codex Pro $500
+,sparring_strong,强档陪练,True,,,793.4,1184.5,994.8,1731.2,481.4,1283.6,1497.9,1508.4,1506.3,1079.3,378,0,102,78.75,,,4,0.0,2.35,,,,,,
+3,ember11,Muse Ember 1.1,False,commandcode/meta/muse-ember-1.1:free,max,697.9,872.9,725.0,1402.0,904.3,1168.6,1122.6,1183.5,1110.0,1588.6,331,0,149,68.96,10,30,99,0.1,5.55,80,78.6,0.16,1.08,1.08,API 原价（暂无折算）
+4,sonnet55,Claude Sonnet 5.5,False,anthropic/claude-sonnet-5-5,max,658.3,906.4,707.7,1344.3,695.3,1121.0,1163.0,1162.8,1040.4,1336.9,310,0,170,64.58,12,28,50,0.04,3.77,98,76.1,14.07,93.98,2.57,Claude Ultra
+5,dsflash_api,DeepSeek V4.1 Flash (1214),False,deepseek/deepseek-flash,max,631.6,822.0,613.9,1592.2,539.6,1088.7,1061.4,1049.8,1338.9,1149.5,295,1,184,61.56,7,33,0,0.0,2.24,119,76.6,0.76,5.07,0.51,Command Code GOAT
+6,ergo10,Ergo 1.0,False,orcarouter/amazon/ergo-1.0,max,505.2,847.6,605.3,1353.9,184.8,936.6,1092.2,1039.4,1052.0,722.2,227,0,253,47.29,7,33,494,0.44,6.02,160,75.8,8.56,57.19,28.59,Command Code GOAT
+7,luna,GPT-6 Luna,False,openai/gpt-6-luna,max,501.4,656.4,426.0,1296.2,504.3,932.0,861.9,823.5,982.5,1106.9,225,0,255,46.88,6,34,3760,3.67,16.14,56,75.4,0.45,3.0,0.1,Codex Pro $500
+8,haiku55,Claude Haiku 5.5,False,anthropic/claude-haiku-5-5,max,486.2,872.9,639.5,1162.3,200.7,913.7,1122.6,1080.7,821.3,741.3,217,0,263,45.21,2,38,171,0.12,4.0,19,75.9,3.06,20.44,0.62,Claude Ultra
+9,minimaxm4,MiniMax M4,False,orcarouter/minimax/minimax-m4,max,279.9,174.5,212.2,981.3,294.8,665.2,281.7,566.1,603.4,854.6,119,3,358,25.1,1,39,2132,1.67,8.73,60,90.0,2.6,17.35,7.29,MiniMax M Plan Scale
+10,dspro_api,DeepSeek V4 Pro,False,deepseek/deepseek-v4-pro,max,233.3,266.6,159.4,843.6,200.7,609.2,392.6,502.5,437.6,741.3,101,2,377,21.25,1,39,13,0.01,4.46,183,75.3,6.94,46.34,23.17,Command Code GOAT
+11,qwen4max,Qwen4 Max,False,orcarouter/qwen/qwen4-max,xhigh,113.2,83.3,-126.0,439.8,216.3,464.6,171.8,158.9,-48.7,760.1,60,0,420,12.5,2,38,411,0.39,6.21,82,77.0,6.94,46.33,7.23,阿里·百炼 Token Plan Pro
+,sparring_weak,弱档陪练,True,,,0.0,0.0,0.0,0.0,0.0,328.3,71.6,310.6,-578.3,499.7,29,0,451,6.04,2,38,1,0.0,1.37,,,,,,

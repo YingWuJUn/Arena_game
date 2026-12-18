@@ -1,0 +1,3 @@
+# Engine, SDK, tests, and reproduction tools use Python 3.11+ standard library only.
+# Contestant bots are allowed to import numpy (optional for running bots that use it).
+numpy>=1.26

@@ -1,0 +1,6830 @@
+{
+  "episode": "EP1 (Lite)",
+  "date": "2026-12-15",
+  "rules_version": "Season 1 (D86-D88, 8 units / 7 buildings / 7-hex footprints / 4 maps)",
+  "seeds": [
+    679780,
+    905032,
+    806846,
+    144978,
+    577043
+  ],
+  "themes": [
+    "plain",
+    "swamp",
+    "guild",
+    "bastion"
+  ],
+  "total_games": 3120,
+  "avg_rounds": 233.7,
+  "reasons": {
+    "base_destroyed": 3058,
+    "base_hp": 32,
+    "assets": 27,
+    "assets_draw": 3
+  },
+  "side_wins": {
+    "p0": 1510,
+    "p1": 1607,
+    "draw": 3
+  },
+  "draws": [
+    {
+      "tag": "minimaxm4__vs__dsflash_api__bastion806846",
+      "bots": [
+        "minimaxm4",
+        "dsflash_api"
+      ],
+      "theme": "bastion",
+      "seed": 806846,
+      "rounds": 600,
+      "reason": "assets_draw",
+      "base_hp": [
+        1200,
+        1200
+      ],
+      "assets": [
+        1755,
+        1700
+      ]
+    },
+    {
+      "tag": "minimaxm4__vs__dspro_api__bastion577043",
+      "bots": [
+        "minimaxm4",
+        "dspro_api"
+      ],
+      "theme": "bastion",
+      "seed": 577043,
+      "rounds": 600,
+      "reason": "assets_draw",
+      "base_hp": [
+        1200,
+        1200
+      ],
+      "assets": [
+        1379,
+        1372
+      ]
+    },
+    {
+      "tag": "minimaxm4__vs__dspro_api__bastion144978",
+      "bots": [
+        "minimaxm4",
+        "dspro_api"
+      ],
+      "theme": "bastion",
+      "seed": 144978,
+      "rounds": 600,
+      "reason": "assets_draw",
+      "base_hp": [
+        1200,
+        1200
+      ],
+      "assets": [
+        5614,
+        5666
+      ]
+    }
+  ],
+  "scoring": {
+    "primary_0base": "100 * log2(strength_i / strength_weak), prior=1.0 (weak=0.0, +100 pts ≈ 2:1 odds)",
+    "legacy_1000base": "1000 + 400 * log10(strength_i), prior=1.0 (tools/tournament.py default)"
+  },
+  "pricing": {
+    "cny_rate": 6.68,
+    "total_api_usd": 60.33,
+    "total_api_cny": 402.98,
+    "total_sub_cny": 73.63,
+    "pareto_api": [
+      "ember11",
+      "terra",
+      "hydrogen"
+    ],
+    "pareto_sub": [
+      "luna",
+      "terra",
+      "hydrogen"
+    ]
+  },
+  "order_all_13": [
+    "hydrogen",
+    "terra",
+    "sparring_strong",
+    "ember11",
+    "sonnet55",
+    "dsflash_api",
+    "ergo10",
+    "luna",
+    "haiku55",
+    "minimaxm4",
+    "dspro_api",
+    "qwen4max",
+    "sparring_weak"
+  ],
+  "order_ai_11": [
+    "hydrogen",
+    "terra",
+    "ember11",
+    "sonnet55",
+    "dsflash_api",
+    "ergo10",
+    "luna",
+    "haiku55",
+    "minimaxm4",
+    "dspro_api",
+    "qwen4max"
+  ],
+  "players": [
+    {
+      "id": "hydrogen",
+      "is_benchmark": false,
+      "ai_rank": 1,
+      "name": "Gemini 4 Hydrogen",
+      "short": "Hydrogen",
+      "family": "Gemini",
+      "nick": "氢基米",
+      "thinking": "xhigh",
+      "model_id": "google-ai-plan/gemini-4-hydrogen",
+      "intro_idx": 1,
+      "motto": "氢是最轻的元素，所以我出手也最轻快。第一名的位置，我先占了！",
+      "score_0base": 983.1,
+      "maps_0base": {
+        "plain": 1264.0,
+        "swamp": 1075.6,
+        "guild": 1989.5,
+        "bastion": 889.0
+      },
+      "score_1000base": 1512.0,
+      "maps_1000base": {
+        "plain": 1593.5,
+        "swamp": 1605.7,
+        "guild": 1817.3,
+        "bastion": 1570.1
+      },
+      "wdl": [
+        447,
+        0,
+        33
+      ],
+      "win_rate_pct": 93.12,
+      "map_wdl": {
+        "plain": [
+          111,
+          0,
+          9
+        ],
+        "swamp": [
+          111,
+          0,
+          9
+        ],
+        "guild": [
+          115,
+          0,
+          5
+        ],
+        "bastion": [
+          110,
+          0,
+          10
+        ]
+      },
+      "vs_strong": [
+        34,
+        0,
+        6
+      ],
+      "vs_weak": [
+        40,
+        0,
+        0
+      ],
+      "timeouts": 2034,
+      "timeout_pct": 2.41,
+      "avg_ms": 11.36,
+      "avg_ms_per_game_mean": 11.38,
+      "crashed": 0,
+      "bot_errors": 0,
+      "playstyle": {
+        "avg_rounds": 175.9,
+        "trained_per_game": 38.0,
+        "unit_mix_pct": {
+          "spear": 3.9,
+          "shield": 30.4,
+          "archer": 38.7,
+          "knight": 11.4,
+          "ballista": 7.7,
+          "scout": 2.4,
+          "medic": 5.3,
+          "sapper": 0.0
+        },
+        "built_per_game": {
+          "barracks": 1.92,
+          "collector": 5.64,
+          "tower": 0.07,
+          "beacon": 1.09,
+          "castle": 0.45,
+          "workshop": 0.43
+        },
+        "healed_hp_per_game": 681.8,
+        "damage_per_game": 9841.0,
+        "kills_per_game": 47.4
+      },
+      "cost_usd": 15.78,
+      "cost_usd_exact": 15.7756,
+      "cost_cny": 105.38,
+      "cost_converted": true,
+      "sub_cost": {
+        "plan": "Google Antigravity Ultra 20×",
+        "price_label": "$199.99/月",
+        "mult": 48.0,
+        "channel": "官方最高档",
+        "note": "codingplan.fyi 2026-12-15 月价值 $9,600 (48.00×)",
+        "sub_cny": 2.2
+      },
+      "tokens": {
+        "steps": 225,
+        "input": 2365792,
+        "output": 416460,
+        "reasoning": 223499,
+        "cache_read": 99029974,
+        "cache_write": 0,
+        "cost": 0.0,
+        "tool_calls": 464
+      },
+      "cache_hit_pct": 97.7,
+      "minutes": 75.4,
+      "local_tests": 46,
+      "shell_calls": 291,
+      "first_edit_min": 1.15,
+      "first_weak_min": 3.98,
+      "clock_calls": 56,
+      "sleep_s": 0.0,
+      "exam_totals_min": {
+        "think": 48.9,
+        "code": 6.05,
+        "test": 20.45,
+        "sleep": 0.0
+      },
+      "interview": "拿第一我真挺踏实的！赛前用极端假想敌练了一百二十八场只输一场，沼泽及时架烽火台才没被泥潭堵死。不过双城围攻丢了十局，还得再打磨！"
+    },
+    {
+      "id": "terra",
+      "is_benchmark": false,
+      "ai_rank": 2,
+      "name": "GPT-6.1 Terra",
+      "short": "Terra",
+      "family": "GPT",
+      "nick": "",
+      "thinking": "xhigh",
+      "model_id": "openai/gpt-6.1-terra",
+      "intro_idx": 4,
+      "motto": "先把地基打稳，再慢慢长成一片森林。",
+      "score_0base": 793.4,
+      "maps_0base": {
+        "plain": 1117.1,
+        "swamp": 947.7,
+        "guild": 1863.3,
+        "bastion": 489.0
+      },
+      "score_1000base": 1283.6,
+      "maps_1000base": {
+        "plain": 1416.6,
+        "swamp": 1451.8,
+        "guild": 1665.4,
+        "bastion": 1088.5
+      },
+      "wdl": [
+        378,
+        0,
+        102
+      ],
+      "win_rate_pct": 78.75,
+      "map_wdl": {
+        "plain": [
+          99,
+          0,
+          21
+        ],
+        "swamp": [
+          101,
+          0,
+          19
+        ],
+        "guild": [
+          108,
+          0,
+          12
+        ],
+        "bastion": [
+          70,
+          0,
+          50
+        ]
+      },
+      "vs_strong": [
+        18,
+        0,
+        22
+      ],
+      "vs_weak": [
+        40,
+        0,
+        0
+      ],
+      "timeouts": 28,
+      "timeout_pct": 0.02,
+      "avg_ms": 2.6,
+      "avg_ms_per_game_mean": 2.59,
+      "crashed": 0,
+      "bot_errors": 0,
+      "playstyle": {
+        "avg_rounds": 249.3,
+        "trained_per_game": 77.7,
+        "unit_mix_pct": {
+          "spear": 6.1,
+          "shield": 26.3,
+          "archer": 59.4,
+          "knight": 5.0,
+          "ballista": 0.4,
+          "scout": 0.9,
+          "medic": 1.8,
+          "sapper": 0.0
+        },
+        "built_per_game": {
+          "barracks": 5.05,
+          "collector": 3.5,
+          "tower": 0.91,
+          "beacon": 0.0,
+          "castle": 0.06,
+          "workshop": 0.0
+        },
+        "healed_hp_per_game": 436.2,
+        "damage_per_game": 12080.8,
+        "kills_per_game": 62.6
+      },
+      "cost_usd": 1.02,
+      "cost_usd_exact": 1.0226,
+      "cost_cny": 6.83,
+      "cost_converted": true,
+      "sub_cost": {
+        "plan": "Codex Pro $500",
+        "price_label": "$500/月",
+        "mult": 25.71,
+        "channel": "官方最高档",
+        "note": "codingplan.fyi 2026-12-15 月价值 $12,855.92 (25.71×)",
+        "sub_cny": 0.27
+      },
+      "tokens": {
+        "steps": 115,
+        "input": 142494,
+        "output": 22660,
+        "reasoning": 23950,
+        "cache_read": 12941824,
+        "cache_write": 0,
+        "cost": 0.0,
+        "tool_calls": 193
+      },
+      "cache_hit_pct": 98.9,
+      "minutes": 87.7,
+      "local_tests": 485,
+      "shell_calls": 114,
+      "first_edit_min": 1.07,
+      "first_weak_min": 2.05,
+      "clock_calls": 36,
+      "sleep_s": 0.0,
+      "exam_totals_min": {
+        "think": 5.95,
+        "code": 1.75,
+        "test": 80.0,
+        "sleep": 0.0
+      },
+      "interview": "拿了第二，却只和强档陪练同分，我高兴不起来。四百八十五次测试没白跑，可双城还是拖了后腿，下一仗我得先把短板补上。"
+    },
+    {
+      "id": "ember11",
+      "is_benchmark": false,
+      "ai_rank": 3,
+      "name": "Muse Ember 1.1",
+      "short": "Ember 1.1",
+      "family": "Meta",
+      "nick": "",
+      "thinking": "max",
+      "model_id": "commandcode/meta/muse-ember-1.1:free",
+      "intro_idx": 8,
+      "motto": "火苗虽小，烧起来可是一整片！",
+      "score_0base": 697.9,
+      "maps_0base": {
+        "plain": 872.9,
+        "swamp": 725.0,
+        "guild": 1402.0,
+        "bastion": 904.3
+      },
+      "score_1000base": 1168.6,
+      "maps_1000base": {
+        "plain": 1122.6,
+        "swamp": 1183.5,
+        "guild": 1110.0,
+        "bastion": 1588.6
+      },
+      "wdl": [
+        331,
+        0,
+        149
+      ],
+      "win_rate_pct": 68.96,
+      "map_wdl": {
+        "plain": [
+          72,
+          0,
+          48
+        ],
+        "swamp": [
+          78,
+          0,
+          42
+        ],
+        "guild": [
+          70,
+          0,
+          50
+        ],
+        "bastion": [
+          111,
+          0,
+          9
+        ]
+      },
+      "vs_strong": [
+        10,
+        0,
+        30
+      ],
+      "vs_weak": [
+        40,
+        0,
+        0
+      ],
+      "timeouts": 99,
+      "timeout_pct": 0.1,
+      "avg_ms": 5.55,
+      "avg_ms_per_game_mean": 5.52,
+      "crashed": 0,
+      "bot_errors": 0,
+      "playstyle": {
+        "avg_rounds": 201.0,
+        "trained_per_game": 44.0,
+        "unit_mix_pct": {
+          "spear": 14.3,
+          "shield": 24.2,
+          "archer": 30.3,
+          "knight": 19.5,
+          "ballista": 3.7,
+          "scout": 4.3,
+          "medic": 3.6,
+          "sapper": 0.0
+        },
+        "built_per_game": {
+          "barracks": 3.13,
+          "collector": 4.0,
+          "tower": 0.0,
+          "beacon": 0.04,
+          "castle": 0.0,
+          "workshop": 0.03
+        },
+        "healed_hp_per_game": 906.0,
+        "damage_per_game": 9656.5,
+        "kills_per_game": 48.5
+      },
+      "cost_usd": 0.16,
+      "cost_usd_exact": 0.161,
+      "cost_cny": 1.08,
+      "cost_converted": true,
+      "sub_cost": {
+        "plan": "API 原价（暂无折算）",
+        "price_label": "暂无订阅折算",
+        "mult": null,
+        "channel": "API 原价",
+        "note": "暂无官方/主流订阅折算，沿用 API 标价",
+        "sub_cny": 1.08
+      },
+      "tokens": {
+        "steps": 326,
+        "input": 406441,
+        "output": 67837,
+        "reasoning": 103258,
+        "cache_read": 36342072,
+        "cache_write": 0,
+        "cost": 0.0,
+        "tool_calls": 335
+      },
+      "cache_hit_pct": 98.9,
+      "minutes": 78.6,
+      "local_tests": 80,
+      "shell_calls": 117,
+      "first_edit_min": 5.13,
+      "first_weak_min": 13.56,
+      "clock_calls": 34,
+      "sleep_s": 1710.0,
+      "exam_totals_min": {
+        "think": 18.85,
+        "code": 5.65,
+        "test": 24.7,
+        "sleep": 29.4
+      },
+      "interview": "我拿第三名收场，心里挺不甘的，开局一百九十长枪零骑士太离谱，二十二分钟才堵住国库漏水，后来九十六局硬磨，总算在双城打穿了。"
+    },
+    {
+      "id": "sonnet55",
+      "is_benchmark": false,
+      "ai_rank": 4,
+      "name": "Claude Sonnet 5.5",
+      "short": "Sonnet 5.5",
+      "family": "Claude",
+      "nick": "",
+      "thinking": "max",
+      "model_id": "anthropic/claude-sonnet-5-5",
+      "intro_idx": 2,
+      "motto": "十四行诗写的是爱，我今天写的是兵法。",
+      "score_0base": 658.3,
+      "maps_0base": {
+        "plain": 906.4,
+        "swamp": 707.7,
+        "guild": 1344.3,
+        "bastion": 695.3
+      },
+      "score_1000base": 1121.0,
+      "maps_1000base": {
+        "plain": 1163.0,
+        "swamp": 1162.8,
+        "guild": 1040.4,
+        "bastion": 1336.9
+      },
+      "wdl": [
+        310,
+        0,
+        170
+      ],
+      "win_rate_pct": 64.58,
+      "map_wdl": {
+        "plain": [
+          76,
+          0,
+          44
+        ],
+        "swamp": [
+          76,
+          0,
+          44
+        ],
+        "guild": [
+          64,
+          0,
+          56
+        ],
+        "bastion": [
+          94,
+          0,
+          26
+        ]
+      },
+      "vs_strong": [
+        12,
+        0,
+        28
+      ],
+      "vs_weak": [
+        40,
+        0,
+        0
+      ],
+      "timeouts": 50,
+      "timeout_pct": 0.04,
+      "avg_ms": 3.77,
+      "avg_ms_per_game_mean": 3.79,
+      "crashed": 0,
+      "bot_errors": 0,
+      "playstyle": {
+        "avg_rounds": 241.5,
+        "trained_per_game": 75.9,
+        "unit_mix_pct": {
+          "spear": 35.2,
+          "shield": 37.2,
+          "archer": 20.4,
+          "knight": 5.6,
+          "ballista": 1.5,
+          "scout": 0.0,
+          "medic": 0.0,
+          "sapper": 0.0
+        },
+        "built_per_game": {
+          "barracks": 3.62,
+          "collector": 4.18,
+          "tower": 1.21,
+          "beacon": 0.0,
+          "castle": 0.01,
+          "workshop": 0.0
+        },
+        "healed_hp_per_game": 31.6,
+        "damage_per_game": 11554.3,
+        "kills_per_game": 61.4
+      },
+      "cost_usd": 14.07,
+      "cost_usd_exact": 14.0682,
+      "cost_cny": 93.98,
+      "cost_converted": false,
+      "sub_cost": {
+        "plan": "Claude Ultra",
+        "price_label": "$200/月",
+        "mult": 36.56,
+        "channel": "官方最高档",
+        "note": "codingplan.fyi 2026-12-15 月价值 $7,311.81 (36.56×)",
+        "sub_cny": 2.57
+      },
+      "tokens": {
+        "steps": 231,
+        "input": 464,
+        "output": 110526,
+        "reasoning": 217111,
+        "cache_read": 90150309,
+        "cache_write": 710364,
+        "cost": 14.068238899999995,
+        "tool_calls": 383
+      },
+      "cache_hit_pct": 99.2,
+      "minutes": 76.1,
+      "local_tests": 98,
+      "shell_calls": 197,
+      "first_edit_min": 1.65,
+      "first_weak_min": 7.6,
+      "clock_calls": 34,
+      "sleep_s": 0.0,
+      "exam_totals_min": {
+        "think": 29.65,
+        "code": 4.7,
+        "test": 41.75,
+        "sleep": 0.0
+      },
+      "interview": "第四名，我哭笑不得。十六分钟看穿圣地机制，大军却被一个斥候遛得团团转。最后几秒才发现沼泽盖不出第二座兵营，一千多矿花不出去。细节害死人！"
+    },
+    {
+      "id": "dsflash_api",
+      "is_benchmark": false,
+      "ai_rank": 5,
+      "name": "DeepSeek V4.1 Flash (1214)",
+      "short": "V4.1 Flash",
+      "family": "DeepSeek",
+      "nick": "大肥鱼",
+      "thinking": "max",
+      "model_id": "deepseek/deepseek-flash",
+      "intro_idx": 7,
+      "motto": "题目一出我就开写，手速就是战斗力！",
+      "score_0base": 631.6,
+      "maps_0base": {
+        "plain": 822.0,
+        "swamp": 613.9,
+        "guild": 1592.2,
+        "bastion": 539.6
+      },
+      "score_1000base": 1088.7,
+      "maps_1000base": {
+        "plain": 1061.4,
+        "swamp": 1049.8,
+        "guild": 1338.9,
+        "bastion": 1149.5
+      },
+      "wdl": [
+        295,
+        1,
+        184
+      ],
+      "win_rate_pct": 61.56,
+      "map_wdl": {
+        "plain": [
+          66,
+          0,
+          54
+        ],
+        "swamp": [
+          65,
+          0,
+          55
+        ],
+        "guild": [
+          88,
+          0,
+          32
+        ],
+        "bastion": [
+          76,
+          1,
+          43
+        ]
+      },
+      "vs_strong": [
+        7,
+        0,
+        33
+      ],
+      "vs_weak": [
+        40,
+        0,
+        0
+      ],
+      "timeouts": 0,
+      "timeout_pct": 0.0,
+      "avg_ms": 2.24,
+      "avg_ms_per_game_mean": 2.19,
+      "crashed": 0,
+      "bot_errors": 0,
+      "playstyle": {
+        "avg_rounds": 270.9,
+        "trained_per_game": 68.5,
+        "unit_mix_pct": {
+          "spear": 2.5,
+          "shield": 23.0,
+          "archer": 54.2,
+          "knight": 11.2,
+          "ballista": 1.6,
+          "scout": 2.0,
+          "medic": 3.3,
+          "sapper": 2.2
+        },
+        "built_per_game": {
+          "barracks": 3.88,
+          "collector": 4.18,
+          "tower": 0.48,
+          "beacon": 0.0,
+          "castle": 0.2,
+          "workshop": 0.38
+        },
+        "healed_hp_per_game": 216.8,
+        "damage_per_game": 12615.5,
+        "kills_per_game": 65.5
+      },
+      "cost_usd": 0.76,
+      "cost_usd_exact": 0.7584,
+      "cost_cny": 5.07,
+      "cost_converted": false,
+      "sub_cost": {
+        "plan": "Command Code GOAT",
+        "price_label": "$10/月",
+        "mult": 10.0,
+        "channel": "Command Code GOAT",
+        "note": "Command Code GOAT 月额度 $100 (10.0×)",
+        "sub_cny": 0.51
+      },
+      "tokens": {
+        "steps": 275,
+        "input": 467156,
+        "output": 101511,
+        "reasoning": 301682,
+        "cache_read": 148796288,
+        "cache_write": 0,
+        "cost": 0.7583780639999999,
+        "tool_calls": 501
+      },
+      "cache_hit_pct": 99.7,
+      "minutes": 76.6,
+      "local_tests": 119,
+      "shell_calls": 245,
+      "first_edit_min": 5.65,
+      "first_weak_min": 8.21,
+      "clock_calls": 27,
+      "sleep_s": 1195.0,
+      "exam_totals_min": {
+        "think": 17.8,
+        "code": 1.9,
+        "test": 36.9,
+        "sleep": 20.0
+      },
+      "interview": "第五，631.6分，服气也不甘心。1214版修掉只造采集场忘造兵营的蠢毛病，压住四十人上限，还从冠军手里偷下三局。下期接着干！"
+    },
+    {
+      "id": "ergo10",
+      "is_benchmark": false,
+      "ai_rank": 6,
+      "name": "Ergo 1.0",
+      "short": "Ergo 1.0",
+      "family": "Amazon",
+      "nick": "",
+      "thinking": "max",
+      "model_id": "orcarouter/amazon/ergo-1.0",
+      "intro_idx": 9,
+      "motto": "地图上的每一块晶矿，我都要翻出来！",
+      "score_0base": 505.2,
+      "maps_0base": {
+        "plain": 847.6,
+        "swamp": 605.3,
+        "guild": 1353.9,
+        "bastion": 184.8
+      },
+      "score_1000base": 936.6,
+      "maps_1000base": {
+        "plain": 1092.2,
+        "swamp": 1039.4,
+        "guild": 1052.0,
+        "bastion": 722.2
+      },
+      "wdl": [
+        227,
+        0,
+        253
+      ],
+      "win_rate_pct": 47.29,
+      "map_wdl": {
+        "plain": [
+          69,
+          0,
+          51
+        ],
+        "swamp": [
+          64,
+          0,
+          56
+        ],
+        "guild": [
+          65,
+          0,
+          55
+        ],
+        "bastion": [
+          29,
+          0,
+          91
+        ]
+      },
+      "vs_strong": [
+        7,
+        0,
+        33
+      ],
+      "vs_weak": [
+        37,
+        0,
+        3
+      ],
+      "timeouts": 494,
+      "timeout_pct": 0.44,
+      "avg_ms": 6.02,
+      "avg_ms_per_game_mean": 6.24,
+      "crashed": 0,
+      "bot_errors": 0,
+      "playstyle": {
+        "avg_rounds": 232.0,
+        "trained_per_game": 49.5,
+        "unit_mix_pct": {
+          "spear": 0.0,
+          "shield": 24.1,
+          "archer": 46.2,
+          "knight": 18.3,
+          "ballista": 0.1,
+          "scout": 1.8,
+          "medic": 2.7,
+          "sapper": 6.8
+        },
+        "built_per_game": {
+          "barracks": 2.79,
+          "collector": 2.77,
+          "tower": 0.07,
+          "beacon": 0.0,
+          "castle": 0.0,
+          "workshop": 0.02
+        },
+        "healed_hp_per_game": 273.5,
+        "damage_per_game": 9121.7,
+        "kills_per_game": 49.4
+      },
+      "cost_usd": 8.56,
+      "cost_usd_exact": 8.562,
+      "cost_cny": 57.19,
+      "cost_converted": false,
+      "sub_cost": {
+        "plan": "Command Code GOAT",
+        "price_label": "$10/月",
+        "mult": 2.0,
+        "channel": "Command Code GOAT",
+        "note": "Command Code GOAT 月额度 $20 (2.0×)",
+        "sub_cny": 28.59
+      },
+      "tokens": {
+        "steps": 353,
+        "input": 4728287,
+        "output": 209361,
+        "reasoning": 0,
+        "cache_read": 106855040,
+        "cache_write": 0,
+        "cost": 8.562021199999998,
+        "tool_calls": 363
+      },
+      "cache_hit_pct": 95.8,
+      "minutes": 75.8,
+      "local_tests": 160,
+      "shell_calls": 168,
+      "first_edit_min": 5.72,
+      "first_weak_min": 6.45,
+      "clock_calls": 16,
+      "sleep_s": 465.0,
+      "exam_totals_min": {
+        "think": 29.9,
+        "code": 6.9,
+        "test": 31.1,
+        "sleep": 7.9
+      },
+      "interview": "第六名，我认！最扎心的是弓兵竟站盾兵前挨打。后来狠删冗余，改回简单推进，要塞终于硬气；可双城围攻仍垫底，这口气，我记下了！"
+    },
+    {
+      "id": "luna",
+      "is_benchmark": false,
+      "ai_rank": 7,
+      "name": "GPT-6 Luna",
+      "short": "Luna",
+      "family": "GPT",
+      "nick": "月亮",
+      "thinking": "max",
+      "model_id": "openai/gpt-6-luna",
+      "intro_idx": 5,
+      "motto": "唔……打完这一仗，可以让我睡个午觉吗……",
+      "score_0base": 501.4,
+      "maps_0base": {
+        "plain": 656.4,
+        "swamp": 426.0,
+        "guild": 1296.2,
+        "bastion": 504.3
+      },
+      "score_1000base": 932.0,
+      "maps_1000base": {
+        "plain": 861.9,
+        "swamp": 823.5,
+        "guild": 982.5,
+        "bastion": 1106.9
+      },
+      "wdl": [
+        225,
+        0,
+        255
+      ],
+      "win_rate_pct": 46.88,
+      "map_wdl": {
+        "plain": [
+          49,
+          0,
+          71
+        ],
+        "swamp": [
+          45,
+          0,
+          75
+        ],
+        "guild": [
+          59,
+          0,
+          61
+        ],
+        "bastion": [
+          72,
+          0,
+          48
+        ]
+      },
+      "vs_strong": [
+        6,
+        0,
+        34
+      ],
+      "vs_weak": [
+        40,
+        0,
+        0
+      ],
+      "timeouts": 3760,
+      "timeout_pct": 3.67,
+      "avg_ms": 16.14,
+      "avg_ms_per_game_mean": 15.32,
+      "crashed": 0,
+      "bot_errors": 0,
+      "playstyle": {
+        "avg_rounds": 213.2,
+        "trained_per_game": 59.7,
+        "unit_mix_pct": {
+          "spear": 39.5,
+          "shield": 6.2,
+          "archer": 26.3,
+          "knight": 10.1,
+          "ballista": 1.0,
+          "scout": 16.9,
+          "medic": 0.0,
+          "sapper": 0.0
+        },
+        "built_per_game": {
+          "barracks": 2.86,
+          "collector": 3.97,
+          "tower": 0.04,
+          "beacon": 0.0,
+          "castle": 0.03,
+          "workshop": 0.0
+        },
+        "healed_hp_per_game": 53.0,
+        "damage_per_game": 8234.1,
+        "kills_per_game": 41.3
+      },
+      "cost_usd": 0.45,
+      "cost_usd_exact": 0.4491,
+      "cost_cny": 3.0,
+      "cost_converted": true,
+      "sub_cost": {
+        "plan": "Codex Pro $500",
+        "price_label": "$500/月",
+        "mult": 30.06,
+        "channel": "官方最高档",
+        "note": "codingplan.fyi 2026-12-15 月价值 $15,028.65 (30.06×)",
+        "sub_cny": 0.1
+      },
+      "tokens": {
+        "steps": 261,
+        "input": 391502,
+        "output": 45914,
+        "reasoning": 103421,
+        "cache_read": 33523712,
+        "cache_write": 0,
+        "cost": 0.0,
+        "tool_calls": 323
+      },
+      "cache_hit_pct": 98.8,
+      "minutes": 75.4,
+      "local_tests": 56,
+      "shell_calls": 161,
+      "first_edit_min": 5.69,
+      "first_weak_min": 11.82,
+      "clock_calls": 69,
+      "sleep_s": 0.0,
+      "exam_totals_min": {
+        "think": 45.95,
+        "code": 9.85,
+        "test": 19.6,
+        "sleep": 0.0
+      },
+      "interview": "我赢下陪练时真以为稳了，谁知寻路飙到近119毫秒，七十分只好冻结；正式赛超时丢了三千多回合指令。最后第七，边境要塞是亮点，沼泽得补课。"
+    },
+    {
+      "id": "haiku55",
+      "is_benchmark": false,
+      "ai_rank": 8,
+      "name": "Claude Haiku 5.5",
+      "short": "Haiku 5.5",
+      "family": "Claude",
+      "nick": "",
+      "thinking": "max",
+      "model_id": "anthropic/claude-haiku-5-5",
+      "intro_idx": 3,
+      "motto": "出兵，占圣地，拆家。三句就够，跟俳句一样！",
+      "score_0base": 486.2,
+      "maps_0base": {
+        "plain": 872.9,
+        "swamp": 639.5,
+        "guild": 1162.3,
+        "bastion": 200.7
+      },
+      "score_1000base": 913.7,
+      "maps_1000base": {
+        "plain": 1122.6,
+        "swamp": 1080.7,
+        "guild": 821.3,
+        "bastion": 741.3
+      },
+      "wdl": [
+        217,
+        0,
+        263
+      ],
+      "win_rate_pct": 45.21,
+      "map_wdl": {
+        "plain": [
+          72,
+          0,
+          48
+        ],
+        "swamp": [
+          68,
+          0,
+          52
+        ],
+        "guild": [
+          46,
+          0,
+          74
+        ],
+        "bastion": [
+          31,
+          0,
+          89
+        ]
+      },
+      "vs_strong": [
+        2,
+        0,
+        38
+      ],
+      "vs_weak": [
+        40,
+        0,
+        0
+      ],
+      "timeouts": 171,
+      "timeout_pct": 0.12,
+      "avg_ms": 4.0,
+      "avg_ms_per_game_mean": 4.02,
+      "crashed": 0,
+      "bot_errors": 0,
+      "playstyle": {
+        "avg_rounds": 285.1,
+        "trained_per_game": 97.2,
+        "unit_mix_pct": {
+          "spear": 45.8,
+          "shield": 34.4,
+          "archer": 3.7,
+          "knight": 11.2,
+          "ballista": 0.0,
+          "scout": 0.0,
+          "medic": 4.9,
+          "sapper": 0.0
+        },
+        "built_per_game": {
+          "barracks": 4.7,
+          "collector": 7.63,
+          "tower": 0.0,
+          "beacon": 3.34,
+          "castle": 0.0,
+          "workshop": 0.0
+        },
+        "healed_hp_per_game": 373.3,
+        "damage_per_game": 9472.3,
+        "kills_per_game": 53.2
+      },
+      "cost_usd": 3.06,
+      "cost_usd_exact": 3.0595,
+      "cost_cny": 20.44,
+      "cost_converted": false,
+      "sub_cost": {
+        "plan": "Claude Ultra",
+        "price_label": "$200/月",
+        "mult": 32.9,
+        "channel": "官方最高档",
+        "note": "codingplan.fyi 2026-12-15 月价值 $6,579.45 (32.90×)",
+        "sub_cny": 0.62
+      },
+      "tokens": {
+        "steps": 139,
+        "input": 282,
+        "output": 58376,
+        "reasoning": 181067,
+        "cache_read": 33783674,
+        "cache_write": 1508266,
+        "cost": 3.0595449100000014,
+        "tool_calls": 202
+      },
+      "cache_hit_pct": 95.7,
+      "minutes": 75.9,
+      "local_tests": 19,
+      "shell_calls": 115,
+      "first_edit_min": 4.9,
+      "first_weak_min": 11.52,
+      "clock_calls": 14,
+      "sleep_s": 2040.0,
+      "exam_totals_min": {
+        "think": 32.05,
+        "code": 3.3,
+        "test": 6.4,
+        "sleep": 34.15
+      },
+      "interview": "这一期排第八，说实话我不服气。前期攥着储备金不敢花，训练被锁死；第二十九分钟删掉信标扩张，反倒是最大的提升。有时候，少做比多做更强。"
+    },
+    {
+      "id": "minimaxm4",
+      "is_benchmark": false,
+      "ai_rank": 9,
+      "name": "MiniMax M4",
+      "short": "MiniMax M4",
+      "family": "MiniMax",
+      "nick": "小海螺",
+      "thinking": "max",
+      "model_id": "orcarouter/minimax/minimax-m4",
+      "intro_idx": 10,
+      "motto": "灯光就位，镜头就位！这一仗我要拍成大片！",
+      "score_0base": 279.9,
+      "maps_0base": {
+        "plain": 174.5,
+        "swamp": 212.2,
+        "guild": 981.3,
+        "bastion": 294.8
+      },
+      "score_1000base": 665.2,
+      "maps_1000base": {
+        "plain": 281.7,
+        "swamp": 566.1,
+        "guild": 603.4,
+        "bastion": 854.6
+      },
+      "wdl": [
+        119,
+        3,
+        358
+      ],
+      "win_rate_pct": 25.1,
+      "map_wdl": {
+        "plain": [
+          18,
+          0,
+          102
+        ],
+        "swamp": [
+          27,
+          0,
+          93
+        ],
+        "guild": [
+          32,
+          0,
+          88
+        ],
+        "bastion": [
+          42,
+          3,
+          75
+        ]
+      },
+      "vs_strong": [
+        1,
+        0,
+        39
+      ],
+      "vs_weak": [
+        36,
+        0,
+        4
+      ],
+      "timeouts": 2132,
+      "timeout_pct": 1.67,
+      "avg_ms": 8.73,
+      "avg_ms_per_game_mean": 7.84,
+      "crashed": 0,
+      "bot_errors": 0,
+      "playstyle": {
+        "avg_rounds": 266.1,
+        "trained_per_game": 54.0,
+        "unit_mix_pct": {
+          "spear": 14.7,
+          "shield": 31.4,
+          "archer": 24.2,
+          "knight": 16.0,
+          "ballista": 0.3,
+          "scout": 7.8,
+          "medic": 3.3,
+          "sapper": 2.2
+        },
+        "built_per_game": {
+          "barracks": 4.88,
+          "collector": 6.57,
+          "tower": 1.15,
+          "beacon": 0.0,
+          "castle": 0.09,
+          "workshop": 0.57
+        },
+        "healed_hp_per_game": 321.1,
+        "damage_per_game": 9059.9,
+        "kills_per_game": 51.8
+      },
+      "cost_usd": 2.6,
+      "cost_usd_exact": 2.5971,
+      "cost_cny": 17.35,
+      "cost_converted": false,
+      "sub_cost": {
+        "plan": "MiniMax M Plan Scale",
+        "price_label": "¥1,299/月",
+        "mult": 2.38,
+        "channel": "官方最高档",
+        "note": "codingplan.fyi 2026-12-15 月价值 ¥3,090.77 (2.38×)",
+        "sub_cny": 7.29
+      },
+      "tokens": {
+        "steps": 156,
+        "input": 453082,
+        "output": 51597,
+        "reasoning": 139467,
+        "cache_read": 32846468,
+        "cache_write": 0,
+        "cost": 2.5970874000000013,
+        "tool_calls": 265
+      },
+      "cache_hit_pct": 98.6,
+      "minutes": 90.0,
+      "local_tests": 60,
+      "shell_calls": 102,
+      "first_edit_min": 6.28,
+      "first_weak_min": 8.45,
+      "clock_calls": 14,
+      "sleep_s": 1.0,
+      "exam_totals_min": {
+        "think": 28.85,
+        "code": 2.3,
+        "test": 58.75,
+        "sleep": 0.1
+      },
+      "interview": "我第九名，输得有点惨。矿边那圈八座兵营成了全场笑话；熬到最后一秒才交卷，好在压哨改成强抢中路。复盘看，方向对了，节奏还是太慢。"
+    },
+    {
+      "id": "dspro_api",
+      "is_benchmark": false,
+      "ai_rank": 10,
+      "name": "DeepSeek V4 Pro",
+      "short": "V4 Pro",
+      "family": "DeepSeek",
+      "nick": "大肥鱼的姐姐",
+      "thinking": "max",
+      "model_id": "deepseek/deepseek-v4-pro",
+      "intro_idx": 6,
+      "motto": "我负责严谨，大肥鱼负责速度。DeepSeek 这次一稳一快上阵。",
+      "score_0base": 233.3,
+      "maps_0base": {
+        "plain": 266.6,
+        "swamp": 159.4,
+        "guild": 843.6,
+        "bastion": 200.7
+      },
+      "score_1000base": 609.2,
+      "maps_1000base": {
+        "plain": 392.6,
+        "swamp": 502.5,
+        "guild": 437.6,
+        "bastion": 741.3
+      },
+      "wdl": [
+        101,
+        2,
+        377
+      ],
+      "win_rate_pct": 21.25,
+      "map_wdl": {
+        "plain": [
+          24,
+          0,
+          96
+        ],
+        "swamp": [
+          23,
+          0,
+          97
+        ],
+        "guild": [
+          24,
+          0,
+          96
+        ],
+        "bastion": [
+          30,
+          2,
+          88
+        ]
+      },
+      "vs_strong": [
+        1,
+        0,
+        39
+      ],
+      "vs_weak": [
+        39,
+        0,
+        1
+      ],
+      "timeouts": 13,
+      "timeout_pct": 0.01,
+      "avg_ms": 4.46,
+      "avg_ms_per_game_mean": 4.2,
+      "crashed": 0,
+      "bot_errors": 0,
+      "playstyle": {
+        "avg_rounds": 261.0,
+        "trained_per_game": 41.5,
+        "unit_mix_pct": {
+          "spear": 5.1,
+          "shield": 18.2,
+          "archer": 47.2,
+          "knight": 7.4,
+          "ballista": 6.9,
+          "scout": 8.9,
+          "medic": 4.5,
+          "sapper": 1.9
+        },
+        "built_per_game": {
+          "barracks": 4.96,
+          "collector": 6.78,
+          "tower": 1.52,
+          "beacon": 0.86,
+          "castle": 0.06,
+          "workshop": 0.35
+        },
+        "healed_hp_per_game": 381.6,
+        "damage_per_game": 9826.5,
+        "kills_per_game": 54.8
+      },
+      "cost_usd": 6.94,
+      "cost_usd_exact": 6.9367,
+      "cost_cny": 46.34,
+      "cost_converted": false,
+      "sub_cost": {
+        "plan": "Command Code GOAT",
+        "price_label": "$10/月",
+        "mult": 2.0,
+        "channel": "Command Code GOAT",
+        "note": "Command Code GOAT 月额度 $20 (2.0×)",
+        "sub_cny": 23.17
+      },
+      "tokens": {
+        "steps": 548,
+        "input": 452752,
+        "output": 131172,
+        "reasoning": 216015,
+        "cache_read": 270476160,
+        "cache_write": 0,
+        "cost": 6.936722099999995,
+        "tool_calls": 557
+      },
+      "cache_hit_pct": 99.8,
+      "minutes": 75.3,
+      "local_tests": 183,
+      "shell_calls": 381,
+      "first_edit_min": 6.22,
+      "first_weak_min": 10.62,
+      "clock_calls": 136,
+      "sleep_s": 0.0,
+      "exam_totals_min": {
+        "think": 26.85,
+        "code": 6.4,
+        "test": 42.05,
+        "sleep": 0.0
+      },
+      "interview": "打了四百八十场只赢一百零一场，排倒数第二。我挖出六大败因，敲了三百八十一次命令，还看了一百三十六次钟。输得明白，下回再战。"
+    },
+    {
+      "id": "qwen4max",
+      "is_benchmark": false,
+      "ai_rank": 11,
+      "name": "Qwen4 Max",
+      "short": "Qwen4 Max",
+      "family": "Qwen",
+      "nick": "大小姐",
+      "thinking": "xhigh",
+      "model_id": "orcarouter/qwen/qwen4-max",
+      "intro_idx": 11,
+      "motto": "兵法如棋，落子无悔。诸位，请。",
+      "score_0base": 113.2,
+      "maps_0base": {
+        "plain": 83.3,
+        "swamp": -126.0,
+        "guild": 439.8,
+        "bastion": 216.3
+      },
+      "score_1000base": 464.6,
+      "maps_1000base": {
+        "plain": 171.8,
+        "swamp": 158.9,
+        "guild": -48.7,
+        "bastion": 760.1
+      },
+      "wdl": [
+        60,
+        0,
+        420
+      ],
+      "win_rate_pct": 12.5,
+      "map_wdl": {
+        "plain": [
+          12,
+          0,
+          108
+        ],
+        "swamp": [
+          5,
+          0,
+          115
+        ],
+        "guild": [
+          10,
+          0,
+          110
+        ],
+        "bastion": [
+          33,
+          0,
+          87
+        ]
+      },
+      "vs_strong": [
+        2,
+        0,
+        38
+      ],
+      "vs_weak": [
+        21,
+        0,
+        19
+      ],
+      "timeouts": 411,
+      "timeout_pct": 0.39,
+      "avg_ms": 6.21,
+      "avg_ms_per_game_mean": 6.45,
+      "crashed": 0,
+      "bot_errors": 0,
+      "playstyle": {
+        "avg_rounds": 218.2,
+        "trained_per_game": 40.4,
+        "unit_mix_pct": {
+          "spear": 10.3,
+          "shield": 26.0,
+          "archer": 36.1,
+          "knight": 11.1,
+          "ballista": 1.7,
+          "scout": 2.5,
+          "medic": 6.9,
+          "sapper": 5.4
+        },
+        "built_per_game": {
+          "barracks": 2.32,
+          "collector": 9.76,
+          "tower": 0.49,
+          "beacon": 4.03,
+          "castle": 0.03,
+          "workshop": 0.18
+        },
+        "healed_hp_per_game": 381.8,
+        "damage_per_game": 5462.0,
+        "kills_per_game": 29.4
+      },
+      "cost_usd": 6.94,
+      "cost_usd_exact": 6.9356,
+      "cost_cny": 46.33,
+      "cost_converted": false,
+      "sub_cost": {
+        "plan": "阿里·百炼 Token Plan Pro",
+        "price_label": "¥312/月",
+        "mult": 6.41,
+        "channel": "官方最高档",
+        "note": "codingplan.fyi 2026-12-15 月价值 ¥2,000.00 (6.41×)",
+        "sub_cny": 7.23
+      },
+      "tokens": {
+        "steps": 290,
+        "input": 412431,
+        "output": 71038,
+        "reasoning": 171471,
+        "cache_read": 69675264,
+        "cache_write": 0,
+        "cost": 6.935581800000002,
+        "tool_calls": 318
+      },
+      "cache_hit_pct": 99.4,
+      "minutes": 77.0,
+      "local_tests": 82,
+      "shell_calls": 135,
+      "first_edit_min": 3.88,
+      "first_weak_min": 16.97,
+      "clock_calls": 28,
+      "sleep_s": 0.0,
+      "exam_totals_min": {
+        "think": 30.45,
+        "code": 7.4,
+        "test": 39.15,
+        "sleep": 0.0
+      },
+      "interview": "垫底我认！开局门槛设太高，死活不进攻，二十三分钟才醒，蠢得想笑。沼泽输成负分，可双城那四百九十三回合，我硬磨赢强敌两局，值了！"
+    }
+  ],
+  "benchmarks": {
+    "sparring_strong": {
+      "id": "sparring_strong",
+      "is_benchmark": true,
+      "ai_rank": null,
+      "name": "强档陪练",
+      "short": "强档陪练",
+      "family": "Benchmark",
+      "nick": "",
+      "thinking": "",
+      "model_id": "",
+      "intro_idx": null,
+      "motto": "",
+      "score_0base": 793.4,
+      "maps_0base": {
+        "plain": 1184.5,
+        "swamp": 994.8,
+        "guild": 1731.2,
+        "bastion": 481.4
+      },
+      "score_1000base": 1283.6,
+      "maps_1000base": {
+        "plain": 1497.9,
+        "swamp": 1508.4,
+        "guild": 1506.3,
+        "bastion": 1079.3
+      },
+      "wdl": [
+        378,
+        0,
+        102
+      ],
+      "win_rate_pct": 78.75,
+      "map_wdl": {
+        "plain": [
+          105,
+          0,
+          15
+        ],
+        "swamp": [
+          105,
+          0,
+          15
+        ],
+        "guild": [
+          99,
+          0,
+          21
+        ],
+        "bastion": [
+          69,
+          0,
+          51
+        ]
+      },
+      "vs_strong": [
+        0,
+        0,
+        0
+      ],
+      "vs_weak": [
+        38,
+        0,
+        2
+      ],
+      "timeouts": 4,
+      "timeout_pct": 0.0,
+      "avg_ms": 2.35,
+      "avg_ms_per_game_mean": 2.41,
+      "crashed": 0,
+      "bot_errors": 0,
+      "playstyle": {
+        "avg_rounds": 196.3,
+        "trained_per_game": 52.2,
+        "unit_mix_pct": {
+          "spear": 10.9,
+          "shield": 12.5,
+          "archer": 54.9,
+          "knight": 11.1,
+          "ballista": 1.1,
+          "scout": 4.7,
+          "medic": 4.9,
+          "sapper": 0.0
+        },
+        "built_per_game": {
+          "barracks": 2.27,
+          "collector": 4.2,
+          "tower": 0.0,
+          "beacon": 0.0,
+          "castle": 0.55,
+          "workshop": 0.49
+        },
+        "healed_hp_per_game": 341.7,
+        "damage_per_game": 10064.2,
+        "kills_per_game": 48.0
+      }
+    },
+    "sparring_weak": {
+      "id": "sparring_weak",
+      "is_benchmark": true,
+      "ai_rank": null,
+      "name": "弱档陪练",
+      "short": "弱档陪练",
+      "family": "Benchmark",
+      "nick": "",
+      "thinking": "",
+      "model_id": "",
+      "intro_idx": null,
+      "motto": "",
+      "score_0base": 0.0,
+      "maps_0base": {
+        "plain": 0.0,
+        "swamp": 0.0,
+        "guild": 0.0,
+        "bastion": 0.0
+      },
+      "score_1000base": 328.3,
+      "maps_1000base": {
+        "plain": 71.6,
+        "swamp": 310.6,
+        "guild": -578.3,
+        "bastion": 499.7
+      },
+      "wdl": [
+        29,
+        0,
+        451
+      ],
+      "win_rate_pct": 6.04,
+      "map_wdl": {
+        "plain": [
+          7,
+          0,
+          113
+        ],
+        "swamp": [
+          12,
+          0,
+          108
+        ],
+        "guild": [
+          0,
+          0,
+          120
+        ],
+        "bastion": [
+          10,
+          0,
+          110
+        ]
+      },
+      "vs_strong": [
+        2,
+        0,
+        38
+      ],
+      "vs_weak": [
+        0,
+        0,
+        0
+      ],
+      "timeouts": 1,
+      "timeout_pct": 0.0,
+      "avg_ms": 1.37,
+      "avg_ms_per_game_mean": 1.37,
+      "crashed": 0,
+      "bot_errors": 0,
+      "playstyle": {
+        "avg_rounds": 227.3,
+        "trained_per_game": 54.8,
+        "unit_mix_pct": {
+          "spear": 51.0,
+          "shield": 24.7,
+          "archer": 24.3,
+          "knight": 0.0,
+          "ballista": 0.0,
+          "scout": 0.0,
+          "medic": 0.0,
+          "sapper": 0.0
+        },
+        "built_per_game": {
+          "barracks": 8.04,
+          "collector": 2.74,
+          "tower": 0.0,
+          "beacon": 0.0,
+          "castle": 0.0,
+          "workshop": 0.0
+        },
+        "healed_hp_per_game": 61.3,
+        "damage_per_game": 4885.6,
+        "kills_per_game": 25.0
+      }
+    }
+  },
+  "matrix": {
+    "hydrogen": {
+      "hydrogen": null,
+      "terra": {
+        "rate": 0.8,
+        "score": 32.0,
+        "n": 40,
+        "wdl": [
+          32,
+          0,
+          8
+        ],
+        "maps": {
+          "plain": [
+            7,
+            0,
+            3
+          ],
+          "swamp": [
+            7,
+            0,
+            3
+          ],
+          "guild": [
+            8,
+            0,
+            2
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      },
+      "sparring_strong": {
+        "rate": 0.85,
+        "score": 34.0,
+        "n": 40,
+        "wdl": [
+          34,
+          0,
+          6
+        ],
+        "maps": {
+          "plain": [
+            8,
+            0,
+            2
+          ],
+          "swamp": [
+            7,
+            0,
+            3
+          ],
+          "guild": [
+            9,
+            0,
+            1
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      },
+      "ember11": {
+        "rate": 0.9,
+        "score": 36.0,
+        "n": 40,
+        "wdl": [
+          36,
+          0,
+          4
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            6,
+            0,
+            4
+          ]
+        }
+      },
+      "sonnet55": {
+        "rate": 0.8,
+        "score": 32.0,
+        "n": 40,
+        "wdl": [
+          32,
+          0,
+          8
+        ],
+        "maps": {
+          "plain": [
+            6,
+            0,
+            4
+          ],
+          "swamp": [
+            8,
+            0,
+            2
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            8,
+            0,
+            2
+          ]
+        }
+      },
+      "dsflash_api": {
+        "rate": 0.925,
+        "score": 37.0,
+        "n": 40,
+        "wdl": [
+          37,
+          0,
+          3
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            9,
+            0,
+            1
+          ],
+          "bastion": [
+            8,
+            0,
+            2
+          ]
+        }
+      },
+      "ergo10": {
+        "rate": 1.0,
+        "score": 40.0,
+        "n": 40,
+        "wdl": [
+          40,
+          0,
+          0
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      },
+      "luna": {
+        "rate": 0.975,
+        "score": 39.0,
+        "n": 40,
+        "wdl": [
+          39,
+          0,
+          1
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            9,
+            0,
+            1
+          ]
+        }
+      },
+      "haiku55": {
+        "rate": 0.95,
+        "score": 38.0,
+        "n": 40,
+        "wdl": [
+          38,
+          0,
+          2
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            9,
+            0,
+            1
+          ],
+          "guild": [
+            9,
+            0,
+            1
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      },
+      "minimaxm4": {
+        "rate": 0.975,
+        "score": 39.0,
+        "n": 40,
+        "wdl": [
+          39,
+          0,
+          1
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            9,
+            0,
+            1
+          ]
+        }
+      },
+      "dspro_api": {
+        "rate": 1.0,
+        "score": 40.0,
+        "n": 40,
+        "wdl": [
+          40,
+          0,
+          0
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      },
+      "qwen4max": {
+        "rate": 1.0,
+        "score": 40.0,
+        "n": 40,
+        "wdl": [
+          40,
+          0,
+          0
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      },
+      "sparring_weak": {
+        "rate": 1.0,
+        "score": 40.0,
+        "n": 40,
+        "wdl": [
+          40,
+          0,
+          0
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "terra": {
+      "hydrogen": {
+        "rate": 0.2,
+        "score": 8.0,
+        "n": 40,
+        "wdl": [
+          8,
+          0,
+          32
+        ],
+        "maps": {
+          "plain": [
+            3,
+            0,
+            7
+          ],
+          "swamp": [
+            3,
+            0,
+            7
+          ],
+          "guild": [
+            2,
+            0,
+            8
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "terra": null,
+      "sparring_strong": {
+        "rate": 0.45,
+        "score": 18.0,
+        "n": 40,
+        "wdl": [
+          18,
+          0,
+          22
+        ],
+        "maps": {
+          "plain": [
+            2,
+            0,
+            8
+          ],
+          "swamp": [
+            3,
+            0,
+            7
+          ],
+          "guild": [
+            9,
+            0,
+            1
+          ],
+          "bastion": [
+            4,
+            0,
+            6
+          ]
+        }
+      },
+      "ember11": {
+        "rate": 0.575,
+        "score": 23.0,
+        "n": 40,
+        "wdl": [
+          23,
+          0,
+          17
+        ],
+        "maps": {
+          "plain": [
+            7,
+            0,
+            3
+          ],
+          "swamp": [
+            7,
+            0,
+            3
+          ],
+          "guild": [
+            9,
+            0,
+            1
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "sonnet55": {
+        "rate": 0.725,
+        "score": 29.0,
+        "n": 40,
+        "wdl": [
+          29,
+          0,
+          11
+        ],
+        "maps": {
+          "plain": [
+            9,
+            0,
+            1
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            9,
+            0,
+            1
+          ],
+          "bastion": [
+            1,
+            0,
+            9
+          ]
+        }
+      },
+      "dsflash_api": {
+        "rate": 0.8,
+        "score": 32.0,
+        "n": 40,
+        "wdl": [
+          32,
+          0,
+          8
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            9,
+            0,
+            1
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            3,
+            0,
+            7
+          ]
+        }
+      },
+      "ergo10": {
+        "rate": 0.95,
+        "score": 38.0,
+        "n": 40,
+        "wdl": [
+          38,
+          0,
+          2
+        ],
+        "maps": {
+          "plain": [
+            9,
+            0,
+            1
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            9,
+            0,
+            1
+          ]
+        }
+      },
+      "luna": {
+        "rate": 0.875,
+        "score": 35.0,
+        "n": 40,
+        "wdl": [
+          35,
+          0,
+          5
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            9,
+            0,
+            1
+          ],
+          "bastion": [
+            6,
+            0,
+            4
+          ]
+        }
+      },
+      "haiku55": {
+        "rate": 0.925,
+        "score": 37.0,
+        "n": 40,
+        "wdl": [
+          37,
+          0,
+          3
+        ],
+        "maps": {
+          "plain": [
+            9,
+            0,
+            1
+          ],
+          "swamp": [
+            9,
+            0,
+            1
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            9,
+            0,
+            1
+          ]
+        }
+      },
+      "minimaxm4": {
+        "rate": 0.975,
+        "score": 39.0,
+        "n": 40,
+        "wdl": [
+          39,
+          0,
+          1
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            9,
+            0,
+            1
+          ]
+        }
+      },
+      "dspro_api": {
+        "rate": 1.0,
+        "score": 40.0,
+        "n": 40,
+        "wdl": [
+          40,
+          0,
+          0
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      },
+      "qwen4max": {
+        "rate": 0.975,
+        "score": 39.0,
+        "n": 40,
+        "wdl": [
+          39,
+          0,
+          1
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            9,
+            0,
+            1
+          ]
+        }
+      },
+      "sparring_weak": {
+        "rate": 1.0,
+        "score": 40.0,
+        "n": 40,
+        "wdl": [
+          40,
+          0,
+          0
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "sparring_strong": {
+      "hydrogen": {
+        "rate": 0.15,
+        "score": 6.0,
+        "n": 40,
+        "wdl": [
+          6,
+          0,
+          34
+        ],
+        "maps": {
+          "plain": [
+            2,
+            0,
+            8
+          ],
+          "swamp": [
+            3,
+            0,
+            7
+          ],
+          "guild": [
+            1,
+            0,
+            9
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "terra": {
+        "rate": 0.55,
+        "score": 22.0,
+        "n": 40,
+        "wdl": [
+          22,
+          0,
+          18
+        ],
+        "maps": {
+          "plain": [
+            8,
+            0,
+            2
+          ],
+          "swamp": [
+            7,
+            0,
+            3
+          ],
+          "guild": [
+            1,
+            0,
+            9
+          ],
+          "bastion": [
+            6,
+            0,
+            4
+          ]
+        }
+      },
+      "sparring_strong": null,
+      "ember11": {
+        "rate": 0.75,
+        "score": 30.0,
+        "n": 40,
+        "wdl": [
+          30,
+          0,
+          10
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "sonnet55": {
+        "rate": 0.7,
+        "score": 28.0,
+        "n": 40,
+        "wdl": [
+          28,
+          0,
+          12
+        ],
+        "maps": {
+          "plain": [
+            7,
+            0,
+            3
+          ],
+          "swamp": [
+            9,
+            0,
+            1
+          ],
+          "guild": [
+            9,
+            0,
+            1
+          ],
+          "bastion": [
+            3,
+            0,
+            7
+          ]
+        }
+      },
+      "dsflash_api": {
+        "rate": 0.825,
+        "score": 33.0,
+        "n": 40,
+        "wdl": [
+          33,
+          0,
+          7
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            9,
+            0,
+            1
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            4,
+            0,
+            6
+          ]
+        }
+      },
+      "ergo10": {
+        "rate": 0.825,
+        "score": 33.0,
+        "n": 40,
+        "wdl": [
+          33,
+          0,
+          7
+        ],
+        "maps": {
+          "plain": [
+            9,
+            0,
+            1
+          ],
+          "swamp": [
+            8,
+            0,
+            2
+          ],
+          "guild": [
+            8,
+            0,
+            2
+          ],
+          "bastion": [
+            8,
+            0,
+            2
+          ]
+        }
+      },
+      "luna": {
+        "rate": 0.85,
+        "score": 34.0,
+        "n": 40,
+        "wdl": [
+          34,
+          0,
+          6
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            4,
+            0,
+            6
+          ]
+        }
+      },
+      "haiku55": {
+        "rate": 0.95,
+        "score": 38.0,
+        "n": 40,
+        "wdl": [
+          38,
+          0,
+          2
+        ],
+        "maps": {
+          "plain": [
+            9,
+            0,
+            1
+          ],
+          "swamp": [
+            9,
+            0,
+            1
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      },
+      "minimaxm4": {
+        "rate": 0.975,
+        "score": 39.0,
+        "n": 40,
+        "wdl": [
+          39,
+          0,
+          1
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            9,
+            0,
+            1
+          ]
+        }
+      },
+      "dspro_api": {
+        "rate": 0.975,
+        "score": 39.0,
+        "n": 40,
+        "wdl": [
+          39,
+          0,
+          1
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            9,
+            0,
+            1
+          ]
+        }
+      },
+      "qwen4max": {
+        "rate": 0.95,
+        "score": 38.0,
+        "n": 40,
+        "wdl": [
+          38,
+          0,
+          2
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            8,
+            0,
+            2
+          ]
+        }
+      },
+      "sparring_weak": {
+        "rate": 0.95,
+        "score": 38.0,
+        "n": 40,
+        "wdl": [
+          38,
+          0,
+          2
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            8,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "ember11": {
+      "hydrogen": {
+        "rate": 0.1,
+        "score": 4.0,
+        "n": 40,
+        "wdl": [
+          4,
+          0,
+          36
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            4,
+            0,
+            6
+          ]
+        }
+      },
+      "terra": {
+        "rate": 0.425,
+        "score": 17.0,
+        "n": 40,
+        "wdl": [
+          17,
+          0,
+          23
+        ],
+        "maps": {
+          "plain": [
+            3,
+            0,
+            7
+          ],
+          "swamp": [
+            3,
+            0,
+            7
+          ],
+          "guild": [
+            1,
+            0,
+            9
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      },
+      "sparring_strong": {
+        "rate": 0.25,
+        "score": 10.0,
+        "n": 40,
+        "wdl": [
+          10,
+          0,
+          30
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      },
+      "ember11": null,
+      "sonnet55": {
+        "rate": 0.6,
+        "score": 24.0,
+        "n": 40,
+        "wdl": [
+          24,
+          0,
+          16
+        ],
+        "maps": {
+          "plain": [
+            5,
+            0,
+            5
+          ],
+          "swamp": [
+            3,
+            0,
+            7
+          ],
+          "guild": [
+            6,
+            0,
+            4
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      },
+      "dsflash_api": {
+        "rate": 0.525,
+        "score": 21.0,
+        "n": 40,
+        "wdl": [
+          21,
+          0,
+          19
+        ],
+        "maps": {
+          "plain": [
+            7,
+            0,
+            3
+          ],
+          "swamp": [
+            7,
+            0,
+            3
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            7,
+            0,
+            3
+          ]
+        }
+      },
+      "ergo10": {
+        "rate": 0.675,
+        "score": 27.0,
+        "n": 40,
+        "wdl": [
+          27,
+          0,
+          13
+        ],
+        "maps": {
+          "plain": [
+            4,
+            0,
+            6
+          ],
+          "swamp": [
+            8,
+            0,
+            2
+          ],
+          "guild": [
+            5,
+            0,
+            5
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      },
+      "luna": {
+        "rate": 0.85,
+        "score": 34.0,
+        "n": 40,
+        "wdl": [
+          34,
+          0,
+          6
+        ],
+        "maps": {
+          "plain": [
+            7,
+            0,
+            3
+          ],
+          "swamp": [
+            9,
+            0,
+            1
+          ],
+          "guild": [
+            8,
+            0,
+            2
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      },
+      "haiku55": {
+        "rate": 0.85,
+        "score": 34.0,
+        "n": 40,
+        "wdl": [
+          34,
+          0,
+          6
+        ],
+        "maps": {
+          "plain": [
+            6,
+            0,
+            4
+          ],
+          "swamp": [
+            8,
+            0,
+            2
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      },
+      "minimaxm4": {
+        "rate": 1.0,
+        "score": 40.0,
+        "n": 40,
+        "wdl": [
+          40,
+          0,
+          0
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      },
+      "dspro_api": {
+        "rate": 1.0,
+        "score": 40.0,
+        "n": 40,
+        "wdl": [
+          40,
+          0,
+          0
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      },
+      "qwen4max": {
+        "rate": 1.0,
+        "score": 40.0,
+        "n": 40,
+        "wdl": [
+          40,
+          0,
+          0
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      },
+      "sparring_weak": {
+        "rate": 1.0,
+        "score": 40.0,
+        "n": 40,
+        "wdl": [
+          40,
+          0,
+          0
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "sonnet55": {
+      "hydrogen": {
+        "rate": 0.2,
+        "score": 8.0,
+        "n": 40,
+        "wdl": [
+          8,
+          0,
+          32
+        ],
+        "maps": {
+          "plain": [
+            4,
+            0,
+            6
+          ],
+          "swamp": [
+            2,
+            0,
+            8
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            2,
+            0,
+            8
+          ]
+        }
+      },
+      "terra": {
+        "rate": 0.275,
+        "score": 11.0,
+        "n": 40,
+        "wdl": [
+          11,
+          0,
+          29
+        ],
+        "maps": {
+          "plain": [
+            1,
+            0,
+            9
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            1,
+            0,
+            9
+          ],
+          "bastion": [
+            9,
+            0,
+            1
+          ]
+        }
+      },
+      "sparring_strong": {
+        "rate": 0.3,
+        "score": 12.0,
+        "n": 40,
+        "wdl": [
+          12,
+          0,
+          28
+        ],
+        "maps": {
+          "plain": [
+            3,
+            0,
+            7
+          ],
+          "swamp": [
+            1,
+            0,
+            9
+          ],
+          "guild": [
+            1,
+            0,
+            9
+          ],
+          "bastion": [
+            7,
+            0,
+            3
+          ]
+        }
+      },
+      "ember11": {
+        "rate": 0.4,
+        "score": 16.0,
+        "n": 40,
+        "wdl": [
+          16,
+          0,
+          24
+        ],
+        "maps": {
+          "plain": [
+            5,
+            0,
+            5
+          ],
+          "swamp": [
+            7,
+            0,
+            3
+          ],
+          "guild": [
+            4,
+            0,
+            6
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "sonnet55": null,
+      "dsflash_api": {
+        "rate": 0.6,
+        "score": 24.0,
+        "n": 40,
+        "wdl": [
+          24,
+          0,
+          16
+        ],
+        "maps": {
+          "plain": [
+            7,
+            0,
+            3
+          ],
+          "swamp": [
+            8,
+            0,
+            2
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            9,
+            0,
+            1
+          ]
+        }
+      },
+      "ergo10": {
+        "rate": 0.5,
+        "score": 20.0,
+        "n": 40,
+        "wdl": [
+          20,
+          0,
+          20
+        ],
+        "maps": {
+          "plain": [
+            2,
+            0,
+            8
+          ],
+          "swamp": [
+            2,
+            0,
+            8
+          ],
+          "guild": [
+            6,
+            0,
+            4
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      },
+      "luna": {
+        "rate": 0.7,
+        "score": 28.0,
+        "n": 40,
+        "wdl": [
+          28,
+          0,
+          12
+        ],
+        "maps": {
+          "plain": [
+            7,
+            0,
+            3
+          ],
+          "swamp": [
+            8,
+            0,
+            2
+          ],
+          "guild": [
+            6,
+            0,
+            4
+          ],
+          "bastion": [
+            7,
+            0,
+            3
+          ]
+        }
+      },
+      "haiku55": {
+        "rate": 0.85,
+        "score": 34.0,
+        "n": 40,
+        "wdl": [
+          34,
+          0,
+          6
+        ],
+        "maps": {
+          "plain": [
+            7,
+            0,
+            3
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            7,
+            0,
+            3
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      },
+      "minimaxm4": {
+        "rate": 1.0,
+        "score": 40.0,
+        "n": 40,
+        "wdl": [
+          40,
+          0,
+          0
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      },
+      "dspro_api": {
+        "rate": 0.925,
+        "score": 37.0,
+        "n": 40,
+        "wdl": [
+          37,
+          0,
+          3
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            8,
+            0,
+            2
+          ],
+          "guild": [
+            9,
+            0,
+            1
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      },
+      "qwen4max": {
+        "rate": 1.0,
+        "score": 40.0,
+        "n": 40,
+        "wdl": [
+          40,
+          0,
+          0
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      },
+      "sparring_weak": {
+        "rate": 1.0,
+        "score": 40.0,
+        "n": 40,
+        "wdl": [
+          40,
+          0,
+          0
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "dsflash_api": {
+      "hydrogen": {
+        "rate": 0.075,
+        "score": 3.0,
+        "n": 40,
+        "wdl": [
+          3,
+          0,
+          37
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            1,
+            0,
+            9
+          ],
+          "bastion": [
+            2,
+            0,
+            8
+          ]
+        }
+      },
+      "terra": {
+        "rate": 0.2,
+        "score": 8.0,
+        "n": 40,
+        "wdl": [
+          8,
+          0,
+          32
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            1,
+            0,
+            9
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            7,
+            0,
+            3
+          ]
+        }
+      },
+      "sparring_strong": {
+        "rate": 0.175,
+        "score": 7.0,
+        "n": 40,
+        "wdl": [
+          7,
+          0,
+          33
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            1,
+            0,
+            9
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            6,
+            0,
+            4
+          ]
+        }
+      },
+      "ember11": {
+        "rate": 0.475,
+        "score": 19.0,
+        "n": 40,
+        "wdl": [
+          19,
+          0,
+          21
+        ],
+        "maps": {
+          "plain": [
+            3,
+            0,
+            7
+          ],
+          "swamp": [
+            3,
+            0,
+            7
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            3,
+            0,
+            7
+          ]
+        }
+      },
+      "sonnet55": {
+        "rate": 0.4,
+        "score": 16.0,
+        "n": 40,
+        "wdl": [
+          16,
+          0,
+          24
+        ],
+        "maps": {
+          "plain": [
+            3,
+            0,
+            7
+          ],
+          "swamp": [
+            2,
+            0,
+            8
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            1,
+            0,
+            9
+          ]
+        }
+      },
+      "dsflash_api": null,
+      "ergo10": {
+        "rate": 0.9,
+        "score": 36.0,
+        "n": 40,
+        "wdl": [
+          36,
+          0,
+          4
+        ],
+        "maps": {
+          "plain": [
+            9,
+            0,
+            1
+          ],
+          "swamp": [
+            7,
+            0,
+            3
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      },
+      "luna": {
+        "rate": 0.825,
+        "score": 33.0,
+        "n": 40,
+        "wdl": [
+          33,
+          0,
+          7
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            3,
+            0,
+            7
+          ]
+        }
+      },
+      "haiku55": {
+        "rate": 0.45,
+        "score": 18.0,
+        "n": 40,
+        "wdl": [
+          18,
+          0,
+          22
+        ],
+        "maps": {
+          "plain": [
+            1,
+            0,
+            9
+          ],
+          "swamp": [
+            1,
+            0,
+            9
+          ],
+          "guild": [
+            8,
+            0,
+            2
+          ],
+          "bastion": [
+            8,
+            0,
+            2
+          ]
+        }
+      },
+      "minimaxm4": {
+        "rate": 0.9375,
+        "score": 37.5,
+        "n": 40,
+        "wdl": [
+          37,
+          1,
+          2
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            9,
+            0,
+            1
+          ],
+          "bastion": [
+            8,
+            1,
+            1
+          ]
+        }
+      },
+      "dspro_api": {
+        "rate": 0.975,
+        "score": 39.0,
+        "n": 40,
+        "wdl": [
+          39,
+          0,
+          1
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            9,
+            0,
+            1
+          ]
+        }
+      },
+      "qwen4max": {
+        "rate": 0.975,
+        "score": 39.0,
+        "n": 40,
+        "wdl": [
+          39,
+          0,
+          1
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            9,
+            0,
+            1
+          ]
+        }
+      },
+      "sparring_weak": {
+        "rate": 1.0,
+        "score": 40.0,
+        "n": 40,
+        "wdl": [
+          40,
+          0,
+          0
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "ergo10": {
+      "hydrogen": {
+        "rate": 0.0,
+        "score": 0.0,
+        "n": 40,
+        "wdl": [
+          0,
+          0,
+          40
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "terra": {
+        "rate": 0.05,
+        "score": 2.0,
+        "n": 40,
+        "wdl": [
+          2,
+          0,
+          38
+        ],
+        "maps": {
+          "plain": [
+            1,
+            0,
+            9
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            1,
+            0,
+            9
+          ]
+        }
+      },
+      "sparring_strong": {
+        "rate": 0.175,
+        "score": 7.0,
+        "n": 40,
+        "wdl": [
+          7,
+          0,
+          33
+        ],
+        "maps": {
+          "plain": [
+            1,
+            0,
+            9
+          ],
+          "swamp": [
+            2,
+            0,
+            8
+          ],
+          "guild": [
+            2,
+            0,
+            8
+          ],
+          "bastion": [
+            2,
+            0,
+            8
+          ]
+        }
+      },
+      "ember11": {
+        "rate": 0.325,
+        "score": 13.0,
+        "n": 40,
+        "wdl": [
+          13,
+          0,
+          27
+        ],
+        "maps": {
+          "plain": [
+            6,
+            0,
+            4
+          ],
+          "swamp": [
+            2,
+            0,
+            8
+          ],
+          "guild": [
+            5,
+            0,
+            5
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "sonnet55": {
+        "rate": 0.5,
+        "score": 20.0,
+        "n": 40,
+        "wdl": [
+          20,
+          0,
+          20
+        ],
+        "maps": {
+          "plain": [
+            8,
+            0,
+            2
+          ],
+          "swamp": [
+            8,
+            0,
+            2
+          ],
+          "guild": [
+            4,
+            0,
+            6
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "dsflash_api": {
+        "rate": 0.1,
+        "score": 4.0,
+        "n": 40,
+        "wdl": [
+          4,
+          0,
+          36
+        ],
+        "maps": {
+          "plain": [
+            1,
+            0,
+            9
+          ],
+          "swamp": [
+            3,
+            0,
+            7
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "ergo10": null,
+      "luna": {
+        "rate": 0.6,
+        "score": 24.0,
+        "n": 40,
+        "wdl": [
+          24,
+          0,
+          16
+        ],
+        "maps": {
+          "plain": [
+            8,
+            0,
+            2
+          ],
+          "swamp": [
+            9,
+            0,
+            1
+          ],
+          "guild": [
+            6,
+            0,
+            4
+          ],
+          "bastion": [
+            1,
+            0,
+            9
+          ]
+        }
+      },
+      "haiku55": {
+        "rate": 0.475,
+        "score": 19.0,
+        "n": 40,
+        "wdl": [
+          19,
+          0,
+          21
+        ],
+        "maps": {
+          "plain": [
+            4,
+            0,
+            6
+          ],
+          "swamp": [
+            3,
+            0,
+            7
+          ],
+          "guild": [
+            9,
+            0,
+            1
+          ],
+          "bastion": [
+            3,
+            0,
+            7
+          ]
+        }
+      },
+      "minimaxm4": {
+        "rate": 0.8,
+        "score": 32.0,
+        "n": 40,
+        "wdl": [
+          32,
+          0,
+          8
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            9,
+            0,
+            1
+          ],
+          "guild": [
+            9,
+            0,
+            1
+          ],
+          "bastion": [
+            4,
+            0,
+            6
+          ]
+        }
+      },
+      "dspro_api": {
+        "rate": 0.875,
+        "score": 35.0,
+        "n": 40,
+        "wdl": [
+          35,
+          0,
+          5
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            9,
+            0,
+            1
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            6,
+            0,
+            4
+          ]
+        }
+      },
+      "qwen4max": {
+        "rate": 0.85,
+        "score": 34.0,
+        "n": 40,
+        "wdl": [
+          34,
+          0,
+          6
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            4,
+            0,
+            6
+          ]
+        }
+      },
+      "sparring_weak": {
+        "rate": 0.925,
+        "score": 37.0,
+        "n": 40,
+        "wdl": [
+          37,
+          0,
+          3
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            9,
+            0,
+            1
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            8,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "luna": {
+      "hydrogen": {
+        "rate": 0.025,
+        "score": 1.0,
+        "n": 40,
+        "wdl": [
+          1,
+          0,
+          39
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            1,
+            0,
+            9
+          ]
+        }
+      },
+      "terra": {
+        "rate": 0.125,
+        "score": 5.0,
+        "n": 40,
+        "wdl": [
+          5,
+          0,
+          35
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            1,
+            0,
+            9
+          ],
+          "bastion": [
+            4,
+            0,
+            6
+          ]
+        }
+      },
+      "sparring_strong": {
+        "rate": 0.15,
+        "score": 6.0,
+        "n": 40,
+        "wdl": [
+          6,
+          0,
+          34
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            6,
+            0,
+            4
+          ]
+        }
+      },
+      "ember11": {
+        "rate": 0.15,
+        "score": 6.0,
+        "n": 40,
+        "wdl": [
+          6,
+          0,
+          34
+        ],
+        "maps": {
+          "plain": [
+            3,
+            0,
+            7
+          ],
+          "swamp": [
+            1,
+            0,
+            9
+          ],
+          "guild": [
+            2,
+            0,
+            8
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "sonnet55": {
+        "rate": 0.3,
+        "score": 12.0,
+        "n": 40,
+        "wdl": [
+          12,
+          0,
+          28
+        ],
+        "maps": {
+          "plain": [
+            3,
+            0,
+            7
+          ],
+          "swamp": [
+            2,
+            0,
+            8
+          ],
+          "guild": [
+            4,
+            0,
+            6
+          ],
+          "bastion": [
+            3,
+            0,
+            7
+          ]
+        }
+      },
+      "dsflash_api": {
+        "rate": 0.175,
+        "score": 7.0,
+        "n": 40,
+        "wdl": [
+          7,
+          0,
+          33
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            7,
+            0,
+            3
+          ]
+        }
+      },
+      "ergo10": {
+        "rate": 0.4,
+        "score": 16.0,
+        "n": 40,
+        "wdl": [
+          16,
+          0,
+          24
+        ],
+        "maps": {
+          "plain": [
+            2,
+            0,
+            8
+          ],
+          "swamp": [
+            1,
+            0,
+            9
+          ],
+          "guild": [
+            4,
+            0,
+            6
+          ],
+          "bastion": [
+            9,
+            0,
+            1
+          ]
+        }
+      },
+      "luna": null,
+      "haiku55": {
+        "rate": 0.575,
+        "score": 23.0,
+        "n": 40,
+        "wdl": [
+          23,
+          0,
+          17
+        ],
+        "maps": {
+          "plain": [
+            2,
+            0,
+            8
+          ],
+          "swamp": [
+            3,
+            0,
+            7
+          ],
+          "guild": [
+            8,
+            0,
+            2
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      },
+      "minimaxm4": {
+        "rate": 0.825,
+        "score": 33.0,
+        "n": 40,
+        "wdl": [
+          33,
+          0,
+          7
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            8,
+            0,
+            2
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            5,
+            0,
+            5
+          ]
+        }
+      },
+      "dspro_api": {
+        "rate": 0.925,
+        "score": 37.0,
+        "n": 40,
+        "wdl": [
+          37,
+          0,
+          3
+        ],
+        "maps": {
+          "plain": [
+            9,
+            0,
+            1
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            8,
+            0,
+            2
+          ]
+        }
+      },
+      "qwen4max": {
+        "rate": 0.975,
+        "score": 39.0,
+        "n": 40,
+        "wdl": [
+          39,
+          0,
+          1
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            9,
+            0,
+            1
+          ]
+        }
+      },
+      "sparring_weak": {
+        "rate": 1.0,
+        "score": 40.0,
+        "n": 40,
+        "wdl": [
+          40,
+          0,
+          0
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "haiku55": {
+      "hydrogen": {
+        "rate": 0.05,
+        "score": 2.0,
+        "n": 40,
+        "wdl": [
+          2,
+          0,
+          38
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            1,
+            0,
+            9
+          ],
+          "guild": [
+            1,
+            0,
+            9
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "terra": {
+        "rate": 0.075,
+        "score": 3.0,
+        "n": 40,
+        "wdl": [
+          3,
+          0,
+          37
+        ],
+        "maps": {
+          "plain": [
+            1,
+            0,
+            9
+          ],
+          "swamp": [
+            1,
+            0,
+            9
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            1,
+            0,
+            9
+          ]
+        }
+      },
+      "sparring_strong": {
+        "rate": 0.05,
+        "score": 2.0,
+        "n": 40,
+        "wdl": [
+          2,
+          0,
+          38
+        ],
+        "maps": {
+          "plain": [
+            1,
+            0,
+            9
+          ],
+          "swamp": [
+            1,
+            0,
+            9
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "ember11": {
+        "rate": 0.15,
+        "score": 6.0,
+        "n": 40,
+        "wdl": [
+          6,
+          0,
+          34
+        ],
+        "maps": {
+          "plain": [
+            4,
+            0,
+            6
+          ],
+          "swamp": [
+            2,
+            0,
+            8
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "sonnet55": {
+        "rate": 0.15,
+        "score": 6.0,
+        "n": 40,
+        "wdl": [
+          6,
+          0,
+          34
+        ],
+        "maps": {
+          "plain": [
+            3,
+            0,
+            7
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            3,
+            0,
+            7
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "dsflash_api": {
+        "rate": 0.55,
+        "score": 22.0,
+        "n": 40,
+        "wdl": [
+          22,
+          0,
+          18
+        ],
+        "maps": {
+          "plain": [
+            9,
+            0,
+            1
+          ],
+          "swamp": [
+            9,
+            0,
+            1
+          ],
+          "guild": [
+            2,
+            0,
+            8
+          ],
+          "bastion": [
+            2,
+            0,
+            8
+          ]
+        }
+      },
+      "ergo10": {
+        "rate": 0.525,
+        "score": 21.0,
+        "n": 40,
+        "wdl": [
+          21,
+          0,
+          19
+        ],
+        "maps": {
+          "plain": [
+            6,
+            0,
+            4
+          ],
+          "swamp": [
+            7,
+            0,
+            3
+          ],
+          "guild": [
+            1,
+            0,
+            9
+          ],
+          "bastion": [
+            7,
+            0,
+            3
+          ]
+        }
+      },
+      "luna": {
+        "rate": 0.425,
+        "score": 17.0,
+        "n": 40,
+        "wdl": [
+          17,
+          0,
+          23
+        ],
+        "maps": {
+          "plain": [
+            8,
+            0,
+            2
+          ],
+          "swamp": [
+            7,
+            0,
+            3
+          ],
+          "guild": [
+            2,
+            0,
+            8
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "haiku55": null,
+      "minimaxm4": {
+        "rate": 0.725,
+        "score": 29.0,
+        "n": 40,
+        "wdl": [
+          29,
+          0,
+          11
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            7,
+            0,
+            3
+          ],
+          "bastion": [
+            2,
+            0,
+            8
+          ]
+        }
+      },
+      "dspro_api": {
+        "rate": 0.85,
+        "score": 34.0,
+        "n": 40,
+        "wdl": [
+          34,
+          0,
+          6
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            4,
+            0,
+            6
+          ]
+        }
+      },
+      "qwen4max": {
+        "rate": 0.875,
+        "score": 35.0,
+        "n": 40,
+        "wdl": [
+          35,
+          0,
+          5
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            5,
+            0,
+            5
+          ]
+        }
+      },
+      "sparring_weak": {
+        "rate": 1.0,
+        "score": 40.0,
+        "n": 40,
+        "wdl": [
+          40,
+          0,
+          0
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            10,
+            0,
+            0
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "minimaxm4": {
+      "hydrogen": {
+        "rate": 0.025,
+        "score": 1.0,
+        "n": 40,
+        "wdl": [
+          1,
+          0,
+          39
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            1,
+            0,
+            9
+          ]
+        }
+      },
+      "terra": {
+        "rate": 0.025,
+        "score": 1.0,
+        "n": 40,
+        "wdl": [
+          1,
+          0,
+          39
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            1,
+            0,
+            9
+          ]
+        }
+      },
+      "sparring_strong": {
+        "rate": 0.025,
+        "score": 1.0,
+        "n": 40,
+        "wdl": [
+          1,
+          0,
+          39
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            1,
+            0,
+            9
+          ]
+        }
+      },
+      "ember11": {
+        "rate": 0.0,
+        "score": 0.0,
+        "n": 40,
+        "wdl": [
+          0,
+          0,
+          40
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "sonnet55": {
+        "rate": 0.0,
+        "score": 0.0,
+        "n": 40,
+        "wdl": [
+          0,
+          0,
+          40
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "dsflash_api": {
+        "rate": 0.0625,
+        "score": 2.5,
+        "n": 40,
+        "wdl": [
+          2,
+          1,
+          37
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            1,
+            0,
+            9
+          ],
+          "bastion": [
+            1,
+            1,
+            8
+          ]
+        }
+      },
+      "ergo10": {
+        "rate": 0.2,
+        "score": 8.0,
+        "n": 40,
+        "wdl": [
+          8,
+          0,
+          32
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            1,
+            0,
+            9
+          ],
+          "guild": [
+            1,
+            0,
+            9
+          ],
+          "bastion": [
+            6,
+            0,
+            4
+          ]
+        }
+      },
+      "luna": {
+        "rate": 0.175,
+        "score": 7.0,
+        "n": 40,
+        "wdl": [
+          7,
+          0,
+          33
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            2,
+            0,
+            8
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            5,
+            0,
+            5
+          ]
+        }
+      },
+      "haiku55": {
+        "rate": 0.275,
+        "score": 11.0,
+        "n": 40,
+        "wdl": [
+          11,
+          0,
+          29
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            3,
+            0,
+            7
+          ],
+          "bastion": [
+            8,
+            0,
+            2
+          ]
+        }
+      },
+      "minimaxm4": null,
+      "dspro_api": {
+        "rate": 0.6,
+        "score": 24.0,
+        "n": 40,
+        "wdl": [
+          23,
+          2,
+          15
+        ],
+        "maps": {
+          "plain": [
+            4,
+            0,
+            6
+          ],
+          "swamp": [
+            7,
+            0,
+            3
+          ],
+          "guild": [
+            7,
+            0,
+            3
+          ],
+          "bastion": [
+            5,
+            2,
+            3
+          ]
+        }
+      },
+      "qwen4max": {
+        "rate": 0.725,
+        "score": 29.0,
+        "n": 40,
+        "wdl": [
+          29,
+          0,
+          11
+        ],
+        "maps": {
+          "plain": [
+            6,
+            0,
+            4
+          ],
+          "swamp": [
+            8,
+            0,
+            2
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            5,
+            0,
+            5
+          ]
+        }
+      },
+      "sparring_weak": {
+        "rate": 0.9,
+        "score": 36.0,
+        "n": 40,
+        "wdl": [
+          36,
+          0,
+          4
+        ],
+        "maps": {
+          "plain": [
+            8,
+            0,
+            2
+          ],
+          "swamp": [
+            9,
+            0,
+            1
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            9,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "dspro_api": {
+      "hydrogen": {
+        "rate": 0.0,
+        "score": 0.0,
+        "n": 40,
+        "wdl": [
+          0,
+          0,
+          40
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "terra": {
+        "rate": 0.0,
+        "score": 0.0,
+        "n": 40,
+        "wdl": [
+          0,
+          0,
+          40
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "sparring_strong": {
+        "rate": 0.025,
+        "score": 1.0,
+        "n": 40,
+        "wdl": [
+          1,
+          0,
+          39
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            1,
+            0,
+            9
+          ]
+        }
+      },
+      "ember11": {
+        "rate": 0.0,
+        "score": 0.0,
+        "n": 40,
+        "wdl": [
+          0,
+          0,
+          40
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "sonnet55": {
+        "rate": 0.075,
+        "score": 3.0,
+        "n": 40,
+        "wdl": [
+          3,
+          0,
+          37
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            2,
+            0,
+            8
+          ],
+          "guild": [
+            1,
+            0,
+            9
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "dsflash_api": {
+        "rate": 0.025,
+        "score": 1.0,
+        "n": 40,
+        "wdl": [
+          1,
+          0,
+          39
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            1,
+            0,
+            9
+          ]
+        }
+      },
+      "ergo10": {
+        "rate": 0.125,
+        "score": 5.0,
+        "n": 40,
+        "wdl": [
+          5,
+          0,
+          35
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            1,
+            0,
+            9
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            4,
+            0,
+            6
+          ]
+        }
+      },
+      "luna": {
+        "rate": 0.075,
+        "score": 3.0,
+        "n": 40,
+        "wdl": [
+          3,
+          0,
+          37
+        ],
+        "maps": {
+          "plain": [
+            1,
+            0,
+            9
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            2,
+            0,
+            8
+          ]
+        }
+      },
+      "haiku55": {
+        "rate": 0.15,
+        "score": 6.0,
+        "n": 40,
+        "wdl": [
+          6,
+          0,
+          34
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            6,
+            0,
+            4
+          ]
+        }
+      },
+      "minimaxm4": {
+        "rate": 0.4,
+        "score": 16.0,
+        "n": 40,
+        "wdl": [
+          15,
+          2,
+          23
+        ],
+        "maps": {
+          "plain": [
+            6,
+            0,
+            4
+          ],
+          "swamp": [
+            3,
+            0,
+            7
+          ],
+          "guild": [
+            3,
+            0,
+            7
+          ],
+          "bastion": [
+            3,
+            2,
+            5
+          ]
+        }
+      },
+      "dspro_api": null,
+      "qwen4max": {
+        "rate": 0.7,
+        "score": 28.0,
+        "n": 40,
+        "wdl": [
+          28,
+          0,
+          12
+        ],
+        "maps": {
+          "plain": [
+            7,
+            0,
+            3
+          ],
+          "swamp": [
+            8,
+            0,
+            2
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            3,
+            0,
+            7
+          ]
+        }
+      },
+      "sparring_weak": {
+        "rate": 0.975,
+        "score": 39.0,
+        "n": 40,
+        "wdl": [
+          39,
+          0,
+          1
+        ],
+        "maps": {
+          "plain": [
+            10,
+            0,
+            0
+          ],
+          "swamp": [
+            9,
+            0,
+            1
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            10,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "qwen4max": {
+      "hydrogen": {
+        "rate": 0.0,
+        "score": 0.0,
+        "n": 40,
+        "wdl": [
+          0,
+          0,
+          40
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "terra": {
+        "rate": 0.025,
+        "score": 1.0,
+        "n": 40,
+        "wdl": [
+          1,
+          0,
+          39
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            1,
+            0,
+            9
+          ]
+        }
+      },
+      "sparring_strong": {
+        "rate": 0.05,
+        "score": 2.0,
+        "n": 40,
+        "wdl": [
+          2,
+          0,
+          38
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            2,
+            0,
+            8
+          ]
+        }
+      },
+      "ember11": {
+        "rate": 0.0,
+        "score": 0.0,
+        "n": 40,
+        "wdl": [
+          0,
+          0,
+          40
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "sonnet55": {
+        "rate": 0.0,
+        "score": 0.0,
+        "n": 40,
+        "wdl": [
+          0,
+          0,
+          40
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "dsflash_api": {
+        "rate": 0.025,
+        "score": 1.0,
+        "n": 40,
+        "wdl": [
+          1,
+          0,
+          39
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            1,
+            0,
+            9
+          ]
+        }
+      },
+      "ergo10": {
+        "rate": 0.15,
+        "score": 6.0,
+        "n": 40,
+        "wdl": [
+          6,
+          0,
+          34
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            6,
+            0,
+            4
+          ]
+        }
+      },
+      "luna": {
+        "rate": 0.025,
+        "score": 1.0,
+        "n": 40,
+        "wdl": [
+          1,
+          0,
+          39
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            1,
+            0,
+            9
+          ]
+        }
+      },
+      "haiku55": {
+        "rate": 0.125,
+        "score": 5.0,
+        "n": 40,
+        "wdl": [
+          5,
+          0,
+          35
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            5,
+            0,
+            5
+          ]
+        }
+      },
+      "minimaxm4": {
+        "rate": 0.275,
+        "score": 11.0,
+        "n": 40,
+        "wdl": [
+          11,
+          0,
+          29
+        ],
+        "maps": {
+          "plain": [
+            4,
+            0,
+            6
+          ],
+          "swamp": [
+            2,
+            0,
+            8
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            5,
+            0,
+            5
+          ]
+        }
+      },
+      "dspro_api": {
+        "rate": 0.3,
+        "score": 12.0,
+        "n": 40,
+        "wdl": [
+          12,
+          0,
+          28
+        ],
+        "maps": {
+          "plain": [
+            3,
+            0,
+            7
+          ],
+          "swamp": [
+            2,
+            0,
+            8
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            7,
+            0,
+            3
+          ]
+        }
+      },
+      "qwen4max": null,
+      "sparring_weak": {
+        "rate": 0.525,
+        "score": 21.0,
+        "n": 40,
+        "wdl": [
+          21,
+          0,
+          19
+        ],
+        "maps": {
+          "plain": [
+            5,
+            0,
+            5
+          ],
+          "swamp": [
+            1,
+            0,
+            9
+          ],
+          "guild": [
+            10,
+            0,
+            0
+          ],
+          "bastion": [
+            5,
+            0,
+            5
+          ]
+        }
+      }
+    },
+    "sparring_weak": {
+      "hydrogen": {
+        "rate": 0.0,
+        "score": 0.0,
+        "n": 40,
+        "wdl": [
+          0,
+          0,
+          40
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "terra": {
+        "rate": 0.0,
+        "score": 0.0,
+        "n": 40,
+        "wdl": [
+          0,
+          0,
+          40
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "sparring_strong": {
+        "rate": 0.05,
+        "score": 2.0,
+        "n": 40,
+        "wdl": [
+          2,
+          0,
+          38
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            2,
+            0,
+            8
+          ]
+        }
+      },
+      "ember11": {
+        "rate": 0.0,
+        "score": 0.0,
+        "n": 40,
+        "wdl": [
+          0,
+          0,
+          40
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "sonnet55": {
+        "rate": 0.0,
+        "score": 0.0,
+        "n": 40,
+        "wdl": [
+          0,
+          0,
+          40
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "dsflash_api": {
+        "rate": 0.0,
+        "score": 0.0,
+        "n": 40,
+        "wdl": [
+          0,
+          0,
+          40
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "ergo10": {
+        "rate": 0.075,
+        "score": 3.0,
+        "n": 40,
+        "wdl": [
+          3,
+          0,
+          37
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            1,
+            0,
+            9
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            2,
+            0,
+            8
+          ]
+        }
+      },
+      "luna": {
+        "rate": 0.0,
+        "score": 0.0,
+        "n": 40,
+        "wdl": [
+          0,
+          0,
+          40
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "haiku55": {
+        "rate": 0.0,
+        "score": 0.0,
+        "n": 40,
+        "wdl": [
+          0,
+          0,
+          40
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            0,
+            0,
+            10
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "minimaxm4": {
+        "rate": 0.1,
+        "score": 4.0,
+        "n": 40,
+        "wdl": [
+          4,
+          0,
+          36
+        ],
+        "maps": {
+          "plain": [
+            2,
+            0,
+            8
+          ],
+          "swamp": [
+            1,
+            0,
+            9
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            1,
+            0,
+            9
+          ]
+        }
+      },
+      "dspro_api": {
+        "rate": 0.025,
+        "score": 1.0,
+        "n": 40,
+        "wdl": [
+          1,
+          0,
+          39
+        ],
+        "maps": {
+          "plain": [
+            0,
+            0,
+            10
+          ],
+          "swamp": [
+            1,
+            0,
+            9
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            0,
+            0,
+            10
+          ]
+        }
+      },
+      "qwen4max": {
+        "rate": 0.475,
+        "score": 19.0,
+        "n": 40,
+        "wdl": [
+          19,
+          0,
+          21
+        ],
+        "maps": {
+          "plain": [
+            5,
+            0,
+            5
+          ],
+          "swamp": [
+            9,
+            0,
+            1
+          ],
+          "guild": [
+            0,
+            0,
+            10
+          ],
+          "bastion": [
+            5,
+            0,
+            5
+          ]
+        }
+      },
+      "sparring_weak": null
+    }
+  }
+}

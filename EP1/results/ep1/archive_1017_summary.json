@@ -1,0 +1,258 @@
+{
+  "note": "Historical comparison before the 2026-12-14 DeepSeek V4.1 Flash update (12-AI 3,640-game run with archived 1017 dsflash_api and dsflash_cmd).",
+  "epilogue_1017_1214": {
+    "old_1017_api": {
+      "score": 265.9,
+      "rank": 11,
+      "total_ais": 12,
+      "cost_usd": 0.57,
+      "cost_cny": 3.79,
+      "vs_hydrogen": 0.35,
+      "vs_pro": 0.025,
+      "vs_strong": 0.05,
+      "style": "6 工兵 + 3 刀盾 + 1 医师（边缘绕路拆家）"
+    },
+    "archived_1017_cmd": {
+      "score": 361.2,
+      "rank": 8,
+      "total_ais": 12,
+      "cost_usd": 0.4,
+      "cost_cny": 2.7,
+      "vs_old_api": 0.7625,
+      "note": "历史 1017 存档 · 仅以官方 API 加测 1214，未额外重测 CommandCode 版"
+    },
+    "new_1214_api": {
+      "score": 631.6,
+      "score_12": 631.7,
+      "rank": 5,
+      "total_ais": 11,
+      "delta": 365.7,
+      "rank_delta": 6,
+      "cost_usd": 0.76,
+      "cost_cny": 5.07,
+      "guild_score": 1592.2,
+      "vs_hydrogen": 0.075,
+      "vs_strong": 0.175,
+      "vs_strong_wins": 7,
+      "vs_pro": 0.975,
+      "vs_minimax": 0.9375,
+      "vs_luna": 0.825,
+      "vs_cmd_12": 0.875,
+      "timeout_pct": 0.0,
+      "avg_ms": 2.24,
+      "style": "双采集 + 安全圣地单斥候 + 弓盾宏运营 + 残局骑弩"
+    }
+  },
+  "rank_1017_0base": [
+    {
+      "id": "hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "short": "Hydrogen",
+      "art": "hydrogen",
+      "fam": "Gemini",
+      "score": 904.3,
+      "wdl": [
+        476,
+        0,
+        44
+      ],
+      "ai_rank": 1,
+      "is_bench": false
+    },
+    {
+      "id": "sparring_strong",
+      "name": "强档陪练",
+      "short": "强档陪练",
+      "art": null,
+      "fam": null,
+      "score": 768.7,
+      "wdl": [
+        423,
+        0,
+        97
+      ],
+      "ai_rank": null,
+      "is_bench": true
+    },
+    {
+      "id": "terra",
+      "name": "GPT-6.1 Terra",
+      "short": "Terra",
+      "art": "terra",
+      "fam": "GPT",
+      "score": 764.4,
+      "wdl": [
+        421,
+        0,
+        99
+      ],
+      "ai_rank": 2,
+      "is_bench": false
+    },
+    {
+      "id": "ember11",
+      "name": "Muse Ember 1.1",
+      "short": "Ember 1.1",
+      "art": "ember",
+      "fam": "Meta",
+      "score": 689.8,
+      "wdl": [
+        384,
+        0,
+        136
+      ],
+      "ai_rank": 3,
+      "is_bench": false
+    },
+    {
+      "id": "sonnet55",
+      "name": "Claude Sonnet 5.5",
+      "short": "Sonnet 5.5",
+      "art": "sonnet",
+      "fam": "Claude",
+      "score": 625.7,
+      "wdl": [
+        349,
+        0,
+        171
+      ],
+      "ai_rank": 4,
+      "is_bench": false
+    },
+    {
+      "id": "luna",
+      "name": "GPT-6 Luna",
+      "short": "Luna",
+      "art": "luna",
+      "fam": "GPT",
+      "score": 516.7,
+      "wdl": [
+        285,
+        0,
+        235
+      ],
+      "ai_rank": 5,
+      "is_bench": false
+    },
+    {
+      "id": "ergo10",
+      "name": "Ergo 1.0",
+      "short": "Ergo 1.0",
+      "art": "ergo",
+      "fam": "Amazon",
+      "score": 510.1,
+      "wdl": [
+        281,
+        0,
+        239
+      ],
+      "ai_rank": 6,
+      "is_bench": false
+    },
+    {
+      "id": "haiku55",
+      "name": "Claude Haiku 5.5",
+      "short": "Haiku 5.5",
+      "art": "haiku",
+      "fam": "Claude",
+      "score": 470.5,
+      "wdl": [
+        257,
+        0,
+        263
+      ],
+      "ai_rank": 7,
+      "is_bench": false
+    },
+    {
+      "id": "dsflash_cmd",
+      "name": "DeepSeek V4.1 Flash (CommandCode)",
+      "short": "Flash (CC 1017)",
+      "art": "flash",
+      "fam": "DeepSeek",
+      "score": 361.2,
+      "wdl": [
+        191,
+        1,
+        328
+      ],
+      "ai_rank": 8,
+      "is_bench": false
+    },
+    {
+      "id": "minimaxm4",
+      "name": "MiniMax M4",
+      "short": "MiniMax M4",
+      "art": "minimax",
+      "fam": "MiniMax",
+      "score": 334.3,
+      "wdl": [
+        176,
+        0,
+        344
+      ],
+      "ai_rank": 9,
+      "is_bench": false
+    },
+    {
+      "id": "dspro_api",
+      "name": "DeepSeek V4 Pro",
+      "short": "V4 Pro",
+      "art": "v4pro",
+      "fam": "DeepSeek",
+      "score": 285.6,
+      "wdl": [
+        149,
+        0,
+        371
+      ],
+      "ai_rank": 10,
+      "is_bench": false
+    },
+    {
+      "id": "dsflash_api",
+      "name": "DeepSeek V4.1 Flash (1017)",
+      "short": "Flash (1017)",
+      "art": "flash",
+      "fam": "DeepSeek",
+      "score": 265.9,
+      "wdl": [
+        138,
+        1,
+        381
+      ],
+      "ai_rank": 11,
+      "is_bench": false
+    },
+    {
+      "id": "qwen4max",
+      "name": "Qwen4 Max",
+      "short": "Qwen4 Max",
+      "art": "qwen",
+      "fam": "Qwen",
+      "score": 130.6,
+      "wdl": [
+        76,
+        0,
+        444
+      ],
+      "ai_rank": 12,
+      "is_bench": false
+    },
+    {
+      "id": "sparring_weak",
+      "name": "弱档陪练",
+      "short": "弱档陪练",
+      "art": null,
+      "fam": null,
+      "score": 0.0,
+      "wdl": [
+        33,
+        0,
+        487
+      ],
+      "ai_rank": null,
+      "is_bench": true
+    }
+  ]
+}
