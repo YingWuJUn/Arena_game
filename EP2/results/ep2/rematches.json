@@ -1,0 +1,105 @@
+[
+  {
+    "series": "duel-07-09-wetlands-3",
+    "cause": {
+      "duel-07-09-wetlands-3-0": [
+        "carbon"
+      ]
+    },
+    "replaced": [
+      "duel-07-09-wetlands-3-0",
+      "duel-07-09-wetlands-3-1"
+    ],
+    "forfeits_after": {}
+  },
+  {
+    "series": "ffa-01-02-06-07",
+    "cause": {
+      "ffa-01-02-06-07-1": [
+        "astra"
+      ]
+    },
+    "replaced": [
+      "ffa-01-02-06-07-0",
+      "ffa-01-02-06-07-1",
+      "ffa-01-02-06-07-2",
+      "ffa-01-02-06-07-3"
+    ],
+    "forfeits_after": {}
+  },
+  {
+    "series": "ffa-01-04-07-09",
+    "cause": {
+      "ffa-01-04-07-09-0": [
+        "astra"
+      ]
+    },
+    "replaced": [
+      "ffa-01-04-07-09-0",
+      "ffa-01-04-07-09-1",
+      "ffa-01-04-07-09-2",
+      "ffa-01-04-07-09-3"
+    ],
+    "forfeits_after": {}
+  },
+  {
+    "series": "ffa-01-04-08-12",
+    "cause": {
+      "ffa-01-04-08-12-2": [
+        "mythos"
+      ]
+    },
+    "replaced": [
+      "ffa-01-04-08-12-0",
+      "ffa-01-04-08-12-1",
+      "ffa-01-04-08-12-2",
+      "ffa-01-04-08-12-3"
+    ],
+    "forfeits_after": {}
+  },
+  {
+    "series": "ffa-01-05-07-12",
+    "cause": {
+      "ffa-01-05-07-12-1": [
+        "carbon"
+      ]
+    },
+    "replaced": [
+      "ffa-01-05-07-12-0",
+      "ffa-01-05-07-12-1",
+      "ffa-01-05-07-12-2",
+      "ffa-01-05-07-12-3"
+    ],
+    "forfeits_after": {}
+  },
+  {
+    "series": "ffa-01-06-08-12",
+    "cause": {
+      "ffa-01-06-08-12-2": [
+        "neon"
+      ]
+    },
+    "replaced": [
+      "ffa-01-06-08-12-0",
+      "ffa-01-06-08-12-1",
+      "ffa-01-06-08-12-2",
+      "ffa-01-06-08-12-3"
+    ],
+    "forfeits_after": {}
+  },
+  {
+    "series": "ffa-01-07-10-12",
+    "cause": {
+      "ffa-01-07-10-12-3": [
+        "carbon"
+      ]
+    },
+    "replaced": [
+      "ffa-01-07-10-12-0",
+      "ffa-01-07-10-12-1",
+      "ffa-01-07-10-12-2",
+      "ffa-01-07-10-12-3"
+    ],
+    "forfeits_after": {}
+  }
+]

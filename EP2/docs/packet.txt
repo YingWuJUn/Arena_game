@@ -1,0 +1,179 @@
+# 霸主时代 · 编程考场
+
+你是独立选手。提交一个在所有单挑地图和四人混战中自主决策的 C++20 程序。只写 bot.cpp，包含 "arena_sdk.hpp"，实现 void act(const arena::Obs& o, arena::Commands& c)。不要写 main、文件操作、标准输入输出、网络、汇编或线程。每局独立进程，静态变量可跨回合保留。平台使用 Zig C++ -O2 -fno-exceptions，编译到 wasm32-wasi，4 MiB 栈，512 MiB 线性内存上限。标准库头文件按下方白名单选择，禁止宏与其他预处理指令。源码不超过 180000 字节。
+
+你直接操作本席独立工作区。arena 是唯一的本地裁判接口，使用它的工具读写文件、编译和练习。不要把源码写在聊天回答里，聊天文本不用于交卷。没有终端、网络、其他文件、其他席位、插件或子代理。不要尝试使用其他工具。
+- status 查询真实剩余时间与最近有效版本。read_file 可读题面、SDK、自己的 bot.cpp、最近练习报告。write_file 覆盖或追加自己的 bot.cpp，replace_text 修改唯一匹配的片段。每次写入都会保存快照。长代码分多次写，建议每段不超过 6000 字符。可以暂时保存未写完的版本。
+- compile 只编译，不产生有效版本。practice(tier) 自动编译当前文件并打完一场练习。weak 弱档、strong 强档、ffa 四人混战（另两强一弱，各自为战）。练习成功即为有效版本，输给陪练也有效。失败不会覆盖最近有效版本。优先做出一份能通过练习的保底版本，然后自主反复改进。只写文件不练习无法交卷。
+- 前 60 分钟不可交卷，之后可调用 submit 封存最近一次有效版本。75 分钟到时自动封存最近有效版本。尚未经过有效练习的修改不计。你可以先保存再暂停。结束当轮对话将视为休息，每到第 10、20、30、40、50、60、70 分钟，监考会恢复已休息的会话。不要忙等，不要以估算时间代替 status。每次实践后根据实际剩余时间决定如何继续。
+
+时钟与回合号由裁判提供。每回合可发送 512 条命令，think 最多 200 字节。第一回合 1000 ms，此后每轮 10 ms，包括管道往返。整局 200 ms 抖动余量，每轮额外不超过 10 ms。逾时回合无新指令，连续八轮无响应或进程崩溃判负。请预留序列化与调度时间。未获有效版本时请优先给出能编译的完整程序。陪练反馈含己方累计收入、可用矿、圣地持有回合之和、移动指令及实际位移数、拒绝指令数和分别来自部队、建筑、天罚的损失。
+
+# 规则
+
+1. 50×50 偏置六边形，格号 y*50+x。使用 neighbors(p)、distance(p,q)。地形全局已知。平地 .、高地 ^ 可建，山 #、深水 W、普通矿 $、富矿 * 不可走。沼泽 ~、森林 T、己方完工城墙进入后停步。斥候、骑士和骑射每轮最多两步，其余一步。抢同格全退，己方可交换或环移，敌军不可穿越。各方同步下令，主攻击后移动，再机动攻击、治疗、经济、圣地与胜负。
+2. me 是从 0 开始的阵营，bases 为全部基地中心，alive 是是否存活。units 和 buildings 包含己方及可见敌方，实体 id 全局唯一，格号 pos。visible 为有视线的格号。山脉阻挡视线，低地不能越过森林与夹在两低地之间的山脊，高地或高层建筑可以。高地视野 +1。森林内敌军须距离 ≤2 才能发现，斥候 3、烽火台或高地 4。last_seen 记录最近 100 轮失去视野的敌情，非实时。ready 表示还须等待的轮数。failed 是上轮未通过校验的命令下标，不含移动抢格失败。stationary 是连续未位移的回合数，不是移动冷却。主城健在时占据中心及六邻格，摧毁后恢复地形通行性。
+3. 初始 260 矿，基地每回合 5/8/12，血量 1800/2400/3200，人口上限为 min(12 + 完工兵营数×10 + 城堡数×15,45/75/110)。pop 包含队列预留，投石机占 2 其余 1。upgrade() 从黑暗到国王需 280 矿 30 轮，从国王到霸主需完工 Castle、520 矿 45 轮。升级完成时补足最大生命差。帝国双城以国王时代、城堡、兵营和 12 人开局。
+4. build(kind,pos,ore=-1) 的位置为中心，Collector 必须传紧邻的矿格号。基地、兵营、工坊、城堡、学院占中心和邻六格，外围另留一圈空地。距可延伸的己方已完工建筑最近占地格 ≤5，墙、哨塔和炮塔不延伸。距敌方建筑占地必须 >9，敌方墙 >3。圣地锚点及邻格禁建。o.can_build 只按当前所见尝试；实际隐藏障碍及同时建造冲突会被拒绝。普通矿 800 存量每轮 2，富矿 1200 每轮 3，一矿一场，采尽停产。o.ores 的 left=-1、owner=-2 代表未知，owner=-1 代表空闲。
+5. train(buildingId,kind) 由完工兵营或城堡执行，最多 5 单，城堡双速。工坊边缘 3 格内新订单工作量 -2，最低 4。cancel_train(id) 取消队尾退款。出兵到中心 3 格内最近合法空地。国王时代解锁墙和城堡。霸主时代解锁学院和投石机。仅完工 Academy 能 research(tech)，全军单线。最后一座学院被拆中断并退一半，已完成科技保留。mask 的第 tech 位表示完成。
+6. Mining 180 矿 20 轮，仅每座完工且本轮实际产矿的采集场额外 +1，基地、圣地和枯矿无加成。Veterans 300 矿 30 轮，前两代兵种生命、攻击、治疗、拆迁及溅射 ×1.25，每项向下取整，已有单位按新旧生命上限比例调整当前血量并向下取整。可用 veteranStat(kind,base,mask)。Powder 260 矿 28 轮，解锁 Gunner 和 Cannon，火枪和炮塔攻击 +10，弩炮和投石机打建筑 ×1.2，弓手、骑射、火枪、哨塔、城堡射程 +1。具体价格、生命、解锁时代、视野、攻击、工作量见 SDK 数组。
+7. step(id,p1,p2=-1) 表示移动，不能主攻击。attack(id,targetId) 优先打指定可见目标，hold(id) 或无指令按低血量先打敌兵、再打建筑。视野共享，直射还需自身弹道畅通。骑士移动后可近战冲锋，沼泽、林和墙除外。骑射实际走一步可射。医师未下移动令时治疗 2 格内受损最多的生物 14。机械为弩炮和投石机。架设要求分别静止一、二轮；投石机射程 4–9，火枪、投石机和炮塔隔轮开火。城堡每轮双箭，二三级基地自卫，塔类只打兵。高打低 +25%，森林生物受普通远程 -20%，盾挡普通远程一半。相邻同方完工墙每段减伤 12%，最多 24%。
+8. 克制 ×1.5。枪克侦骑及骑射，盾克弓与骑射，弓及骑射克枪与工兵，火枪克枪和工兵，火枪对盾单独按 5/3 结算，平地为 100，不再叠加 1.5 倍，骑士克盾、弓、医、骑射、火枪和机械。弓及骑射拆建筑减半，火枪 ×0.75，工兵、弩炮、投石机分别 54、84、210。弩炮、投石机、炮塔邻格溅射 11、24、16，投石机另溅射墙 65。
+9. 三座圣地，中央双锚点 pos 和 second 共享归属。半径 2 内仅一方存在时每回合推进一点，清空和夺取各需 12。每处收入 2，R800 起 4。全占时完工建筑 4 格内未受伤生物每轮 +2。R600 起与最高持有数每差一处基地每轮 -6，R800 起 -12。基地归零出局。存活至最后获胜。R1000 排除血量落后最高至少 250 的阵营，余下比较晶矿、建筑、部队、训练队列、已完成升级与科技资产。次高达到最高 95% 则判平。四人各自为战，每个四人组同图四局轮换位置，跨组使用五个随机种子。圣地的神庙仅作地标，不占格、不阻挡视线、无法攻击。
+
+## 下令、诊断与数值查询
+
+- 一般单位每回合最后一条合法单位指令生效，先前被替代的指令会记为 Superseded。骑士和游骑射手可以用 step_attack(id,first,target,second=-1) 或先 step 再 attack。两种写法都占两条额度，保留路径和移动后目标。移动不成功不会补发主攻击。游骑射手实际走两格不能开火。step 之后的 hold 仍会取消行动。
+- 可用 attack(建筑ID,敌方单位ID) 指定已完工城堡、哨塔、火炮塔或二三级基地的首射目标。只攻击可见且射程内的敌军单位。目标不可用时自动选敌，双射的第二箭另选目标。该指令不会增加攻击次数，也不会跳过装填。
+- o.failed 仅含被拒绝的下标。o.issues 为上一回合的 CommandIssue 列表，index 从 0 开始。Problem::Superseded 表示被覆盖，Stopped 表示路径未全部完成，两者是提示。其余为拒绝，包括 BadActor、BadPath、BadSite、DuplicateBuild、Conflict、Funds、Locked、Queue、Population、Upgrade、Research 和 BadCommand。同轮建造自行预占地块和晶矿。
+- 研究费用和轮数用 tech_price(tech)、tech_rounds(tech) 查询，非法编号返回 -1。o.can_research(tech) 和 o.required_tech_minerals(tech) 是下令前快照。prices[] 仅适用于兵种和建筑。新兵与存量兵都受百战精锐影响，强化后当前生命乘新上限再除旧上限，向下取整。
+- 火枪兵 90 矿、100 生命。火药加成已计入 combatPower(Gunner,o.mask)，实际攻击 60、射程 5，隔轮开火，对建筑 45。counterDamage(kind,targetKind,power) 只计算兵种克制，地形及远程防护另算。
+- 陪练反馈的 damage_by_kind 按 SDK 原始编号列出己方受到的伤害，含溅射，已计减伤，未截断过量伤害。loss_army、loss_fort、loss_wrath 是截断后的实际损失。academy_idle 指皇家学院完工、科技未满且没有研究的回合。raw_steps 为原始移动指令，step 为实际保留的移动意图。
+
+允许的标准头文件：algorithm, array, bit, bitset, cassert, cctype, cfloat, chrono, climits, cmath, compare, concepts, cstddef, cstdint, cstdlib, cstring, deque, functional, initializer_list, iterator, limits, map, memory, numbers, numeric, optional, queue, random, ranges, ratio, set, span, stack, string, string_view, tuple, type_traits, unordered_map, unordered_set, utility, variant, vector
+
+arena_sdk.hpp
+#pragma once
+#include <algorithm>
+#include <array>
+#include <chrono>
+#include <cstdint>
+#include <cstdlib>
+#include <string>
+#include <vector>
+
+namespace arena {
+enum Kind { Spear,Shield,Archer,Scout,Medic,Sapper,Knight,Ballista,Rider,Gunner,Trebuchet,
+            Base,Barracks,Collector,Tower,Beacon,Workshop,Castle,Wall,Academy,Cannon };
+enum Tech { Mining,Veterans,Powder };
+constexpr int prices[]={25,30,35,35,55,65,85,130,65,90,220,0,65,70,110,55,120,260,25,180,220};
+constexpr int tiers[]={1,1,1,1,1,1,2,2,2,3,3,1,1,1,1,1,1,2,2,3,3};
+constexpr int health[]={105,155,65,70,65,140,360,95,105,100,160,1800,480,260,450,180,340,1200,420,550,650};
+constexpr int work[]={5,6,6,5,8,8,7,10,7,8,14,0,12,12,12,10,16,24,6,20,18};
+constexpr int vision[]={4,4,5,9,4,4,6,4,6,5,4,6,4,4,7,10,4,8,2,5,8};
+constexpr int ranges[]={1,1,3,1,0,1,1,6,3,4,9,0,0,0,5,0,0,5,0,0,7};
+constexpr int attackPower[]={14,10,12,6,0,8,34,28,13,50,48,0,0,0,20,0,0,28,0,0,64};
+// Technology identifiers index these tables, never prices[] or work[].
+inline constexpr int technologyCost[]={180,300,260}, technologyRounds[]={20,30,28};
+constexpr int tech_price(int t){return t>=Mining&&t<=Powder?technologyCost[t]:-1;}
+constexpr int tech_rounds(int t){return t>=Mining&&t<=Powder?technologyRounds[t]:-1;}
+constexpr int shrineRegen=2, wrathEarly=6, wrathLate=12;
+inline int veteranStat(int kind,int base,int mask){
+    return kind>=Spear && kind<=Rider && (mask & (1<<Veterans)) ? base*5/4 : base;
+}
+inline int combatPower(int kind,int mask){
+    if(kind<0||kind>Cannon)return 0;
+    return veteranStat(kind,attackPower[kind],mask)+
+           (((kind==Gunner||kind==Cannon)&&(mask&(1<<Powder)))?10:0);
+}
+inline int counterDamage(int k,int v,int power){
+    if(k==Gunner&&v==Shield)return power*5/3;
+    if((k==Spear&&(v==Knight||v==Rider||v==Scout))||
+       (k==Shield&&(v==Archer||v==Rider))||
+       ((k==Archer||k==Rider||k==Gunner)&&(v==Spear||v==Sapper))||
+       (k==Knight&&v!=Knight&&v!=Spear&&v!=Scout&&v!=Sapper))
+        return power*3/2;
+    return power;
+}
+inline bool walkableTerrain(char t){return t!='#'&&t!='W'&&t!='$'&&t!='*';}
+inline bool valid(int p){return p>=0&&p<2500;}
+inline int axial(int p){return p%50-p/100;}
+inline int distance(int p,int q){
+    int x=axial(p)-axial(q),z=p/50-q/50;
+    return (std::abs(x)+std::abs(z)+std::abs(x+z))/2;
+}
+inline const std::vector<int>& neighbors(int p){
+    static const auto all=[]{
+        std::array<std::vector<int>,2501> table;
+        for(int i=0;i<2500;i++)for(int d:{-51,-50,-49,-1,1,49,50,51})
+            if(valid(i+d)&&distance(i,i+d)==1)table[i].push_back(i+d);
+        return table;
+    }();
+    return all[valid(p)?p:2500];
+}
+inline int radius(int k){return k==Base||k==Barracks||k==Workshop||k==Castle||k==Academy;}
+inline bool extends(int k){return k!=Wall&&k!=Tower&&k!=Cannon;}
+inline bool fast(int k){return k==Scout||k==Knight||k==Rider;}
+inline int weight(int k){return 1+(k==Trebuchet);}
+struct Unit {int id,team,pos,kind,hp,ready,stationary;};
+struct Building {int id,team,pos,kind,hp,left,queue,ore,ready,training=-1,remaining=0;};
+struct Site {int pos,owner=-1,claim=-1,progress=0,second=-1;};
+struct Ore {int pos,left,owner=-1;};
+struct Memory {int id,team,pos,kind,hp,round;};
+struct Order {int op,a,b,c;};
+enum class Problem:int {
+    BadActor=1, BadPath, BadSite, DuplicateBuild, Conflict, Funds, Locked,
+    Queue, Population, Upgrade, Research, BadCommand, Superseded, Stopped
+};
+struct CommandIssue {int index;Problem reason;};
+struct Commands {
+    std::vector<Order> orders;
+    std::string note;
+    void step(int id,int p,int q=-1){orders.push_back({1,id,p,q});}
+    void attack(int id,int target){orders.push_back({2,id,target,0});}
+    // Knight or Rider only. Keeps both movement and the mobile attack preference.
+    // A pair takes two slots in the 512-order budget. Towers can use attack().
+    void step_attack(int id,int first,int target,int second=-1){
+        step(id,first,second); attack(id,target);
+    }
+    void hold(int id){orders.push_back({3,id,0,0});}
+    void build(int kind,int pos,int ore=-1){orders.push_back({4,kind,pos,ore});}
+    void train(int id,int kind){orders.push_back({5,id,kind,0});}
+    void cancel_train(int id){orders.push_back({6,id,0,0});}
+    void upgrade(){orders.push_back({7,0,0,0});}
+    void research(int tech){orders.push_back({8,tech,0,0});}
+    void think(std::string text){note=text.substr(0,200);}
+};
+struct Obs {
+    int me=0,round=0,money=0,age=1,pop=0,cap=12,mask=0,upgrade=0,research=-1,left=0,income=0;
+    std::vector<int> bases,alive,visible,failed;
+    std::vector<CommandIssue> issues; // last turn, 0-based order indices, including superseded and stopped
+    int required_tech_minerals(int tech)const{
+        int price=tech_price(tech); return price<0?-1:std::max(0,price-money);
+    }
+    bool can_research(int tech)const{
+        return age>=3 && tech_price(tech)>=0 && !(mask&(1<<tech)) && research<0 &&
+            money>=tech_price(tech) && std::any_of(buildings.begin(),buildings.end(),[&](const Building& b){
+                return b.team==me && b.kind==Academy && b.left==0 && b.hp>0;
+            });
+    }
+    std::vector<Unit> units;
+    std::vector<Building> buildings;
+    std::vector<Site> sites;
+    std::vector<Ore> ores;
+    std::vector<Memory> last_seen;
+    std::string tiles;
+    std::chrono::steady_clock::time_point start;
+    int elapsed_us()const{return int(std::chrono::duration_cast<std::chrono::microseconds>(std::chrono::steady_clock::now()-start).count());}
+    int remaining_us()const{return std::max(0,(round==1?1000000:10000)-elapsed_us());}
+    bool unlocked(int k)const{return k>=0&&k<=Cannon&&age>=tiers[k]&&((k!=Gunner&&k!=Cannon)||(mask&(1<<Powder)));}
+    bool walk(int p)const{
+        if(!valid(p)||!walkableTerrain(tiles[p]))return false;
+        for(size_t i=0;i<bases.size()&&i<alive.size();++i)
+            if(alive[i]&&distance(bases[i],p)<=1)return false;
+        for(auto& b:buildings)if(distance(b.pos,p)<=radius(b.kind)&&!(b.team==me&&b.kind==Wall&&!b.left))return false;
+        return true;
+    }
+    bool can_build(int k,int p,int ore=-1)const{
+        if(k<=Base||!unlocked(k)||!valid(p)||money<prices[k])return false;
+        const int r=radius(k);
+        auto land=[&](int i){return tiles[i]=='.'||tiles[i]=='^';};
+        if(!land(p)||(r&&(neighbors(p).size()!=6||!std::all_of(neighbors(p).begin(),neighbors(p).end(),land))))return false;
+        for(auto& s:sites)if(distance(p,s.pos)<=1+r||(s.second>=0&&distance(p,s.second)<=1+r))return false;
+        if(k==Collector){
+            if(!valid(ore)||distance(p,ore)!=1)return false;
+            if(std::none_of(ores.begin(),ores.end(),[&](auto& m){return m.pos==ore&&m.left!=0&&m.owner<0;}))return false;
+        }else if(ore!=-1)return false;
+        for(auto& u:units)if(distance(p,u.pos)<=r)return false;
+        bool inRange=false;
+        for(auto& b:buildings){
+            const int gap=distance(p,b.pos)-r-radius(b.kind);
+            if(gap<=int(r||radius(b.kind))||(k==Collector&&ore==b.ore))return false;
+            if(b.team!=me){if(gap<=(b.kind==Wall?3:9))return false;}
+            else if(!b.left&&extends(b.kind)&&gap<=5)inRange=true;
+        }
+        return inRange;
+    }
+};
+}
+void act(const arena::Obs&,arena::Commands&);

@@ -1,0 +1,41 @@
+{
+  "seat": "helium",
+  "model": "gemini-helium-xhigh",
+  "effort": "xhigh",
+  "control": false,
+  "attempt": "0118",
+  "source_sha256": "93798696dc1c8d927249f0bea1bac3f567a1ac2318eefb3080d369a62ff2c95b",
+  "wasm_sha256": "52a3b4917b007c743a2de3bae5c5d91963b4b32e49e19a410236e94419714dd0",
+  "task_sha256": "52b24a7b62f427c360a06cb4760c80271db26275be4d9958cefbff89eca2e198",
+  "submitted_seconds": 3620.569,
+  "save_count": 113,
+  "source_bytes": 102368,
+  "attempts": 118,
+  "valid_practices": 115,
+  "practice_wdl": {
+    "weak": [
+      11,
+      0,
+      0
+    ],
+    "strong": [
+      65,
+      0,
+      16
+    ],
+    "ffa": [
+      23,
+      0,
+      0
+    ]
+  },
+  "usage_basis": "scaled",
+  "tokens": {
+    "input": 996995,
+    "cache_read": 41733313,
+    "output_including_reasoning": 269692,
+    "cache_write": 0
+  },
+  "api_cny": 44.409848913,
+  "subscription_cny": 1.21
+}

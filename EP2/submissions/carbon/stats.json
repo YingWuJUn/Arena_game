@@ -1,0 +1,41 @@
+{
+  "seat": "carbon",
+  "model": "gemini-4-carbon",
+  "effort": "high",
+  "control": false,
+  "attempt": "0014",
+  "source_sha256": "9681f52699ab3475ec9028b3d7def57b254a034465a23f0f19c5cdcee57a7147",
+  "wasm_sha256": "1d2363d578b297e724632a48b604179d208a71332dfe06e4fb58f28386862de5",
+  "task_sha256": "52b24a7b62f427c360a06cb4760c80271db26275be4d9958cefbff89eca2e198",
+  "submitted_seconds": 3724.798,
+  "save_count": 16,
+  "source_bytes": 71682,
+  "attempts": 14,
+  "valid_practices": 14,
+  "practice_wdl": {
+    "weak": [
+      1,
+      0,
+      0
+    ],
+    "strong": [
+      7,
+      0,
+      0
+    ],
+    "ffa": [
+      6,
+      0,
+      0
+    ]
+  },
+  "usage_basis": "vertex",
+  "tokens": {
+    "input": 212792,
+    "cache_read": 2661186,
+    "output_including_reasoning": 104163,
+    "cache_write": 0
+  },
+  "api_cny": 23.157323536,
+  "subscription_cny": 1.9
+}

@@ -1,0 +1,41 @@
+{
+  "seat": "deepseek",
+  "model": "deepseek/deepseek-v4.1-flash-fast",
+  "effort": "max",
+  "control": false,
+  "attempt": "0019",
+  "source_sha256": "59785f0130dcadf93c0e7563eb66cf391aab4986ab91c38c4e92c22dd2867779",
+  "wasm_sha256": "c6ad2205866f6709fd85418a8ddc0f1849e4263bbd3aebaba5ff6f535086d014",
+  "task_sha256": "52b24a7b62f427c360a06cb4760c80271db26275be4d9958cefbff89eca2e198",
+  "submitted_seconds": 3631.912,
+  "save_count": 68,
+  "source_bytes": 51693,
+  "attempts": 19,
+  "valid_practices": 17,
+  "practice_wdl": {
+    "weak": [
+      2,
+      0,
+      0
+    ],
+    "strong": [
+      4,
+      0,
+      5
+    ],
+    "ffa": [
+      3,
+      0,
+      3
+    ]
+  },
+  "usage_basis": "scaled",
+  "tokens": {
+    "input": 154193,
+    "cache_read": 49112727,
+    "output_including_reasoning": 133080,
+    "cache_write": 0
+  },
+  "api_cny": 5.92957489216,
+  "subscription_cny": 1.32
+}

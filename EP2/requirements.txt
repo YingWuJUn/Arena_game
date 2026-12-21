@@ -1,0 +1,4 @@
+# Python 3.11+ standard library for standings, archive and replay export.
+# Optional Zig C++ toolchain for matches if Zig is not on PATH.
+ziglang==0.14.1
+# Install the Wasmtime CLI separately. See README.md.

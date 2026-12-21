@@ -1,0 +1,41 @@
+{
+  "seat": "neon",
+  "model": "gemini-4-neon-xhigh",
+  "effort": "xhigh",
+  "control": false,
+  "attempt": "0082",
+  "source_sha256": "bf9848066ae6a9b41494e0435144baeea5317e5fb7db45b210b8ac7192df678e",
+  "wasm_sha256": "ec693fb11393fb3408bcb449bcc23d95f29b73d257af1bf9f298cb255df8696e",
+  "task_sha256": "52b24a7b62f427c360a06cb4760c80271db26275be4d9958cefbff89eca2e198",
+  "submitted_seconds": 3623.264,
+  "save_count": 112,
+  "source_bytes": 108757,
+  "attempts": 82,
+  "valid_practices": 82,
+  "practice_wdl": {
+    "weak": [
+      3,
+      0,
+      0
+    ],
+    "strong": [
+      36,
+      0,
+      0
+    ],
+    "ffa": [
+      37,
+      0,
+      6
+    ]
+  },
+  "usage_basis": "scaled",
+  "tokens": {
+    "input": 904251,
+    "cache_read": 37851145,
+    "output_including_reasoning": 244604,
+    "cache_write": 0
+  },
+  "api_cny": 80.55735813,
+  "subscription_cny": 2.2
+}

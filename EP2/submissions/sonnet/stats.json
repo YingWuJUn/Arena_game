@@ -1,0 +1,41 @@
+{
+  "seat": "sonnet",
+  "model": "claude-sonnet-5-5",
+  "effort": "max",
+  "control": false,
+  "attempt": "0130",
+  "source_sha256": "57f30655095e3d7af6b90e540e502af780bbdb8273d924d4033906c670b04dc9",
+  "wasm_sha256": "d3a251396b52fd47afcf651862a90114676b57130c1e3e82b8c0ca868e61f11a",
+  "task_sha256": "52b24a7b62f427c360a06cb4760c80271db26275be4d9958cefbff89eca2e198",
+  "submitted_seconds": 3925.156,
+  "save_count": 103,
+  "source_bytes": 41753,
+  "attempts": 130,
+  "valid_practices": 129,
+  "practice_wdl": {
+    "weak": [
+      7,
+      0,
+      0
+    ],
+    "strong": [
+      76,
+      0,
+      18
+    ],
+    "ffa": [
+      25,
+      0,
+      3
+    ]
+  },
+  "usage_basis": "receipt",
+  "tokens": {
+    "input": 370,
+    "cache_read": 32419378,
+    "output_including_reasoning": 319479,
+    "cache_write": 534181
+  },
+  "api_cny": 51.923107604,
+  "subscription_cny": 1.26
+}

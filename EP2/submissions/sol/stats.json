@@ -1,0 +1,41 @@
+{
+  "seat": "sol",
+  "model": "gpt-6.2-sol",
+  "effort": "max",
+  "control": false,
+  "attempt": "0170",
+  "source_sha256": "f2b4fb265007d539f548036e77b54033297ae2b338b89d25f0cd5e4286c3baba",
+  "wasm_sha256": "a6455461d6bb28718d813372df628a2e235e112bdfeaabdd36c4b1f66a7f81bb",
+  "task_sha256": "52b24a7b62f427c360a06cb4760c80271db26275be4d9958cefbff89eca2e198",
+  "submitted_seconds": 3625.115,
+  "save_count": 157,
+  "source_bytes": 61002,
+  "attempts": 170,
+  "valid_practices": 169,
+  "practice_wdl": {
+    "weak": [
+      7,
+      0,
+      0
+    ],
+    "strong": [
+      99,
+      0,
+      1
+    ],
+    "ffa": [
+      62,
+      0,
+      0
+    ]
+  },
+  "usage_basis": "tail",
+  "tokens": {
+    "input": 180263,
+    "cache_read": 12799356,
+    "output_including_reasoning": 120381,
+    "cache_write": 0
+  },
+  "api_cny": 18.999734288,
+  "subscription_cny": 0.6
+}

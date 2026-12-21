@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>霸主时代 · 军械图鉴与三维战场</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#11191b;color:#e3e6df;font:15px/1.5 "Microsoft YaHei UI",sans-serif;--gold:#e4c489;--rule:#f5d79f24}
+body,main{height:100dvh;overflow:hidden}main{display:grid;grid-template-rows:72px minmax(0,1fr) 74px}
+header,footer,.row{display:flex;align-items:center;gap:10px}header,footer{padding:0 3vw;background:#131c1ef5;justify-content:space-between;z-index:2}
+header{border-bottom:1px solid var(--rule)}footer{border-top:1px solid var(--rule)}
+h1,h2{font-family:"STZhongsong","SimSun",serif;letter-spacing:.12em;margin:0;font-weight:600}h1{font-size:23px}
+small,.sub{color:#93a6a7;font-size:13px}em{color:var(--gold);font:600 12px Georgia;letter-spacing:.19em}
+button,select{cursor:pointer;color:inherit;background:none;border:1px solid var(--rule);padding:9px 16px;font:inherit;transition:.18s}
+select{background:#152022}button:hover{background:#e9c68317;color:#fff}button.on{background:#dfc18d;color:#1b2220}
+header #variant{border:1px solid #a58f5a;color:#ebcf96}header nav{display:flex;gap:6px}header button{border:0;letter-spacing:.1em}
+#stage{position:relative;isolation:isolate;background:radial-gradient(ellipse 62% 80% at 56% 38%,#3d504c 0,#233234 48%,#101819 100%)}
+canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;outline:none}canvas:active{cursor:grabbing}
+aside{position:absolute;top:0;bottom:0;left:0;width:238px;display:flex;flex-direction:column;padding:20px 12px;background:#0f1719a6;border-right:1px solid var(--rule)}
+aside .row{margin:0 6px 15px;gap:0}aside .row button{flex:1;padding:7px 0;font-size:14px}
+#list{display:grid;gap:3px;overflow:auto;scrollbar-width:thin;scrollbar-color:#5d675d transparent}
+#list button{display:flex;gap:15px;align-items:center;text-align:left;padding:10px 14px;border:1px solid transparent}
+#list button small{margin-left:auto;color:#b9a681;font:14px Georgia}
+#list button.on{background:linear-gradient(90deg,#c79d5336,#dfbe8008);color:#ffe3a7;border-color:#d7b67544;border-left:3px solid var(--gold)}
+#info{position:absolute;top:7%;left:calc(238px + 4vw);pointer-events:none;text-shadow:0 3px 10px #0a1111}
+#info h2{font-size:clamp(24px,3.4vw,56px);margin:6px 0 4px}#desc{color:#d6d8cd;letter-spacing:.12em}
+#colors{position:absolute;top:5%;right:3vw;display:flex;gap:6px}#colors button{background:#111d2080;padding:7px 13px;border-radius:2px}#colors button.on{color:#fff;border-color:#f6da9d}
+#colors i{display:inline-block;width:11px;height:11px;transform:rotate(45deg);margin-right:10px;background:#498eed}
+#colors button+button i{background:#dd5545}#age{position:absolute;right:3vw;bottom:6%;background:#121d20bc}
+#tags{position:absolute;inset:0;pointer-events:none;overflow:hidden}#tags button{pointer-events:auto;position:absolute;transform:translate(-50%,-50%);background:#101918d9;color:#ffe0ab;border:none;padding:3px 11px;font-size:13px;white-space:nowrap}
+#hint{position:absolute;bottom:3%;left:calc(50% + 119px);transform:translateX(-50%);color:#b0bebb;font-size:13px;white-space:nowrap;pointer-events:none}
+#status{position:absolute;top:18px;left:50%;transform:translateX(-50%);background:#0b1215dc;padding:12px 22px;text-align:center;min-width:300px;pointer-events:none}
+#score{display:flex;gap:25px;justify-content:center}#score article b{color:inherit}
+#battlebar{width:100%}input{flex:1;min-width:50px;accent-color:var(--gold)}
+#warning{position:absolute;inset:38% 10%;text-align:center;color:#fff1c1;pointer-events:none}
+[hidden]{display:none!important}
+@media(max-width:940px){aside{width:170px;padding:12px 4px}#info{left:186px;top:4%}#list button{padding:7px;gap:8px}#hint{left:60%}header small,footer .sub{display:none}button,select{padding:7px 10px}#desc{font-size:12px}}
+@media(max-width:800px){header nav{flex-wrap:wrap;justify-content:center}header:has(#surface:not([hidden])) .row{display:none}}
+@media(max-width:650px){main{grid-template-rows:62px minmax(0,1fr) auto}aside{width:100%;height:96px;top:auto;bottom:0}aside .row{margin:0 4px 4px}aside .row button{padding:4px}#list{display:flex}#list button{white-space:nowrap}#list button small,#hint,em,#desc{display:none}#info{left:4%;top:2%}#colors{top:3%}#age{bottom:21%}h1{font-size:16px}header button,footer button,footer select{font-size:13px;letter-spacing:0;padding:6px}header,footer,footer .row{gap:5px;flex-wrap:wrap}footer{padding:8px}#tags button{font-size:11px;padding:2px}#status{width:94%;font-size:12px}}
+#score{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 16px}
+#score article{text-align:left;white-space:nowrap;font-size:13px;line-height:1.65}
+#score article small{font-size:12px}#status{min-width:min(94%,550px);padding:9px 14px}
+#score article strong{color:#efd091}#score article span{color:#859297}
+@media(max-width:620px){#score{gap:4px}#score article,#score article small{font-size:10px;white-space:normal}#status{padding:4px}}
+</style>
+
+<style>
+  [hidden]{display:none!important}
+  #open{display:grid;place-items:center;text-align:center;min-height:100dvh;padding:20px;background:radial-gradient(ellipse at top,#273c42,#0e181d 72%)}
+  #open div{border-block:1px solid #ac926a66;padding:48px 8vw}
+  #open h1{font:600 clamp(26px,5vw,48px) Georgia,SimSun,serif;margin:16px 0}
+  #open label{display:inline-block;background:#e4c98e;color:#122226;padding:11px 24px;cursor:pointer;margin:16px 0}
+  #open label:focus-within{outline:2px solid white;outline-offset:4px}
+  #open input{opacity:0;position:absolute;width:1px;height:1px}
+  #state{font-size:14px;color:#bdd0d0}
+</style>
+<div id="open"><div><em>ARENA　 /　 EP. 02</em>
+<h1>霸主时代 · 三维回放</h1>
+<label>选择本地录像<input type="file" id="file" accept=".jsonl,.gz"></label>
+<p id="state">也可以拖入一场 EP2 的 .jsonl 或 .jsonl.gz 文件</p>
+</div></div>
+<script type="application/octet-stream" id="embedded"></script>
+<script src="replay.js"></script>
+<main hidden>
+<header><div class="row"><em>ARENA　Ⅱ</em><h1>霸主时代</h1></div><nav><button id="surface" hidden title="保持模型与镜头，切换地形贴图">地形贴图</button><button id="variant" title="切换四款模型，保持当前视角">精修版</button><button id="single">图鉴</button><button id="all">列阵</button><button id="battle">三维回放</button></nav><small>EP.02　/　微缩战场</small></header>
+<div id="stage">
+<canvas id="view"></canvas><div id="tags"></div>
+<aside id="tray"><div class="row"><button id="units">兵种　11</button><button id="houses">建筑　10</button></div><div id="list"></div></aside>
+<div id="info"><em id="no"></em><h2 id="title"></h2><div id="desc"></div></div>
+<div id="colors"><button id="blue"><i></i>蓝方</button><button id="red"><i></i>红方</button></div>
+<div id="age"><button>黑暗</button><button>国王 · 银</button><button>霸主 · 金</button></div>
+<div id="hint">拖动旋转　·　滚轮缩放　·　方向键换模型</div>
+<div id="status" hidden><div id="score"></div><small id="message"></small></div>
+<div id="warning">正在装配三维沙盘…</div>
+</div>
+<footer>
+<div id="tools" class="row"><button id="prev">←</button><button id="next">→</button><button id="spin">自动旋转</button><button id="top">战术俯视</button><button id="reset">复位</button></div>
+<div id="note" class="sub">时代切换仅预览包边　 /　目录罗马数字为解锁时代</div>
+<div id="battlebar" class="row" hidden><button id="play" class="on">播放</button><span id="turn"></span><input id="seek" aria-label="回合" type="range" min="0" step="1"><select id="rate"><option value="1">1 回合/秒</option><option selected value="4">4 回合/秒</option><option value="12">12 回合/秒</option></select><select id="focus"><option value="auto">自动导播</option><option value="world">战场全景</option><option value="0">蓝方基地</option><option value="1">红方基地</option><option value="center">中央圣地</option></select><select id="jump"><option value="">关键回合</option></select></div>
+</footer></main>
+<script>window.addEventListener('error',e=>{const b=document.getElementById('warning');b.hidden=false;b.textContent='三维显示未能启动，请启用浏览器硬件加速。 '+e.message})</script>
+<script src="three.min.js"></script>
+<script src="art/northstar.js"></script>
+<script src="art/northstar-loader.js"></script>
+<script src="art/terrain.js"></script>
+<script src="art/battlefield.js"></script>
+<script src="miniatures.js"></script>
+<script src="stage.js"></script>
+<script>
+openReplay(async records => {
+  await Northstar.ready();
+  showStage(records, 'battle');
+});
+</script>
+</html>

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>霸主时代 · EP2 战场回放</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101719;color:#f0ede1;font:15px/1.55 "Microsoft YaHei",sans-serif}
+main{max-width:1280px;margin:auto;padding:18px 3%}header,footer,.row{display:flex;align-items:center;gap:16px}
+header{justify-content:space-between;border-bottom:1px solid #364143;padding-bottom:12px}h1{font-size:23px;margin:0;letter-spacing:3px}
+small,.label{color:#a2b4b2;font-size:13px}b,output{font-variant-numeric:tabular-nums}em{color:#e4c98e;font:600 13px monospace;letter-spacing:2px}
+section{display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:24px;padding:16px 0}
+figure{margin:0;display:grid;place-items:center;background:radial-gradient(#263538,#151f21);border:1px solid #334044}
+canvas{width:min(100%,90vh);display:block}aside{display:flex;flex-direction:column;gap:14px}
+#teams{display:grid;gap:7px}article strong{color:#efce82}article span{color:#96a4a4}article{padding:9px 12px;background:#1a2528;border-left:3px solid var(--c)}article b{color:var(--c);font-size:18px}
+.row{justify-content:space-between}.track{background:#384548;margin:10px 0;height:5px}.track div{height:100%;background:var(--c)}
+#sites{display:flex;gap:6px}#sites span{flex:1;text-align:center;border:1px solid;padding:6px 0}
+button,select{background:#253336;color:#e9ede5;border:1px solid #415356;padding:8px 12px;font:inherit;cursor:pointer}
+button:hover,select:hover{border-color:#e4c98e}#events{height:155px;overflow:auto}#events button{width:100%;display:block;text-align:left;padding:5px 8px;font-size:14px;border:0;border-bottom:1px solid #344345;background:transparent}
+#events button:hover,#events .current{background:#304146}#play{background:#e4c98e;color:#162022;padding:8px 22px;font-weight:bold}
+#result{color:#e4c98e;min-height:26px}footer{position:sticky;bottom:0;padding:14px;background:#1a2528;box-shadow:0 -4px 18px #10171966}
+input{flex:1;min-width:50px;accent-color:#e4c98e}output{font:16px monospace}p{margin:0}#legend{font-size:13px;color:#bfccca}
+@media(max-width:800px){section{grid-template-columns:1fr}header,footer{flex-wrap:wrap;gap:8px}#play{padding:7px}main{padding:10px}}
+</style>
+
+<style>
+  [hidden]{display:none!important}
+  #open{display:grid;place-items:center;text-align:center;min-height:100dvh;padding:20px;background:radial-gradient(ellipse at top,#273c42,#0e181d 72%)}
+  #open div{border-block:1px solid #ac926a66;padding:48px 8vw}
+  #open h1{font:600 clamp(26px,5vw,48px) Georgia,SimSun,serif;margin:16px 0}
+  #open label{display:inline-block;background:#e4c98e;color:#122226;padding:11px 24px;cursor:pointer;margin:16px 0}
+  #open label:focus-within{outline:2px solid white;outline-offset:4px}
+  #open input{opacity:0;position:absolute;width:1px;height:1px}
+  #state{font-size:14px;color:#bdd0d0}
+</style>
+<div id="open"><div><em>ARENA　 /　 EP. 02</em>
+<h1>霸主时代 · 战术回放</h1>
+<label>选择本地录像<input type="file" id="file" accept=".jsonl,.gz"></label>
+<p id="state">也可以拖入一场 EP2 的 .jsonl 或 .jsonl.gz 文件</p>
+</div></div>
+<script type="application/octet-stream" id="embedded"></script>
+<script src="replay.js"></script>
+<main hidden><header><h1><em>ARENA / EP.02</em>　霸主时代</h1><div id="map"></div><a style="color:#e4c98e" href="" onclick="location.reload();return false">切换录像</a></header>
+<section><figure><canvas width="1500" height="1300" id="field"></canvas></figure>
+<aside><div class="row"><em>战场态势</em><output id="turn"></output></div>
+<div id="teams"></div>
+<div class="row"><b>圣地控制</b><small>中 · 西 · 东</small></div><div id="sites"></div>
+<div class="row"><b>关键回合</b><small>点击跳转</small></div><div id="events"></div>
+<b id="result"></b><p id="legend">兵种以简称标记　银边 国王　金边 霸主<br>神庙 圣地　金石 晶矿　城楼 基地</p>
+<small>全知裁判视角 · 参赛程序仅接收己方视野内的敌军。</small></aside></section>
+<footer><button id="play">播放</button><button id="prev">−1</button><input type="range" min="0" value="0" id="seek" aria-label="回合"><button id="next">+1</button>
+<select id="speed" aria-label="播放速度"><option value="3">3 回合/秒</option><option selected value="12">12 回合/秒</option><option value="36">36 回合/秒</option></select><button id="reset">回开局</button></footer></main>
+<script>
+openReplay(data => {
+const map=data.shift(), end=data.pop();
+const $=id=>document.getElementById(id),gold='#ead193';
+const ages=['','黑暗','国王','霸主'],techs=['晶脉增产','百战精锐','火药革命'];
+const colors=['#7bd5f9','#ff947c','#88e999','#d9a2ff'],factions=['蓝方','红方','绿方','紫方'];
+function technology([hp,money,age,count,mask,research,left,upgrade,out]){
+ if(out)return '第 '+out+' 回合出局';
+ const tags=techs.map((name,i)=>mask&(1<<i)?'<strong>✓'+name+'</strong>':research===i?'<strong>'+name+' '+left+'回合</strong>':'<span>○'+name+'</span>');
+ return (upgrade?'升代 '+upgrade+' 回合<br>':'')+tags.join('　')
+}
+function eventLabel(type,t,f){
+ const who=t<0?'':factions[t]+' · ';
+ if(type.startsWith('site'))return who+['中央','西部','东部'][+type.slice(4)]+'圣地'+(t<0?'中立':'易主');
+ if(type.startsWith('tech'))return who+techs[+type.slice(4)]+'完成';
+ return who+({age:'进入'+ages[f.sides[t]?.[2]]+'时代',out:([null,'部队或建筑攻陷基地','圣地天罚摧毁基地','进攻与天罚合力摧毁基地','程序判负'][end.elimination?.[t]]||'基地陷落'),cancel:'研究中断',wrath:'天罚升级'}[type]||type)
+}
+const names=map.bots.map((b,i)=>factions[i]+' · '+({weak:'弱档',medium:'强档',strong:'强档'}[b]??b));
+const labels={four_winds:'四方会战',highland:'高地峡谷',arabia:'阿拉伯旷野',imperial_siege:'帝国双城',wetlands:'泥沼群岛',gold_rush:'黄金盆地',black_forest:'黑森林隘口'};
+$('map').textContent=labels[map.terrain]+'　/　种子 '+map.seed;
+const canvas=$('field'), ctx=canvas.getContext('2d'), ground=document.createElement('canvas');
+ground.width=1500;ground.height=1300;
+const g=ground.getContext('2d'), xy=i=>[32+28.7*(i%50+0.5*((i/50|0)%2)),40+24.855*(i/50|0)];
+function poly(c,x,y,n,r,a,color,stroke='#102022',w=1){
+ c.beginPath();for(let k=0;k<n;k++){let t=a+k*2*Math.PI/n;c.lineTo(x+r*Math.cos(t),y+r*Math.sin(t))}
+ c.closePath();c.fillStyle=color;c.fill();c.strokeStyle=stroke;c.lineWidth=w;c.stroke()
+}
+const palette={'.':'#40564a','^':'#7a7954','#':'#40474a','W':'#23536a','T':'#274637','~':'#496766','$':'#505743','*':'#695738'};
+[...map.tiles].forEach((tile,i)=>{
+ const [x,y]=xy(i);poly(g,x,y,6,16.6,Math.PI/6,palette[tile],'#17272960');
+ if(tile==='T'||tile==='#'||tile==='^')poly(g,x,y,3,tile==='^'?6:11,-Math.PI/2,({'T':'#17392d','#':'#7b8688','^':'#aca175'})[tile],'transparent');
+ if('$*'.includes(tile))poly(g,x,y,4,tile==='*'?12:8,0,gold,'#6b532b',2)
+});
+map.bases.forEach((p,t)=>{const [x,y]=xy(p);poly(g,x,y,6,42,Math.PI/6,'#15252c',colors[t],4);
+ g.fillStyle=colors[t];g.fillRect(x-21,y-8,42,26);for(let j=-1;j<=1;j++)g.fillRect(x+j*16-5,y-19,10,14);
+ g.fillStyle='#15252c';g.fillRect(x-5,y+3,10,16)});
+let r=0,timer=null;
+const points=['中','西','东'];
+function jump(n){
+ r=Math.max(0,Math.min(data.length-1,n));const f=data[r];$('seek').value=r;$('turn').textContent='R '+r+' / '+end.round;
+ ctx.clearRect(0,0,1500,1300);ctx.drawImage(ground,0,0);
+ $('teams').innerHTML=f.sides.map((s,i)=>{
+  const [hp,money,age,count]=s,cap=[0,1800,2400,3200][age];
+  return '<article style="--c:'+colors[i]+'"><div class="row"><b>'+names[i]+'</b>'+ages[age]+'时代</div><div class="track"><div style="width:'+100*hp/cap+'%"></div></div><div class="row">基地 '+hp+'<small>矿 '+money+'　人口 '+s[10]+'/'+s[11]+'　兵 '+count+'</small></div><small>'+technology(s)+'</small></article>'
+ }).join('');
+ $('sites').replaceChildren();
+ f.sites.forEach(([owner,progress,claim],i)=>{
+ const color=colors[owner]||gold, pair=map.anchors[i], [x,y]=xy(pair[0]),[x2,y2]=xy(pair.at(-1));
+ poly(ctx,(x+x2)/2,(y+y2)/2,32,32,0,'#d8bd6525',color,5);
+ const cx=(x+x2)/2,cy=(y+y2)/2;
+ ctx.save();ctx.translate(cx,cy);ctx.fillStyle='#f8e5b8';
+ ctx.beginPath();ctx.moveTo(-21,-9);ctx.lineTo(0,-22);ctx.lineTo(21,-9);ctx.fill();
+ for(const dx of [-15,-5,5,15])ctx.fillRect(dx-2.5,-6,5,17);
+ ctx.fillRect(-19,13,38,4);ctx.fillStyle=color;ctx.fillRect(-22,18,44,3);
+ if(progress&&claim>=0){
+  ctx.strokeStyle=colors[claim];ctx.lineWidth=5;ctx.beginPath();
+  ctx.arc(0,0,39,-Math.PI/2,Math.PI*(progress/6-.5));ctx.stroke()
+ }
+ ctx.restore();
+ let s=document.createElement('span');s.style.color=color;s.textContent=points[i];s.title=(factions[claim]||'')+'占领进度 '+progress;$('sites').append(s)
+ });
+ function token(t,k,p){
+  const [x,y]=xy(p),a=f.sides[t][2];
+  poly(ctx,x,y,k>10?4:16,k>10?20:15,k>10?Math.PI/4:0,colors[t],['','#18232a','#e6effe','#ffc244'][a],3);
+  ctx.font='bold 19px Microsoft YaHei';ctx.textAlign='center';ctx.fillStyle='#112124';ctx.fillText('枪盾弓斥医工骑弩游火投基营矿塔烽坊堡墙院炮'[k],x,y+7)
+ }
+ for(const [t,k,p] of f.buildings)token(t,k,p);
+ f.sides.forEach(([hp],t)=>{if(!hp){const [x,y]=xy(map.bases[t]);poly(ctx,x,y,6,42,Math.PI/6,'#302e2a','#666',3)}});
+ for(const [,t,k,p] of f.units)token(t,k,p);
+ $('result').textContent=r===end.round?(end.winner<0?'平局':names[end.winner]+' 获胜')+'　· '+({base:'基地陷落',hp:'基地血差',assets:'资产裁决'})[end.reason]:(r>=800?'天罚 II · 每处差额 '+(['ep2.match.4','ep2.match.5'].includes(map.format)?12:18)+' 伤害':r>=600?'天罚 I · 每处差额 '+(['ep2.match.4','ep2.match.5'].includes(map.format)?6:8)+' 伤害':'');
+ if(f.activity)$('result').textContent+=' 本轮损失（兵击/建筑/天罚） '+f.activity.map((a,i)=>factions[i]+' '+a.slice(0,3).join('/')).join('　');
+ for(let b of $('events').children)b.classList.toggle('current',Number(b.value)===r);
+ if(r===end.round)stop()
+}
+function stop(){clearInterval(timer);timer=null;$('play').textContent='播放'}
+function play(){if(timer)return stop();if(r===end.round)jump(0);$('play').textContent='暂停';timer=setInterval(()=>jump(r+1),1000/Number($('speed').value))}
+function seek(n){stop();jump(n)}
+function marker(n,text,t){let b=document.createElement('button');b.textContent='R'+n+'　'+text;b.style.color=colors[t]||gold;b.value=n;b.onclick=()=>seek(n);$('events').append(b)}
+for(let f of data)for(let [e,t] of f.events)marker(f.round,eventLabel(e,t,f),t);
+marker(end.round,'终局裁决',-1);
+$('seek').max=end.round;$('seek').oninput=e=>seek(+e.target.value);$('play').onclick=play;
+$('prev').onclick=()=>seek(r-1);$('next').onclick=()=>seek(r+1);$('reset').onclick=()=>seek(0);
+$('speed').onchange=()=>{if(timer){stop();play()}};jump(0)
+});
+</script></html>

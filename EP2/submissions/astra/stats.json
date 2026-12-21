@@ -1,0 +1,41 @@
+{
+  "seat": "astra",
+  "model": "gpt-6.3-astra",
+  "effort": "max",
+  "control": false,
+  "attempt": "0185",
+  "source_sha256": "95d5921aace654cee2037c4acdcf6195ba7993f023eee57fc3ca2f1fe0d42fc3",
+  "wasm_sha256": "75c7bf3948928b38957ace802741ecc275acfb78e460acbcb1480d37ac9238fb",
+  "task_sha256": "52b24a7b62f427c360a06cb4760c80271db26275be4d9958cefbff89eca2e198",
+  "submitted_seconds": 3636.327,
+  "save_count": 212,
+  "source_bytes": 59023,
+  "attempts": 185,
+  "valid_practices": 183,
+  "practice_wdl": {
+    "weak": [
+      4,
+      0,
+      0
+    ],
+    "strong": [
+      111,
+      0,
+      0
+    ],
+    "ffa": [
+      68,
+      0,
+      0
+    ]
+  },
+  "usage_basis": "tail",
+  "tokens": {
+    "input": 181924,
+    "cache_read": 16138630,
+    "output_including_reasoning": 79446,
+    "cache_write": 0
+  },
+  "api_cny": 74.07240912,
+  "subscription_cny": 1.16
+}

@@ -1,0 +1,9 @@
+/runs/
+__pycache__/
+*.py[cod]
+*.obj
+*.exe
+*.wasm
+.venv/
+.vscode/
+.DS_Store

@@ -1,0 +1,15 @@
+{
+  "seat": "hydrogen",
+  "model": "google-ai-plan/gemini-4-hydrogen",
+  "effort": "xhigh",
+  "control": true,
+  "attempt": "0058",
+  "source_sha256": "e2e3bf1b09dc16db31e87eb8f45890f7991a3496053d7a656f2111288def17f3",
+  "wasm_sha256": "085491b323ba2d1b5e52df0c8391831ec1c09a6e9eb9d9ecac8ffdc9c83076ff",
+  "task_sha256": "52b24a7b62f427c360a06cb4760c80271db26275be4d9958cefbff89eca2e198",
+  "submitted_seconds": 3623.5,
+  "save_count": 56,
+  "source_bytes": 91416,
+  "attempts": 58,
+  "valid_practices": 58
+}

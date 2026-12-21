@@ -1,0 +1,41 @@
+{
+  "seat": "kimi",
+  "model": "kimi-k3.1-pro",
+  "effort": "max",
+  "control": false,
+  "attempt": "0098",
+  "source_sha256": "d24a97efd1f32119ea6fe04210754f73bcbfcf1e8f10d5740291576d833717ce",
+  "wasm_sha256": "a779f052f4246e1bef65bcc639d70a469adf00822ae6eb40d47a656e14c1b1cb",
+  "task_sha256": "52b24a7b62f427c360a06cb4760c80271db26275be4d9958cefbff89eca2e198",
+  "submitted_seconds": 3605.749,
+  "save_count": 185,
+  "source_bytes": 28650,
+  "attempts": 98,
+  "valid_practices": 98,
+  "practice_wdl": {
+    "weak": [
+      5,
+      0,
+      0
+    ],
+    "strong": [
+      7,
+      0,
+      70
+    ],
+    "ffa": [
+      13,
+      0,
+      3
+    ]
+  },
+  "usage_basis": "dashboard",
+  "tokens": {
+    "input": 498000,
+    "cache_read": 30875000,
+    "output_including_reasoning": 153000,
+    "cache_write": 0
+  },
+  "api_cny": 58.12268,
+  "subscription_cny": 12.24
+}

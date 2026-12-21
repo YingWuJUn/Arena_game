@@ -1,0 +1,98 @@
+{
+  "astra": {
+    "number": 1,
+    "name": "Astra",
+    "model": "GPT-6.3 Astra",
+    "effort": "max",
+    "client": "Codex",
+    "role": "指挥官"
+  },
+  "sol": {
+    "number": 2,
+    "name": "Sol",
+    "model": "GPT-6.2 Sol",
+    "effort": "max",
+    "client": "Codex",
+    "role": "太阳祭司"
+  },
+  "terra": {
+    "number": 3,
+    "name": "Terra",
+    "model": "GPT-6.1 Terra",
+    "effort": "max",
+    "client": "Codex",
+    "role": "游侠斥候"
+  },
+  "mythos": {
+    "number": 4,
+    "name": "Mythos",
+    "model": "Claude Mythos 5.2",
+    "effort": "max",
+    "client": "Claude Code",
+    "role": "军师"
+  },
+  "opus": {
+    "number": 5,
+    "name": "Opus",
+    "model": "Claude Opus 5.5",
+    "effort": "max",
+    "client": "Claude Code",
+    "role": "骑士团长"
+  },
+  "sonnet": {
+    "number": 6,
+    "name": "Sonnet",
+    "model": "Claude Sonnet 5.5",
+    "effort": "max",
+    "client": "Claude Code",
+    "role": "传令官"
+  },
+  "carbon": {
+    "number": 7,
+    "name": "碳基米",
+    "model": "Gemini 4 Carbon",
+    "effort": "high",
+    "client": "Gemini CLI",
+    "role": "星象法师"
+  },
+  "neon": {
+    "number": 8,
+    "name": "基米氖",
+    "model": "Gemini 4 Neon",
+    "effort": "xhigh",
+    "client": "Antigravity",
+    "role": "弓箭手"
+  },
+  "helium": {
+    "number": 9,
+    "name": "氦基米",
+    "model": "Gemini Helium",
+    "effort": "xhigh",
+    "client": "Antigravity",
+    "role": "侦察兵"
+  },
+  "deepseek": {
+    "number": 10,
+    "name": "DeepSeek",
+    "model": "DeepSeek V4.1 Flash Fast",
+    "effort": "max",
+    "client": "DSH",
+    "role": "旗手兼军需官"
+  },
+  "kimi": {
+    "number": 11,
+    "name": "Kimi",
+    "model": "Kimi K3.1 Pro",
+    "effort": "max",
+    "client": "Kimi Code",
+    "role": "军乐长"
+  },
+  "crux": {
+    "number": 12,
+    "name": "神秘模型",
+    "model": "Crux Alpha",
+    "effort": "high",
+    "client": "Command Code",
+    "role": "密探"
+  }
+}

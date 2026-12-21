@@ -1,0 +1,41 @@
+{
+  "seat": "opus",
+  "model": "claude-opus-5-5",
+  "effort": "max",
+  "control": false,
+  "attempt": "0091",
+  "source_sha256": "31a17c8adb06a41009fced58b41fb690c93004e4a2848d9dbd8c59b47398213a",
+  "wasm_sha256": "e8dca941c87a905d3902b14e5ed34541ad33d36071a0422ec1f82654054af4e8",
+  "task_sha256": "52b24a7b62f427c360a06cb4760c80271db26275be4d9958cefbff89eca2e198",
+  "submitted_seconds": 3606.995,
+  "save_count": 126,
+  "source_bytes": 25284,
+  "attempts": 91,
+  "valid_practices": 90,
+  "practice_wdl": {
+    "weak": [
+      4,
+      0,
+      0
+    ],
+    "strong": [
+      48,
+      0,
+      4
+    ],
+    "ffa": [
+      18,
+      0,
+      16
+    ]
+  },
+  "usage_basis": "tail",
+  "tokens": {
+    "input": 287,
+    "cache_read": 27468037,
+    "output_including_reasoning": 191393,
+    "cache_write": 340283
+  },
+  "api_cny": 73.64052307200001,
+  "subscription_cny": 1.31
+}

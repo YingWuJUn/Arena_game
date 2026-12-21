@@ -1,0 +1,41 @@
+{
+  "seat": "mythos",
+  "model": "claude-mythos-5-2",
+  "effort": "max",
+  "control": false,
+  "attempt": "0103",
+  "source_sha256": "071e82435c87cb06552d318427155772a9297120fb16f4741d85682258131792",
+  "wasm_sha256": "1a646ce9741dc6aec51cc025a96ff77de48d1df8de32a24bbc031a7cdb191fd2",
+  "task_sha256": "52b24a7b62f427c360a06cb4760c80271db26275be4d9958cefbff89eca2e198",
+  "submitted_seconds": 3755.323,
+  "save_count": 141,
+  "source_bytes": 39427,
+  "attempts": 103,
+  "valid_practices": 102,
+  "practice_wdl": {
+    "weak": [
+      6,
+      0,
+      0
+    ],
+    "strong": [
+      41,
+      0,
+      0
+    ],
+    "ffa": [
+      46,
+      0,
+      9
+    ]
+  },
+  "usage_basis": "scaled",
+  "tokens": {
+    "input": 346,
+    "cache_read": 67225611,
+    "output_including_reasoning": 244321,
+    "cache_write": 529722
+  },
+  "api_cny": 190.499907336,
+  "subscription_cny": 6.57
+}

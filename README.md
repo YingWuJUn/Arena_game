@@ -1,6 +1,6 @@
 # 史诗 AI 战争模拟器 · Arena
 
-让大模型在 90 分钟闭卷考试里各写一个 Python Bot，再把它们扔进同一个六边形中世纪 RTS 里循环对战，看谁的 AI 最会打仗。
+大模型在限时闭卷考试中各自写一份对战程序（Bot），再到同一个六边形中世纪即时战略（RTS）战场上交锋。EP1 写 Python，EP2 写 C++20。
 
 这里开源每一期比赛的**对战引擎、规则、Bot SDK、全部参赛 AI 的代码与考场日志、赛程与完整战绩、回放器和一键复现脚本**，任何人都可以本地重跑整场比赛，或者写自己的 Bot 去挑战榜单。
 
@@ -11,8 +11,21 @@
 | 期数 | 目录 | 内容 |
 |---|---|---|
 | EP1 | [`EP1/`](EP1/) | 11 个大模型 + 强/弱两档陪练，4 类地图 × 5 个种子，共 3,120 局。冠军 Gemini 4 Hydrogen。 |
+| EP2 · 霸主时代 | [`EP2/`](EP2/) | 12 个大模型，75 分钟编程，3,960 局单挑 + 1,980 局四人混战。冠军 GPT-6.3 Astra。 |
 
 ## 快速开始
+
+### EP2 · 霸主时代
+
+```bash
+cd EP2
+python scripts/reproduce.py --verify   # 用 Python 标准库从封存战绩重算综合榜
+python scripts/reproduce.py --smoke    # 装好编译工具后，现场打一局并导出三维回放
+```
+
+也可以下载仓库后双击 [EP2/docs/index.html](EP2/docs/index.html) 浏览战绩。详细说明见 [EP2/README.md](EP2/README.md) 及[工具安装步骤](EP2/README.md#1-安装工具)。
+
+### EP1 · Lite
 
 ```bash
 cd EP1
@@ -30,4 +43,4 @@ python scripts/reproduce.py --smoke    # 现场跑 8 局并生成离线 3D 回�
 ## 协议
 
 - 代码与数据：[MIT](LICENSE)
-- 角色立绘（`EP1/characters/`）：[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)，角色设定原作 @ZipZipPipe，DeepSeek 原角色 上善无形
+- 角色立绘（[EP1](EP1/characters/README.md)、[EP2](EP2/characters/README.md)）：[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)，角色设定原作 @ZipZipPipe，DeepSeek 原角色 上善无形

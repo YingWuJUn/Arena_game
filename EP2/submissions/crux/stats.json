@@ -1,0 +1,41 @@
+{
+  "seat": "crux",
+  "model": "stealth/crux-alpha:free",
+  "effort": "high",
+  "control": false,
+  "attempt": "0002",
+  "source_sha256": "9c20825342246f6c844cb9cdb9f960a19b4f97cb68857d7986a01b59055dacb8",
+  "wasm_sha256": "940e1060009583c04d862ca3e9fa31e8142fa13b2549b149128450fccb0779a8",
+  "task_sha256": "52b24a7b62f427c360a06cb4760c80271db26275be4d9958cefbff89eca2e198",
+  "submitted_seconds": 3875.226,
+  "save_count": 2,
+  "source_bytes": 2729,
+  "attempts": 2,
+  "valid_practices": 2,
+  "practice_wdl": {
+    "weak": [
+      0,
+      0,
+      2
+    ],
+    "strong": [
+      0,
+      0,
+      0
+    ],
+    "ffa": [
+      0,
+      0,
+      0
+    ]
+  },
+  "usage_basis": "receipt",
+  "tokens": {
+    "input": 144684,
+    "cache_read": 283449,
+    "output_including_reasoning": 68784,
+    "cache_write": 0
+  },
+  "api_cny": null,
+  "subscription_cny": null
+}

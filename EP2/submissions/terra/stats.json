@@ -1,0 +1,41 @@
+{
+  "seat": "terra",
+  "model": "gpt-6.1-terra",
+  "effort": "max",
+  "control": false,
+  "attempt": "0172",
+  "source_sha256": "749f45393d90d187becd8c214d62ab5f904f37d18d401986d81d6f488b1d9a71",
+  "wasm_sha256": "953f2578414b6ff022485b8b74cf6fee194cd19090bf4d3333f6c3d745abd428",
+  "task_sha256": "52b24a7b62f427c360a06cb4760c80271db26275be4d9958cefbff89eca2e198",
+  "submitted_seconds": 3616.848,
+  "save_count": 124,
+  "source_bytes": 33742,
+  "attempts": 172,
+  "valid_practices": 171,
+  "practice_wdl": {
+    "weak": [
+      3,
+      0,
+      0
+    ],
+    "strong": [
+      65,
+      0,
+      9
+    ],
+    "ffa": [
+      63,
+      0,
+      31
+    ]
+  },
+  "usage_basis": "receipt",
+  "tokens": {
+    "input": 242927,
+    "cache_read": 21162458,
+    "output_including_reasoning": 103385,
+    "cache_write": 0
+  },
+  "api_cny": 12.144072332,
+  "subscription_cny": 0.38
+}

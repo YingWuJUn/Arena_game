@@ -1,0 +1,13 @@
+﻿选手,实考通道,折算套餐,全场 API（元）,月价值倍率,全场订阅折算（元）,月费,币种,估算月价值或额度,参考型号,来源,说明
+Astra,ChatGPT,Codex Pro $500,74.07,63.78,1.16,500,USD,31887.85,GPT-6.3-Astra,https://codingplan.fyi/pricing/,
+Sol,ChatGPT,Codex Pro $500,19.00,31.89,0.60,500,USD,15943.93,GPT-6.2-Sol,https://codingplan.fyi/pricing/,
+碳基米,Vertex AI,Google Antigravity Ultra 20×,23.16,12.22,1.90,199.99,USD,2442.96,Gemini 4 Carbon,https://codingplan.fyi/pricing/,
+Mythos,Claude,Claude Ultra,190.50,28.99,6.57,200,USD,2899.41,Claude Fable 5.2,https://codingplan.fyi/pricing/,使用同价的 Fable 5.2 倍率，网站已把共享周额度上限计入倍率，不重复减半。
+氦基米,Google AI Ultra 5×,Google Antigravity Ultra 20×,44.41,36.65,1.21,199.99,USD,7328.88,Gemini 4 Hydrogen,https://codingplan.fyi/pricing/,按与 Hydrogen 相同的订阅消耗权重和 API 价格推算。
+基米氖,Google AI Ultra 5×,Google Antigravity Ultra 20×,80.56,36.65,2.20,199.99,USD,7328.88,Gemini 4 Neon,https://codingplan.fyi/pricing/,
+Opus,Claude,Claude Ultra,73.64,56.01,1.31,200,USD,11202.82,Claude Opus 5.5,https://codingplan.fyi/pricing/,
+Sonnet,Claude,Claude Ultra,51.92,41.08,1.26,200,USD,8215.4,Claude Sonnet 5.5,https://codingplan.fyi/pricing/,
+Terra,ChatGPT,Codex Pro $500,12.14,31.89,0.38,500,USD,15943.93,GPT-6.1-Terra,https://codingplan.fyi/pricing/,
+DeepSeek,Command Code · Fast,Command Code GOAT,5.93,4.50,1.32,10,USD,45,DeepSeek V4.1 Flash Fast (latest),https://commandcode.ai/docs/plans/goat,本期实考为 Flash Fast，按 GOAT 每月 10 美元、该型号额度 45 美元计算。
+Kimi,OpenCode Go,Kimi Ultra,58.12,4.75,12.24,1399,CNY,6642.82,Kimi-K3.1-Pro,https://codingplan.fyi/pricing/,统一使用 Kimi Ultra 的常规月付倍率。考试通道为 OpenCode Go。
+神秘模型,crux-alpha,,,,,,,,,,暂无可比公开报价，保留成绩。

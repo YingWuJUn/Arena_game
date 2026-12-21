@@ -1,0 +1,8 @@
+* text=auto eol=lf
+# Preserve the original bytes used for the competition hashes.
+*.cpp -text whitespace=cr-at-eol
+*.hpp -text whitespace=cr-at-eol
+TASK.md -text
+docs/packet.txt -text
+*.png binary
+*.cmd text eol=crlf
