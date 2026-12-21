@@ -68,3 +68,27 @@ footer{border-top:1px solid var(--br);padding:24px 0 40px}
 nav .inner{gap:18px}nav a{font-size:13px}section{padding:26px 0 12px}h2{font-size:22px}
 th,td{padding:8px 11px}.filters>*{flex:1;min-width:42%}.line{gap:6px}}
 @media(max-width:560px){.portraits{width:77%;right:-24%;top:3%}.portraits img:first-child{left:0}.portraits img:last-child{left:22%;width:86%}.portraits img:nth-child(2){display:none}}
+#overview{color:var(--gold);border-right:1px solid #384b60;padding-right:18px}
+nav .inner{scrollbar-width:thin}
+section{scroll-margin-top:60px}
+@media(max-width:700px){
+  #overview{padding-right:12px}
+  nav .inner{gap:14px}
+  #rank td:nth-child(2){min-width:126px;max-width:150px;white-space:normal}
+  #rank td:nth-child(3){font-size:16px}
+  #rank th,#rank td{padding:8px}
+  #games,#games tbody{display:block}
+  #games thead{display:none}
+  #games tr{display:grid;grid-template-columns:1fr auto;gap:6px 14px;border-bottom:1px solid var(--br);padding:12px}
+  #games td{position:static;padding:0;white-space:normal;text-align:left;border:none;background:transparent;overflow-wrap:anywhere}
+  #games tr.selected{background:#2c3946}
+  #games td:nth-child(1),#games td:nth-child(3){grid-column:1/-1}
+  #games td:nth-child(2){grid-row:2}
+  #games td:nth-child(4){grid-area:2/2}
+  #games td:nth-child(4)::before{content:'胜者 ';color:var(--low)}
+  #games td:nth-child(5)::after{content:' 回合'}
+  #games td:nth-child(6){text-align:right}
+  #games td:nth-child(7)::before{content:'硬超时 '}
+  #games td:nth-child(7){color:var(--low);font-size:12px}
+  #games td:first-child button{padding:3px 0}
+}

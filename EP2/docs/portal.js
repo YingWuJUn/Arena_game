@@ -1,5 +1,8 @@
 'use strict';
 const $ = id => document.getElementById(id);
+if (location.protocol !== 'file:' && !location.pathname.includes('/EP2/docs/')) {
+  $('overview').href = 'https://yingwujun.github.io/Arena_game/';
+}
 const {roster,table,maps,games,front,clocks} = ARENA;
 const keys = table.map(t => t.seat);
 const label = k => roster[k]?.name || ({strong:'强档',hydrogen:'Hydrogen'}[k] ?? k);
@@ -102,7 +105,7 @@ function choose(id) {
 }
 function render() {
   const list=results.slice(page*pageSize,(page+1)*pageSize);
-  grid('games',['场次号 · 点击复现','地图与种子','按出生点排列','胜者','回合','胜因','硬超时'],
+  grid('games',['场次号 · 查看复现命令','地图与种子','按出生点排列','胜者','回合','胜因','硬超时'],
     list.map(([id,m,seed,players,w,last,reason,failed,missed])=>[
       '<button data-id="'+id+'">'+id+'</button>',maps[m]+'<small>'+seed+'</small>',
       players.map(label).join(' / ')+(failed.length?'<small>判负 · '+failed.map(i=>label(players[i])).join(' / ')+'</small>':''),

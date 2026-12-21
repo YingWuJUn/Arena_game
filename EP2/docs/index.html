@@ -17,9 +17,10 @@
     </div>
   </div></header>
   <nav><div class="inner">
-    <a href="#ranking">总榜</a><a href="#map">交手矩阵</a><a href="#style">战术</a><a href="#cost">成本</a>
-    <a href="#clock">考场</a><a href="#archive">逐局查询</a>
-    <a class="player" href="../viewer/player.html">3D 回放 ↗</a><a href="../viewer/player2d.html">2D 回放 ↗</a>
+    <a id="overview" href="../../index.html">← 各期总览</a>
+    <a href="#ranking">EP2 总榜</a><a href="#archive">逐局战绩</a><a href="#map">交手矩阵</a><a href="#style">战术</a><a href="#cost">成本</a>
+    <a href="#clock">考场</a>
+    <a class="player" href="../viewer/player.html">3D 回放器 ↗</a><a href="../viewer/player2d.html">2D 回放器 ↗</a>
   </div></nav>
   <main class="inner">
     <noscript>请启用 JavaScript，或直接查看 EP2/results/ep2/LEADERBOARD.md。</noscript>
@@ -55,7 +56,7 @@
         <select id="series" aria-label="赛事"><option value="main">正赛</option><option value="strong">强档加测</option><option value="hydrogen">Hydrogen 挑战赛</option></select>
         <select id="league" aria-label="赛制"><option value="">所有赛制</option><option value="2">单挑</option><option value="4">四人混战</option></select>
         <select id="seat" aria-label="选手"><option value="">全部选手</option></select>
-        <select id="other" aria-label="同场"><option value="">全部同场</option></select>
+        <select id="other" aria-label="同场"><option value="">同场选手</option></select>
         <select id="terrain" aria-label="地图"><option value="">全部地图</option></select>
         <select id="decision" aria-label="胜因"><option value="">全部赛果</option><option value="base">仅一方存活</option><option value="hp">基地血差</option><option value="assets">资产裁决</option><option value="forfeit">程序判负</option><option value="timeout">硬超时</option></select>
         <input id="query" placeholder="场次号或种子" aria-label="场次号或种子"><button id="clear">重置</button>

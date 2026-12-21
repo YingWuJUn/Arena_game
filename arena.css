@@ -1,0 +1,151 @@
+* { box-sizing: border-box }
+:root {
+  color-scheme: dark;
+  --ink: #f4f5f3;
+  --muted: #afbecd;
+  --gold: #f2d197;
+  --rule: #b3c7d52e;
+  --serif: Georgia, "Songti SC", "STZhongsong", SimSun, serif;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  background: radial-gradient(ellipse at 28% 20%,#152739 0%,transparent 56%), #0a121c;
+  font: 15px/1.6 "PingFang SC","Microsoft YaHei UI",system-ui,sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+p, h1, h2 { margin: 0 }
+a { color: inherit; text-decoration: none }
+a:focus-visible { outline: 3px solid #fff; outline-offset: 3px }
+.wrap { width: min(1184px,91%); margin-inline: auto }
+header { border-bottom: 1px solid var(--rule); background: #09111a80 }
+.top, header nav, .brand, .intro, footer { display: flex; align-items: center; justify-content: space-between }
+.top { min-height: 76px }
+.brand { gap: 13px; font: bold 22px var(--serif); color: var(--gold); letter-spacing: .22em }
+header nav { gap: 28px; font-size: 14px; color: #d9e1ea }
+header nav span { color: var(--gold); margin-left: 3px }
+header a, .actions a { padding-block: 10px; transition: color .2s, background .2s }
+header a:hover, footer a:hover { color: var(--gold) }
+.intro { padding: clamp(36px,6.2vh,72px) 0 32px; align-items: flex-end }
+.kicker { color: var(--gold); font-size: 14px; letter-spacing: .3em; font-weight: 600 }
+.kicker::before, .episode::after { content: ""; display: inline-block; width: 34px; height: 1px; background: currentColor; vertical-align: middle; opacity: .8 }
+.kicker::before { margin-right: 13px }
+h1 { font: bold clamp(36px,4.2vw,58px)/1.2 var(--serif); letter-spacing: .035em; margin-top: 10px }
+h1 span { color: var(--gold) }
+.total { color: var(--muted); font-size: 16px }
+.total b { color: var(--ink); font: 32px var(--serif); padding-inline: 4px }
+.episodes { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px }
+article {
+  position: relative;
+  border: 1px solid var(--stroke);
+  border-radius: 4px;
+  overflow: hidden;
+  background: #101b28;
+  box-shadow: 0 20px 64px #03071044;
+}
+.ep2 { --accent: #f4d499; --stroke: #867150; --light: #99754a; --ocean: #253e42 }
+.ep1 { --accent: #a6d7ff; --stroke: #4d6984; --light: #456899; --ocean: #27274c }
+.poster {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: radial-gradient(circle at 77% 34%,var(--light),transparent 48%),linear-gradient(118deg,#101b26 8%,var(--ocean) 85%);
+}
+.poster::before {
+  content: "";
+  position: absolute;
+  right: -8%;
+  top: -5%;
+  width: 64%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid var(--accent);
+  outline: 1px dashed var(--accent);
+  outline-offset: 13px;
+  box-shadow: 0 0 0 36px #ffffff0c,0 0 0 37px var(--accent);
+  opacity: .28;
+  z-index: -2;
+}
+.hero {
+  position: absolute;
+  top: 5%;
+  right: -11%;
+  width: 72%;
+  height: auto;
+  z-index: -1;
+  filter: drop-shadow(-12px 0 20px #03071644);
+  transform-origin: 50% 30%;
+  transition: transform .55s ease;
+}
+.ep1 .hero { width: 61%; right: -7%; top: 6% }
+.copy {
+  position: relative;
+  padding: clamp(23px,2.65vw,36px);
+  background: linear-gradient(90deg,#0c1723dd 0%,#0c17238f 39%,transparent 66%),
+    linear-gradient(0deg,#0f1926f7,transparent 27%);
+}
+.episode { color: var(--accent); font: bold 16px/1.2 Georgia,serif; letter-spacing: .17em }
+.episode::after { margin-left: 12px; width: 48px }
+h2 { font: bold clamp(32px,3.35vw,47px)/1.16 var(--serif); letter-spacing: .06em; margin: 14px 0 9px }
+h2[lang=en] { font-size: clamp(37px,3.8vw,52px); letter-spacing: .02em; line-height: 1.022 }
+.format, .detail { color: #d2dde7; font-size: clamp(13px,1.06vw,15px); text-shadow: 0 1px 4px #05101b }
+.count { color: var(--accent); margin: clamp(28px,3.9vw,54px) 0 2px }
+.count b { font: 500 clamp(37px,3.5vw,50px)/1.15 Georgia,serif; margin-right: 4px }
+.winner { display: flex; align-items: center; gap: 10px; margin-top: 32px; font: bold 17px/1.5 Georgia,serif }
+.winner span { color: var(--accent); font: 600 13px/1.25 "Microsoft YaHei",sans-serif; border-right: 1px solid var(--accent); padding-right: 10px }
+.actions { display: grid; grid-template-columns: 1.25fr 1fr 1fr; align-items: center; padding: 16px 18px; border-top: 1px solid var(--rule) }
+.actions a { text-align: center; font-size: 15px; font-weight: 600 }
+.actions a:hover { color: var(--accent); background: #ffffff08 }
+.actions .primary { color: #0a1825; background: var(--accent); border-radius: 3px }
+.primary span { margin-left: 10px }
+.actions .primary:hover { color: #0a1825; background: #fff }
+.actions a:last-child { box-shadow: -1px 0 var(--rule) }
+aside { color: var(--muted); font-size: 14px; line-height: 1.9; padding-block: 24px 36px }
+footer { gap: 20px; font-size: 13px; color: #98aaba; padding: 24px 0 30px; border-top: 1px solid var(--rule) }
+footer a { text-decoration: underline; text-underline-offset: .22em }
+@media (hover:hover) and (prefers-reduced-motion:no-preference) {
+  article:hover .hero { transform: scale(1.035) }
+}
+@media (prefers-reduced-motion:reduce) { * { transition: none !important } }
+@media (max-width:960px) {
+  .episodes { gap: 14px }
+  .actions { padding: 12px }
+  .actions a { font-size: 14px }
+  .winner { font-size: 16px }
+  .copy { padding: 23px 19px }
+}
+@media (max-width:800px) {
+  .wrap { width: min(94%,580px) }
+  .episodes { grid-template-columns: 1fr; gap: 20px }
+  .intro, footer { align-items: flex-start; flex-direction: column; gap: 10px }
+  .intro { padding-block: 26px 20px }
+  h1 { font-size: clamp(28px,7.6vw,40px); margin-top: 5px }
+  .total { font-size: 14px }
+  .total b { font: bold 18px Georgia,serif }
+  .brand { font-size: 17px; gap: 8px; letter-spacing: .13em }
+  .brand img { width: 25px; height: auto }
+  header nav { gap: 14px; font-size: 13px }
+  .top { min-height: 58px }
+  .count { margin-top: 22px }
+  .winner { margin-top: 24px }
+  .actions a { padding-block: 11px }
+  aside { padding-block: 20px 26px }
+}
+@media (max-width:480px) {
+  .intro, header .wrap, aside, footer { padding-inline: 6px }
+  .copy { padding: 19px 15px; box-shadow: inset 160px -45px 72px -75px #0c172388 }
+  .format, .detail { font-size: 12px }
+  .hero { width: 75%; right: -14% }
+  .ep1 .hero { width: 65%; right: -10% }
+  .winner { font-size: 15px; text-shadow: 0 1px 4px #05101b }
+  .actions { padding: 10px }
+  .actions a { font-size: 13px }
+  .primary span { margin-left: 4px }
+}
+@media (max-width:370px) {
+  .format, .detail { max-width: 55% }
+  .brand { font-size: 14px }
+  header nav { gap: 10px; font-size: 12px }
+  .primary span, header nav span { display: none }
+}

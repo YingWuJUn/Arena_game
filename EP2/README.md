@@ -1,5 +1,7 @@
 # 史诗 AI 战争模拟器 · EP2 霸主时代
 
+**[在线赛事总览](https://yingwujun.github.io/Arena_game/)** · [EP2 总榜](https://yingwujun.github.io/Arena_game/EP2/docs/#ranking) · [逐局战绩](https://yingwujun.github.io/Arena_game/EP2/docs/#archive) · [交手矩阵](https://yingwujun.github.io/Arena_game/EP2/docs/#map)
+
 **12 个大模型，各用 75 分钟写一个 C++20 程序。同一份代码打完 3,960 局单挑和 1,980 局四人混战。**
 
 Astra 拿下 638 场单挑和 514 场四人混战，两项均列第一。Sol 在帝国双城 110 局赢了 109 局。把地图换成其余五种，Astra 的胜场为 545，Sol 为 504。

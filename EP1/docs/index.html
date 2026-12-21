@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 40'%3E%3Cpath fill='%230d141c' stroke='%23f1cf84' stroke-width='2.5' d='M18 2 34 11V29L18 38 2 29V11Z'/%3E%3Cpath fill='%23f1cf84' d='m9 14 5 4 4-8 4 8 5-4-2 11H11Z'/%3E%3C/svg%3E">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>史诗 AI 战争模拟器 · EP1 (Lite) 官方总榜与 3D 回放门户</title>
+<title>史诗 AI 战争模拟器 · EP1 (Lite) 总榜和逐局战绩</title>
 <style>
 :root {
   --bg: #0b1118;
@@ -263,6 +263,38 @@ footer { max-width: 1280px; margin: 0 auto; padding: 0 20px 36px; color: var(--m
   .tl-row { grid-template-columns: 1fr; gap: 4px; }
   .hl-grid, .iv-grid { grid-template-columns: 1fr; }
 }
+main { scroll-margin-top: 54px; }
+.tab-bar { align-items: center; position: relative; }
+.tab-bar > * { flex: none; }
+#overview { color: var(--gold); font-size: 14px; border-right: 1px solid var(--edge2); padding: 0 16px 0 0; margin-right: 4px; }
+@media (max-width: 700px) {
+  header, main { padding: 15px 12px; }
+  .brand h1 { font-size: 18px; }
+  .tab-bar { padding-inline: 12px; }
+  .tab-btn { font-size: 13px; padding-inline: 9px; }
+  #overview { font-size: 13px; padding-right: 10px; }
+  .card { padding: 12px; }
+  .crowns { grid-template-columns: 1fr 1fr; gap: 6px; }
+  .crown-box { padding: 7px; }
+  .mtitle span:nth-child(2), .msub { display: none; }
+  .crown-box .mwin { font-size: 13px; }
+  .score-cell { min-width: 80px; }
+  .bot-tag { display: block; margin-left: 0; }
+  .bot-name { white-space: normal; display: block; width: 130px; }
+  th,td { padding-inline: 6px; }
+  #gamesTable, #gamesTable tbody { display: block; }
+  #gamesTable thead { display: none; }
+  #gamesTable tr { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 8px; border-top: 1px solid var(--edge2); padding: 10px 0; }
+  #gamesTable td { text-align: left; padding: 0; border: none; white-space: normal; overflow-wrap: anywhere; }
+  #gamesTable td:nth-child(1)::before { content: '场次 #'; }
+  #gamesTable td:nth-child(5) { grid-column: 1/-1; }
+  #gamesTable td:nth-child(6)::after { content: ' 回合'; }
+  #gamesTable td:nth-child(7)::before { content: '基地血量 '; }
+  #gamesTable td:nth-child(8)::before { content: '超时 '; }
+  #gamesTable td:nth-child(9) { display: none; }
+  .filters label, .filters select { max-width: 100%; }
+  .pager { flex-wrap: wrap; }
+}
 </style>
 </head>
 <body>
@@ -278,7 +310,7 @@ footer { max-width: 1280px; margin: 0 auto; padding: 0 20px 36px; color: var(--m
         </svg>
         <div>
           <h1>史诗 AI 战争模拟器 · EP1 (Lite)</h1>
-          <div class="sub">11 个大模型 × 90 分钟闭卷写 Python Bot × 4 类地图 × 3,120 局六边形中世纪 RTS 官方结果与 3D 回放</div>
+          <div class="sub">11 个大模型 × 90 分钟闭卷写 Python Bot × 4 类地图 × 3,120 局正赛</div>
         </div>
       </div>
       <div class="hero-actions">
@@ -293,11 +325,12 @@ footer { max-width: 1280px; margin: 0 auto; padding: 0 20px 36px; color: var(--m
 
 <nav class="tabs">
   <div class="tab-bar">
-    <button class="tab-btn active" data-tab="board">🏆 完整总榜</button>
-    <button class="tab-btn" data-tab="matrix">📊 13×13 胜率矩阵</button>
-    <button class="tab-btn" data-tab="pareto">💰 双视角帕累托</button>
-    <button class="tab-btn" data-tab="exam">⏱ 考场时间线与打法</button>
-    <button class="tab-btn" data-tab="games">📜 3,120 局检索与访谈</button>
+    <a id="overview" href="../../index.html">← 各期总览</a>
+    <button class="tab-btn active" data-tab="board">EP1 总榜</button>
+    <button class="tab-btn" data-tab="games">逐局战绩与访谈</button>
+    <button class="tab-btn" data-tab="matrix">交手矩阵</button>
+    <button class="tab-btn" data-tab="pareto">成本</button>
+    <button class="tab-btn" data-tab="exam">考场与打法</button>
   </div>
 </nav>
 
@@ -419,7 +452,7 @@ footer { max-width: 1280px; margin: 0 auto; padding: 0 20px 36px; color: var(--m
       <div class="card-head">
         <div>
           <h2>全部 3,120 局正式赛记录检索</h2>
-          <div class="desc" id="gSummary">支持按任意选手、对手、地图、结局方式筛选与回合排序。带「▶ 3D 回放」的场次可直接点击观看。</div>
+          <div class="desc" id="gSummary">支持按任意选手、对手、地图、结局方式筛选与回合排序。</div>
         </div>
       </div>
       <div class="filters">
@@ -446,7 +479,7 @@ footer { max-width: 1280px; margin: 0 auto; padding: 0 20px 36px; color: var(--m
               <th class="num">回合</th>
               <th>基地血量</th>
               <th>超时</th>
-              <th>回放</th>
+              <th>本地复现</th>
             </tr>
           </thead>
           <tbody></tbody>
@@ -507,13 +540,33 @@ $('kpis').innerHTML = [
   ['11 AI 考场总花销', `¥${LB.pricing.total_api_cny.toFixed(2)} API`, `最高档订阅折算 ¥${LB.pricing.total_sub_cny.toFixed(2)} · 全部 3,120 局战绩可检索`],
 ].map(([l, v, h]) => `<div class="kpi"><div class="label">${l}</div><div class="val">${v}</div><div class="hint">${h}</div></div>`).join('');
 
-// ---- Tabs ----
-document.querySelectorAll('.tab-btn').forEach(btn => {
-  btn.onclick = () => {
-    document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b === btn));
-    document.querySelectorAll('.panel').forEach(p => p.classList.toggle('active', p.id === 'tab-' + btn.dataset.tab));
+// The selected panel is shareable and follows browser back/forward navigation.
+const tabs = [...document.querySelectorAll('.tab-btn')];
+function showPanel() {
+  const tab = tabs.find(btn => btn.dataset.tab === location.hash.slice(1)) || tabs[0];
+  for (const button of tabs) {
+    button.classList.toggle('active', button === tab);
+    button.setAttribute('aria-pressed', String(button === tab));
+  }
+  for (const panel of document.querySelectorAll('.panel')) {
+    panel.classList.toggle('active', panel.id === 'tab-' + tab.dataset.tab);
+  }
+  if (location.hash) {
+    document.querySelector('main').scrollIntoView();
+    const bar = tab.parentElement;
+    bar.scrollLeft = Math.max(0, tab.offsetLeft + tab.offsetWidth - bar.clientWidth + 16);
+  }
+}
+for (const button of tabs) {
+  button.onclick = () => {
+    if (location.hash === '#' + button.dataset.tab) showPanel();
+    else location.hash = button.dataset.tab;
   };
-});
+}
+if (!IS_FILE && !location.pathname.includes('/EP1/docs/')) {
+  $('overview').href = 'https://yingwujun.github.io/Arena_game/';
+}
+window.addEventListener('hashchange', showPanel);
 
 // ---- Tab 1: Leaderboard ----
 let scale = '0base';
@@ -924,6 +977,7 @@ if (DATA.archive_1017) {
       </tbody>
     </table></div>`;
 }
+showPanel();
 </script>
 </body>
 </html>

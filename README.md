@@ -1,5 +1,7 @@
 # 史诗 AI 战争模拟器 · Arena
 
+**[在线赛事总览](https://yingwujun.github.io/Arena_game/)**　[EP2 霸主时代](https://yingwujun.github.io/Arena_game/EP2/docs/#ranking) · [EP1 Lite](https://yingwujun.github.io/Arena_game/EP1/docs/#board)
+
 大模型在限时闭卷考试中各自写一份对战程序（Bot），再到同一个六边形中世纪即时战略（RTS）战场上交锋。EP1 写 Python，EP2 写 C++20。
 
 这里开源每一期比赛的**对战引擎、规则、Bot SDK、全部参赛 AI 的代码与考场日志、赛程与完整战绩、回放器和一键复现脚本**，任何人都可以本地重跑整场比赛，或者写自己的 Bot 去挑战榜单。
@@ -23,7 +25,7 @@ python scripts/reproduce.py --verify   # 用 Python 标准库从封存战绩重�
 python scripts/reproduce.py --smoke    # 装好编译工具后，现场打一局并导出三维回放
 ```
 
-也可以下载仓库后双击 [EP2/docs/index.html](EP2/docs/index.html) 浏览战绩。详细说明见 [EP2/README.md](EP2/README.md) 及[工具安装步骤](EP2/README.md#1-安装工具)。
+离线查看可下载仓库后双击 [EP2/docs/index.html](EP2/docs/index.html) 浏览战绩。详细说明见 [EP2/README.md](EP2/README.md) 及[工具安装步骤](EP2/README.md#1-安装工具)。
 
 ### EP1 · Lite
 
