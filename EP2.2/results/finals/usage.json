@@ -1,0 +1,294 @@
+{
+  "opencode_official": {
+    "requests": 349,
+    "relay_requests": 349,
+    "relay": [
+      196317,
+      98298752,
+      350007
+    ],
+    "client": [
+      190612,
+      null,
+      349876
+    ],
+    "client_records": 348,
+    "best": [
+      196317,
+      98298752,
+      350007
+    ]
+  },
+  "opencode_goat": {
+    "requests": 190,
+    "relay_requests": 190,
+    "relay": [
+      458251,
+      55220480,
+      333178
+    ],
+    "client": [
+      452930,
+      null,
+      333064
+    ],
+    "client_records": 189,
+    "best": [
+      458251,
+      55220480,
+      333178
+    ]
+  },
+  "opencode_go": {
+    "requests": 218,
+    "relay_requests": 147,
+    "relay": [
+      32032777,
+      null,
+      172973
+    ],
+    "client": [
+      809416,
+      null,
+      231617
+    ],
+    "client_records": 217,
+    "go_console": {
+      "requests": 218,
+      "tokens": [
+        809489,
+        45873152,
+        231697
+      ],
+      "thinking": 182454,
+      "cost_usd": 0.3981
+    },
+    "best": [
+      809489,
+      45873152,
+      231697
+    ]
+  },
+  "codex_official": {
+    "requests": 497,
+    "relay_requests": 497,
+    "relay": [
+      715813,
+      70160512,
+      493064
+    ],
+    "best": [
+      715813,
+      70160512,
+      493064
+    ]
+  },
+  "codex_goat": {
+    "requests": 313,
+    "relay_requests": 313,
+    "relay": [
+      815778,
+      41268608,
+      322410
+    ],
+    "client": [
+      181014,
+      3742080,
+      148484
+    ],
+    "client_records": 3,
+    "best": [
+      815778,
+      41268608,
+      322410
+    ]
+  },
+  "codex_go": {
+    "requests": 275,
+    "relay_requests": 0,
+    "relay": null,
+    "go_console": {
+      "requests": 275,
+      "tokens": [
+        319734,
+        41302784,
+        323734
+      ],
+      "thinking": 255906,
+      "cost_usd": 0.5946
+    },
+    "best": [
+      319734,
+      41302784,
+      323734
+    ]
+  },
+  "claude_official": {
+    "requests": 273,
+    "relay_requests": 273,
+    "relay": [
+      143867,
+      94505728,
+      433838
+    ],
+    "client": [
+      143517,
+      93468160,
+      433285
+    ],
+    "client_records": 2,
+    "best": [
+      143867,
+      94505728,
+      433838
+    ]
+  },
+  "claude_go": {
+    "requests": 155,
+    "relay_requests": 0,
+    "relay": null,
+    "client": [
+      108925,
+      34307328,
+      284347
+    ],
+    "client_records": 1,
+    "go_console": {
+      "requests": 155,
+      "tokens": [
+        109483,
+        34959104,
+        284584
+      ],
+      "thinking": 241497,
+      "cost_usd": 0.4261
+    },
+    "best": [
+      109483,
+      34959104,
+      284584
+    ]
+  },
+  "dsh_official": {
+    "requests": null,
+    "relay_requests": 0,
+    "relay": null,
+    "session": [
+      137313,
+      81872768,
+      350753
+    ],
+    "session_records": 290,
+    "best": [
+      137313,
+      81872768,
+      350753
+    ]
+  },
+  "dsh_goat": {
+    "requests": null,
+    "relay_requests": 0,
+    "relay": null,
+    "session": [
+      728662,
+      60171520,
+      341039
+    ],
+    "session_records": 209,
+    "best": [
+      728662,
+      60171520,
+      341039
+    ]
+  },
+  "dsh_go": {
+    "requests": null,
+    "relay_requests": 0,
+    "relay": null,
+    "session": [
+      131633,
+      30024704,
+      265851
+    ],
+    "session_records": 136,
+    "go_console": {
+      "requests": 136,
+      "tokens": [
+        131633,
+        30024704,
+        265851
+      ],
+      "thinking": 221962,
+      "cost_usd": 0.2693
+    },
+    "best": [
+      131633,
+      30024704,
+      265851
+    ]
+  },
+  "flashfast": {
+    "requests": null,
+    "relay_requests": 0,
+    "relay": null,
+    "best": null
+  },
+  "kimi32": {
+    "requests": null,
+    "relay_requests": 0,
+    "relay": null,
+    "go_console": {
+      "requests": 140,
+      "tokens": [
+        753614,
+        15249920,
+        552214
+      ],
+      "thinking": 373415,
+      "cost_usd": 0.9802
+    },
+    "best": [
+      753614,
+      15249920,
+      552214
+    ]
+  },
+  "haiku": {
+    "requests": null,
+    "relay_requests": 0,
+    "relay": null,
+    "client": [
+      565369,
+      23859518,
+      423821
+    ],
+    "client_records": 3,
+    "best": [
+      565369,
+      23859518,
+      423821
+    ]
+  },
+  "luna": {
+    "requests": null,
+    "relay_requests": 0,
+    "relay": null,
+    "client": [
+      260951,
+      28334399,
+      128541
+    ],
+    "client_records": 1,
+    "best": [
+      260951,
+      28334399,
+      128541
+    ]
+  },
+  "helium": {
+    "requests": null,
+    "relay_requests": 0,
+    "relay": null,
+    "best": null
+  }
+}

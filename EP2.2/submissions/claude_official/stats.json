@@ -1,0 +1,37 @@
+{
+  "seat": "claude_official",
+  "label": "DeepSeek V4.1 Flash · Claude Code × 官方 API",
+  "model": "deepseek-flash",
+  "provider": "DeepSeek official API",
+  "client": "claude",
+  "route": "official",
+  "effort": "max",
+  "control": false,
+  "attempt": "0093",
+  "reason": "submitted",
+  "source_sha256": "d3cb7a2c0b088192208e0b8bb6a95f5279415087a93cb3f13b537b55fbd2d5c5",
+  "wasm_sha256": "204ad90d3bf5b3ee7190ce97fa50f1369fb9c8dc601d81df8c5ef2247584be49",
+  "task_sha256": "52b24a7b62f427c360a06cb4760c80271db26275be4d9958cefbff89eca2e198",
+  "submitted_seconds": 3607.681,
+  "save_count": 193,
+  "source_bytes": 52245,
+  "attempts": 93,
+  "valid_practices": 93,
+  "practice_wdl": {
+    "weak": [
+      8,
+      0,
+      0
+    ],
+    "strong": [
+      9,
+      0,
+      64
+    ],
+    "ffa": [
+      6,
+      0,
+      6
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "seat": "codex_official",
+  "label": "DeepSeek V4.1 Flash · Codex CLI × 官方 API",
+  "model": "deepseek-flash",
+  "provider": "DeepSeek official API",
+  "client": "codex",
+  "route": "official",
+  "effort": "max",
+  "control": false,
+  "attempt": "0197",
+  "reason": "submitted",
+  "source_sha256": "efaaa32cd2d83fea0b8fb77c9b285bd5f5ef1f546143e1949bcb3f116ebe3c3e",
+  "wasm_sha256": "cdf5c965a06fb3fcba3d66fbbef614bac97d6166292c56e109b1fea074d6b9b7",
+  "task_sha256": "52b24a7b62f427c360a06cb4760c80271db26275be4d9958cefbff89eca2e198",
+  "submitted_seconds": 3604.248,
+  "save_count": 287,
+  "source_bytes": 60422,
+  "attempts": 197,
+  "valid_practices": 197,
+  "practice_wdl": {
+    "weak": [
+      4,
+      0,
+      0
+    ],
+    "strong": [
+      24,
+      0,
+      132
+    ],
+    "ffa": [
+      15,
+      0,
+      22
+    ]
+  }
+}

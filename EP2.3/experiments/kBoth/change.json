@@ -1,0 +1,8 @@
+{
+  "tag": "kBoth",
+  "seat": "kimi32",
+  "base": "12ba5939fa833c4226ee12d338044fda9a22f38fe24de478cba3c9f6ac0dad96",
+  "source": "da1d6acb2c9a83138079af2748910d95cbf906f065b10f924d4cfc054138c576",
+  "binary": "ad520833ce93bc34ee8fa51cecdcde3a49a5f6aefc0959d480131c8b0175ef4d",
+  "diff": "--- kimi32/submission/bot.cpp\n+++ kBoth/bot.cpp\n@@ -1285,7 +1285,7 @@\n         if (w[k] <= 0.0 || !o.unlocked(k)) continue;\n         if (k == Ballista && have[Ballista] + t_balThisTurn >= 5) continue;\n         int cost = prices[k], wt = weight(k);\n-        if (moneyLeft - cost < floor || wt > popLeft) continue;\n+        if (wt > popLeft) continue;\n         if (k == Trebuchet && moneyLeft - cost < floor + 40) continue;\n         double d = (g_cumTrained[k] + 0.5) / w[k];\n         if (d < bestD) { bestD = d; bestK = k; }\n@@ -3295,6 +3295,13 @@\n     economyPhase();\n     trainingPhase();\n     microPhase();\n+    for (auto& cmd : c.orders) if (cmd.op == 1) {\n+        for (auto& u : o.units) if (u.id == cmd.a && u.team == o.me &&\n+                (u.kind == Spear || u.kind == Shield)) {\n+            if (enemyNearPos(u.pos, 1)) cmd = {3, u.id, 0, 0};\n+            break;\n+        }\n+    }\n \n     // Snapshot data for next turn diagnostics and memory\n     for (int i = 0; i < 600; ++i) G.orderDest[i] = -1;\n"
+}

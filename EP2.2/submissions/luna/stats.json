@@ -1,0 +1,37 @@
+{
+  "seat": "luna",
+  "label": "GPT-6 Luna · Codex CLI",
+  "model": "gpt-6-luna",
+  "provider": "ChatGPT",
+  "client": "codex",
+  "route": "subscription",
+  "effort": "max",
+  "control": false,
+  "attempt": "0087",
+  "reason": "submitted",
+  "source_sha256": "c29a5634683acdcde4931377d8507dd408c0115fa731b479a0de43c8483238e1",
+  "wasm_sha256": "befa3854b30a78df36f820768faba1f536d89732a42e176ce4e6b8f457fe22f0",
+  "task_sha256": "52b24a7b62f427c360a06cb4760c80271db26275be4d9958cefbff89eca2e198",
+  "submitted_seconds": 3727.479,
+  "save_count": 112,
+  "source_bytes": 19658,
+  "attempts": 87,
+  "valid_practices": 87,
+  "practice_wdl": {
+    "weak": [
+      6,
+      0,
+      0
+    ],
+    "strong": [
+      4,
+      0,
+      57
+    ],
+    "ffa": [
+      15,
+      0,
+      5
+    ]
+  }
+}

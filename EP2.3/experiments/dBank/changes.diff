@@ -1,0 +1,10 @@
+--- dsh_official/submission/bot.cpp
++++ dBank/bot.cpp
+@@ -476,7 +476,6 @@
+         if (k < 0 || k > arena::Trebuchet) continue;
+         if (want[k] <= 0.0f) continue;
+         if (!o.unlocked(k)) continue;
+-        if (budget >= 0 && arena::prices[k] > budget) continue;
+         float ratio = ((float)a.ownCounts[k] + 0.35f) / want[k];
+         int jitter = ((o.round * 31 + k * 17) % 100);
+         ratio += jitter * 0.0005f;

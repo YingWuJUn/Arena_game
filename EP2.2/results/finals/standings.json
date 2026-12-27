@@ -1,0 +1,734 @@
+{
+  "bt": {
+    "opencode_official": 903.9190922392439,
+    "opencode_goat": 735.6464884162303,
+    "opencode_go": 1469.650565932105,
+    "codex_official": 811.3148384882272,
+    "codex_goat": 611.0347376800233,
+    "codex_go": 1028.4780492694706,
+    "claude_official": 851.1506762714371,
+    "claude_go": 1370.6286193400183,
+    "dsh_official": 895.8443783966106,
+    "dsh_goat": 639.624647630952,
+    "dsh_go": 1360.8012285931463,
+    "flashfast": 1289.4982378411391,
+    "kimi32": 455.8991697619215,
+    "haiku": 1260.1508081524382,
+    "luna": 530.5633990022232,
+    "helium": 1785.7950629848128
+  },
+  "duel": {
+    "opencode_official": [
+      401,
+      0,
+      499
+    ],
+    "opencode_goat": [
+      262,
+      1,
+      637
+    ],
+    "opencode_go": [
+      778,
+      0,
+      122
+    ],
+    "codex_official": [
+      325,
+      0,
+      575
+    ],
+    "codex_goat": [
+      166,
+      0,
+      734
+    ],
+    "codex_go": [
+      496,
+      0,
+      404
+    ],
+    "claude_official": [
+      358,
+      0,
+      542
+    ],
+    "claude_go": [
+      722,
+      0,
+      178
+    ],
+    "dsh_official": [
+      394,
+      1,
+      505
+    ],
+    "dsh_goat": [
+      187,
+      0,
+      713
+    ],
+    "dsh_go": [
+      716,
+      0,
+      184
+    ],
+    "flashfast": [
+      671,
+      0,
+      229
+    ],
+    "kimi32": [
+      70,
+      0,
+      830
+    ],
+    "haiku": [
+      652,
+      0,
+      248
+    ],
+    "luna": [
+      112,
+      0,
+      788
+    ],
+    "helium": [
+      889,
+      0,
+      11
+    ]
+  },
+  "by_map": {
+    "opencode_official": {
+      "arabia": [
+        78,
+        0,
+        72
+      ],
+      "highland": [
+        65,
+        0,
+        85
+      ],
+      "black_forest": [
+        93,
+        0,
+        57
+      ],
+      "wetlands": [
+        77,
+        0,
+        73
+      ],
+      "gold_rush": [
+        58,
+        0,
+        92
+      ],
+      "imperial_siege": [
+        30,
+        0,
+        120
+      ]
+    },
+    "opencode_goat": {
+      "arabia": [
+        41,
+        0,
+        109
+      ],
+      "highland": [
+        44,
+        1,
+        105
+      ],
+      "black_forest": [
+        48,
+        0,
+        102
+      ],
+      "wetlands": [
+        42,
+        0,
+        108
+      ],
+      "gold_rush": [
+        46,
+        0,
+        104
+      ],
+      "imperial_siege": [
+        41,
+        0,
+        109
+      ]
+    },
+    "opencode_go": {
+      "arabia": [
+        132,
+        0,
+        18
+      ],
+      "highland": [
+        128,
+        0,
+        22
+      ],
+      "black_forest": [
+        120,
+        0,
+        30
+      ],
+      "wetlands": [
+        133,
+        0,
+        17
+      ],
+      "gold_rush": [
+        130,
+        0,
+        20
+      ],
+      "imperial_siege": [
+        135,
+        0,
+        15
+      ]
+    },
+    "codex_official": {
+      "arabia": [
+        54,
+        0,
+        96
+      ],
+      "highland": [
+        50,
+        0,
+        100
+      ],
+      "black_forest": [
+        58,
+        0,
+        92
+      ],
+      "wetlands": [
+        61,
+        0,
+        89
+      ],
+      "gold_rush": [
+        46,
+        0,
+        104
+      ],
+      "imperial_siege": [
+        56,
+        0,
+        94
+      ]
+    },
+    "codex_goat": {
+      "arabia": [
+        33,
+        0,
+        117
+      ],
+      "highland": [
+        31,
+        0,
+        119
+      ],
+      "black_forest": [
+        32,
+        0,
+        118
+      ],
+      "wetlands": [
+        31,
+        0,
+        119
+      ],
+      "gold_rush": [
+        33,
+        0,
+        117
+      ],
+      "imperial_siege": [
+        6,
+        0,
+        144
+      ]
+    },
+    "codex_go": {
+      "arabia": [
+        80,
+        0,
+        70
+      ],
+      "highland": [
+        81,
+        0,
+        69
+      ],
+      "black_forest": [
+        81,
+        0,
+        69
+      ],
+      "wetlands": [
+        78,
+        0,
+        72
+      ],
+      "gold_rush": [
+        86,
+        0,
+        64
+      ],
+      "imperial_siege": [
+        90,
+        0,
+        60
+      ]
+    },
+    "claude_official": {
+      "arabia": [
+        56,
+        0,
+        94
+      ],
+      "highland": [
+        74,
+        0,
+        76
+      ],
+      "black_forest": [
+        51,
+        0,
+        99
+      ],
+      "wetlands": [
+        49,
+        0,
+        101
+      ],
+      "gold_rush": [
+        60,
+        0,
+        90
+      ],
+      "imperial_siege": [
+        68,
+        0,
+        82
+      ]
+    },
+    "claude_go": {
+      "arabia": [
+        113,
+        0,
+        37
+      ],
+      "highland": [
+        126,
+        0,
+        24
+      ],
+      "black_forest": [
+        131,
+        0,
+        19
+      ],
+      "wetlands": [
+        119,
+        0,
+        31
+      ],
+      "gold_rush": [
+        117,
+        0,
+        33
+      ],
+      "imperial_siege": [
+        116,
+        0,
+        34
+      ]
+    },
+    "dsh_official": {
+      "arabia": [
+        62,
+        0,
+        88
+      ],
+      "highland": [
+        67,
+        1,
+        82
+      ],
+      "black_forest": [
+        77,
+        0,
+        73
+      ],
+      "wetlands": [
+        62,
+        0,
+        88
+      ],
+      "gold_rush": [
+        58,
+        0,
+        92
+      ],
+      "imperial_siege": [
+        68,
+        0,
+        82
+      ]
+    },
+    "dsh_goat": {
+      "arabia": [
+        25,
+        0,
+        125
+      ],
+      "highland": [
+        27,
+        0,
+        123
+      ],
+      "black_forest": [
+        25,
+        0,
+        125
+      ],
+      "wetlands": [
+        31,
+        0,
+        119
+      ],
+      "gold_rush": [
+        20,
+        0,
+        130
+      ],
+      "imperial_siege": [
+        59,
+        0,
+        91
+      ]
+    },
+    "dsh_go": {
+      "arabia": [
+        120,
+        0,
+        30
+      ],
+      "highland": [
+        122,
+        0,
+        28
+      ],
+      "black_forest": [
+        111,
+        0,
+        39
+      ],
+      "wetlands": [
+        124,
+        0,
+        26
+      ],
+      "gold_rush": [
+        119,
+        0,
+        31
+      ],
+      "imperial_siege": [
+        120,
+        0,
+        30
+      ]
+    },
+    "flashfast": {
+      "arabia": [
+        111,
+        0,
+        39
+      ],
+      "highland": [
+        107,
+        0,
+        43
+      ],
+      "black_forest": [
+        111,
+        0,
+        39
+      ],
+      "wetlands": [
+        104,
+        0,
+        46
+      ],
+      "gold_rush": [
+        116,
+        0,
+        34
+      ],
+      "imperial_siege": [
+        122,
+        0,
+        28
+      ]
+    },
+    "kimi32": {
+      "arabia": [
+        8,
+        0,
+        142
+      ],
+      "highland": [
+        4,
+        0,
+        146
+      ],
+      "black_forest": [
+        17,
+        0,
+        133
+      ],
+      "wetlands": [
+        12,
+        0,
+        138
+      ],
+      "gold_rush": [
+        7,
+        0,
+        143
+      ],
+      "imperial_siege": [
+        22,
+        0,
+        128
+      ]
+    },
+    "haiku": {
+      "arabia": [
+        122,
+        0,
+        28
+      ],
+      "highland": [
+        105,
+        0,
+        45
+      ],
+      "black_forest": [
+        98,
+        0,
+        52
+      ],
+      "wetlands": [
+        117,
+        0,
+        33
+      ],
+      "gold_rush": [
+        109,
+        0,
+        41
+      ],
+      "imperial_siege": [
+        101,
+        0,
+        49
+      ]
+    },
+    "luna": {
+      "arabia": [
+        16,
+        0,
+        134
+      ],
+      "highland": [
+        18,
+        0,
+        132
+      ],
+      "black_forest": [
+        0,
+        0,
+        150
+      ],
+      "wetlands": [
+        10,
+        0,
+        140
+      ],
+      "gold_rush": [
+        47,
+        0,
+        103
+      ],
+      "imperial_siege": [
+        21,
+        0,
+        129
+      ]
+    },
+    "helium": {
+      "arabia": [
+        149,
+        0,
+        1
+      ],
+      "highland": [
+        150,
+        0,
+        0
+      ],
+      "black_forest": [
+        147,
+        0,
+        3
+      ],
+      "wetlands": [
+        150,
+        0,
+        0
+      ],
+      "gold_rush": [
+        148,
+        0,
+        2
+      ],
+      "imperial_siege": [
+        145,
+        0,
+        5
+      ]
+    }
+  },
+  "ffa": {
+    "opencode_official": [
+      225,
+      2,
+      1593
+    ],
+    "opencode_goat": [
+      101,
+      0,
+      1719
+    ],
+    "opencode_go": [
+      524,
+      0,
+      1296
+    ],
+    "codex_official": [
+      270,
+      2,
+      1548
+    ],
+    "codex_goat": [
+      107,
+      1,
+      1712
+    ],
+    "codex_go": [
+      706,
+      1,
+      1113
+    ],
+    "claude_official": [
+      560,
+      1,
+      1259
+    ],
+    "claude_go": [
+      364,
+      0,
+      1456
+    ],
+    "dsh_official": [
+      154,
+      2,
+      1664
+    ],
+    "dsh_goat": [
+      110,
+      0,
+      1710
+    ],
+    "dsh_go": [
+      782,
+      1,
+      1037
+    ],
+    "flashfast": [
+      450,
+      2,
+      1368
+    ],
+    "kimi32": [
+      32,
+      0,
+      1788
+    ],
+    "haiku": [
+      86,
+      0,
+      1734
+    ],
+    "luna": [
+      1088,
+      0,
+      732
+    ],
+    "helium": [
+      1715,
+      0,
+      105
+    ]
+  },
+  "forfeits": {
+    "opencode_official": 0,
+    "opencode_goat": 0,
+    "opencode_go": 0,
+    "codex_official": 0,
+    "codex_goat": 0,
+    "codex_go": 0,
+    "claude_official": 0,
+    "claude_go": 0,
+    "dsh_official": 0,
+    "dsh_goat": 0,
+    "dsh_go": 2,
+    "flashfast": 0,
+    "kimi32": 0,
+    "haiku": 0,
+    "luna": 1,
+    "helium": 0
+  },
+  "members": [
+    "opencode_official",
+    "opencode_goat",
+    "opencode_go",
+    "codex_official",
+    "codex_goat",
+    "codex_go",
+    "claude_official",
+    "claude_go",
+    "dsh_official",
+    "dsh_goat",
+    "dsh_go",
+    "flashfast",
+    "kimi32",
+    "haiku",
+    "luna",
+    "helium"
+  ]
+}

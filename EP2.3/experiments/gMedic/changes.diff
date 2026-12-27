@@ -1,0 +1,18 @@
+--- dsh_goat/submission/bot.cpp
++++ gMedic/bot.cpp
+@@ -671,7 +671,6 @@
+         if (!scout_order) {
+             if (k == arena::Medic) {
+                 if (o.round - g_last_medic_round < 12) k = arena::Archer;
+-                else g_last_medic_round = o.round;
+             }
+             if (k == arena::Sapper) {
+                 if (o.round - g_last_sapper_round < 10) k = (o.age >= 2 ? arena::Knight : arena::Archer);
+@@ -684,6 +683,7 @@
+         int cost = arena::prices[k];
+         if (cost > budget) { need_next = cost; break; }
+         c.train(prod.b->id, k);
++        if (k == arena::Medic) g_last_medic_round = o.round;
+         money -= cost;
+         budget -= cost;
+         pop_local += w;

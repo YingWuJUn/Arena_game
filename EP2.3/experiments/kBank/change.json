@@ -1,0 +1,8 @@
+{
+  "tag": "kBank",
+  "seat": "kimi32",
+  "base": "12ba5939fa833c4226ee12d338044fda9a22f38fe24de478cba3c9f6ac0dad96",
+  "source": "96609960487b8b024d983fceec93349897eee312b38c434952e3cc01aa5197cc",
+  "binary": "faee01a5f6b4dc300e938ea6de09610284c136e83a048f8b6f1b9aa3eb128019",
+  "diff": "--- kimi32/submission/bot.cpp\n+++ kBank/bot.cpp\n@@ -1285,7 +1285,7 @@\n         if (w[k] <= 0.0 || !o.unlocked(k)) continue;\n         if (k == Ballista && have[Ballista] + t_balThisTurn >= 5) continue;\n         int cost = prices[k], wt = weight(k);\n-        if (moneyLeft - cost < floor || wt > popLeft) continue;\n+        if (wt > popLeft) continue;\n         if (k == Trebuchet && moneyLeft - cost < floor + 40) continue;\n         double d = (g_cumTrained[k] + 0.5) / w[k];\n         if (d < bestD) { bestD = d; bestK = k; }\n"
+}

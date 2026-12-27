@@ -1,0 +1,8 @@
+{
+  "tag": "gMedic",
+  "seat": "dsh_goat",
+  "base": "141264467d3ead8196d3b20933b872d7a59caffb380619986bf1506720032266",
+  "source": "b30786d41f3ec70f5250472a90d8dbac39785af7cbf7ba9825417ee97e8db896",
+  "binary": "b10a528a4e2105379d9df88ade2aed8bc23a59c2d8c6d497b0219e6234595f1d",
+  "diff": "--- dsh_goat/submission/bot.cpp\n+++ gMedic/bot.cpp\n@@ -671,7 +671,6 @@\n         if (!scout_order) {\n             if (k == arena::Medic) {\n                 if (o.round - g_last_medic_round < 12) k = arena::Archer;\n-                else g_last_medic_round = o.round;\n             }\n             if (k == arena::Sapper) {\n                 if (o.round - g_last_sapper_round < 10) k = (o.age >= 2 ? arena::Knight : arena::Archer);\n@@ -684,6 +683,7 @@\n         int cost = arena::prices[k];\n         if (cost > budget) { need_next = cost; break; }\n         c.train(prod.b->id, k);\n+        if (k == arena::Medic) g_last_medic_round = o.round;\n         money -= cost;\n         budget -= cost;\n         pop_local += w;\n"
+}

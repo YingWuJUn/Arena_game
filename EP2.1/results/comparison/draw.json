@@ -1,0 +1,962 @@
+[
+  {
+    "match_id": "duel-05-13-arabia-1-0",
+    "pair": "duel-05-13-arabia-1",
+    "league": "duel",
+    "map_slot": "arabia-1",
+    "blue": "opus",
+    "red": "opus55"
+  },
+  {
+    "match_id": "duel-05-13-arabia-1-1",
+    "pair": "duel-05-13-arabia-1",
+    "league": "duel",
+    "map_slot": "arabia-1",
+    "blue": "opus55",
+    "red": "opus"
+  },
+  {
+    "match_id": "duel-05-13-arabia-2-0",
+    "pair": "duel-05-13-arabia-2",
+    "league": "duel",
+    "map_slot": "arabia-2",
+    "blue": "opus",
+    "red": "opus55"
+  },
+  {
+    "match_id": "duel-05-13-arabia-2-1",
+    "pair": "duel-05-13-arabia-2",
+    "league": "duel",
+    "map_slot": "arabia-2",
+    "blue": "opus55",
+    "red": "opus"
+  },
+  {
+    "match_id": "duel-05-13-arabia-3-0",
+    "pair": "duel-05-13-arabia-3",
+    "league": "duel",
+    "map_slot": "arabia-3",
+    "blue": "opus",
+    "red": "opus55"
+  },
+  {
+    "match_id": "duel-05-13-arabia-3-1",
+    "pair": "duel-05-13-arabia-3",
+    "league": "duel",
+    "map_slot": "arabia-3",
+    "blue": "opus55",
+    "red": "opus"
+  },
+  {
+    "match_id": "duel-05-13-arabia-4-0",
+    "pair": "duel-05-13-arabia-4",
+    "league": "duel",
+    "map_slot": "arabia-4",
+    "blue": "opus",
+    "red": "opus55"
+  },
+  {
+    "match_id": "duel-05-13-arabia-4-1",
+    "pair": "duel-05-13-arabia-4",
+    "league": "duel",
+    "map_slot": "arabia-4",
+    "blue": "opus55",
+    "red": "opus"
+  },
+  {
+    "match_id": "duel-05-13-arabia-5-0",
+    "pair": "duel-05-13-arabia-5",
+    "league": "duel",
+    "map_slot": "arabia-5",
+    "blue": "opus",
+    "red": "opus55"
+  },
+  {
+    "match_id": "duel-05-13-arabia-5-1",
+    "pair": "duel-05-13-arabia-5",
+    "league": "duel",
+    "map_slot": "arabia-5",
+    "blue": "opus55",
+    "red": "opus"
+  },
+  {
+    "match_id": "duel-05-13-highland-1-0",
+    "pair": "duel-05-13-highland-1",
+    "league": "duel",
+    "map_slot": "highland-1",
+    "blue": "opus",
+    "red": "opus55"
+  },
+  {
+    "match_id": "duel-05-13-highland-1-1",
+    "pair": "duel-05-13-highland-1",
+    "league": "duel",
+    "map_slot": "highland-1",
+    "blue": "opus55",
+    "red": "opus"
+  },
+  {
+    "match_id": "duel-05-13-highland-2-0",
+    "pair": "duel-05-13-highland-2",
+    "league": "duel",
+    "map_slot": "highland-2",
+    "blue": "opus",
+    "red": "opus55"
+  },
+  {
+    "match_id": "duel-05-13-highland-2-1",
+    "pair": "duel-05-13-highland-2",
+    "league": "duel",
+    "map_slot": "highland-2",
+    "blue": "opus55",
+    "red": "opus"
+  },
+  {
+    "match_id": "duel-05-13-highland-3-0",
+    "pair": "duel-05-13-highland-3",
+    "league": "duel",
+    "map_slot": "highland-3",
+    "blue": "opus",
+    "red": "opus55"
+  },
+  {
+    "match_id": "duel-05-13-highland-3-1",
+    "pair": "duel-05-13-highland-3",
+    "league": "duel",
+    "map_slot": "highland-3",
+    "blue": "opus55",
+    "red": "opus"
+  },
+  {
+    "match_id": "duel-05-13-highland-4-0",
+    "pair": "duel-05-13-highland-4",
+    "league": "duel",
+    "map_slot": "highland-4",
+    "blue": "opus",
+    "red": "opus55"
+  },
+  {
+    "match_id": "duel-05-13-highland-4-1",
+    "pair": "duel-05-13-highland-4",
+    "league": "duel",
+    "map_slot": "highland-4",
+    "blue": "opus55",
+    "red": "opus"
+  },
+  {
+    "match_id": "duel-05-13-highland-5-0",
+    "pair": "duel-05-13-highland-5",
+    "league": "duel",
+    "map_slot": "highland-5",
+    "blue": "opus",
+    "red": "opus55"
+  },
+  {
+    "match_id": "duel-05-13-highland-5-1",
+    "pair": "duel-05-13-highland-5",
+    "league": "duel",
+    "map_slot": "highland-5",
+    "blue": "opus55",
+    "red": "opus"
+  },
+  {
+    "match_id": "duel-05-13-black_forest-1-0",
+    "pair": "duel-05-13-black_forest-1",
+    "league": "duel",
+    "map_slot": "black_forest-1",
+    "blue": "opus",
+    "red": "opus55"
+  },
+  {
+    "match_id": "duel-05-13-black_forest-1-1",
+    "pair": "duel-05-13-black_forest-1",
+    "league": "duel",
+    "map_slot": "black_forest-1",
+    "blue": "opus55",
+    "red": "opus"
+  },
+  {
+    "match_id": "duel-05-13-black_forest-2-0",
+    "pair": "duel-05-13-black_forest-2",
+    "league": "duel",
+    "map_slot": "black_forest-2",
+    "blue": "opus",
+    "red": "opus55"
+  },
+  {
+    "match_id": "duel-05-13-black_forest-2-1",
+    "pair": "duel-05-13-black_forest-2",
+    "league": "duel",
+    "map_slot": "black_forest-2",
+    "blue": "opus55",
+    "red": "opus"
+  },
+  {
+    "match_id": "duel-05-13-black_forest-3-0",
+    "pair": "duel-05-13-black_forest-3",
+    "league": "duel",
+    "map_slot": "black_forest-3",
+    "blue": "opus",
+    "red": "opus55"
+  },
+  {
+    "match_id": "duel-05-13-black_forest-3-1",
+    "pair": "duel-05-13-black_forest-3",
+    "league": "duel",
+    "map_slot": "black_forest-3",
+    "blue": "opus55",
+    "red": "opus"
+  },
+  {
+    "match_id": "duel-05-13-black_forest-4-0",
+    "pair": "duel-05-13-black_forest-4",
+    "league": "duel",
+    "map_slot": "black_forest-4",
+    "blue": "opus",
+    "red": "opus55"
+  },
+  {
+    "match_id": "duel-05-13-black_forest-4-1",
+    "pair": "duel-05-13-black_forest-4",
+    "league": "duel",
+    "map_slot": "black_forest-4",
+    "blue": "opus55",
+    "red": "opus"
+  },
+  {
+    "match_id": "duel-05-13-black_forest-5-0",
+    "pair": "duel-05-13-black_forest-5",
+    "league": "duel",
+    "map_slot": "black_forest-5",
+    "blue": "opus",
+    "red": "opus55"
+  },
+  {
+    "match_id": "duel-05-13-black_forest-5-1",
+    "pair": "duel-05-13-black_forest-5",
+    "league": "duel",
+    "map_slot": "black_forest-5",
+    "blue": "opus55",
+    "red": "opus"
+  },
+  {
+    "match_id": "duel-05-13-wetlands-1-0",
+    "pair": "duel-05-13-wetlands-1",
+    "league": "duel",
+    "map_slot": "wetlands-1",
+    "blue": "opus",
+    "red": "opus55"
+  },
+  {
+    "match_id": "duel-05-13-wetlands-1-1",
+    "pair": "duel-05-13-wetlands-1",
+    "league": "duel",
+    "map_slot": "wetlands-1",
+    "blue": "opus55",
+    "red": "opus"
+  },
+  {
+    "match_id": "duel-05-13-wetlands-2-0",
+    "pair": "duel-05-13-wetlands-2",
+    "league": "duel",
+    "map_slot": "wetlands-2",
+    "blue": "opus",
+    "red": "opus55"
+  },
+  {
+    "match_id": "duel-05-13-wetlands-2-1",
+    "pair": "duel-05-13-wetlands-2",
+    "league": "duel",
+    "map_slot": "wetlands-2",
+    "blue": "opus55",
+    "red": "opus"
+  },
+  {
+    "match_id": "duel-05-13-wetlands-3-0",
+    "pair": "duel-05-13-wetlands-3",
+    "league": "duel",
+    "map_slot": "wetlands-3",
+    "blue": "opus",
+    "red": "opus55"
+  },
+  {
+    "match_id": "duel-05-13-wetlands-3-1",
+    "pair": "duel-05-13-wetlands-3",
+    "league": "duel",
+    "map_slot": "wetlands-3",
+    "blue": "opus55",
+    "red": "opus"
+  },
+  {
+    "match_id": "duel-05-13-wetlands-4-0",
+    "pair": "duel-05-13-wetlands-4",
+    "league": "duel",
+    "map_slot": "wetlands-4",
+    "blue": "opus",
+    "red": "opus55"
+  },
+  {
+    "match_id": "duel-05-13-wetlands-4-1",
+    "pair": "duel-05-13-wetlands-4",
+    "league": "duel",
+    "map_slot": "wetlands-4",
+    "blue": "opus55",
+    "red": "opus"
+  },
+  {
+    "match_id": "duel-05-13-wetlands-5-0",
+    "pair": "duel-05-13-wetlands-5",
+    "league": "duel",
+    "map_slot": "wetlands-5",
+    "blue": "opus",
+    "red": "opus55"
+  },
+  {
+    "match_id": "duel-05-13-wetlands-5-1",
+    "pair": "duel-05-13-wetlands-5",
+    "league": "duel",
+    "map_slot": "wetlands-5",
+    "blue": "opus55",
+    "red": "opus"
+  },
+  {
+    "match_id": "duel-05-13-gold_rush-1-0",
+    "pair": "duel-05-13-gold_rush-1",
+    "league": "duel",
+    "map_slot": "gold_rush-1",
+    "blue": "opus",
+    "red": "opus55"
+  },
+  {
+    "match_id": "duel-05-13-gold_rush-1-1",
+    "pair": "duel-05-13-gold_rush-1",
+    "league": "duel",
+    "map_slot": "gold_rush-1",
+    "blue": "opus55",
+    "red": "opus"
+  },
+  {
+    "match_id": "duel-05-13-gold_rush-2-0",
+    "pair": "duel-05-13-gold_rush-2",
+    "league": "duel",
+    "map_slot": "gold_rush-2",
+    "blue": "opus",
+    "red": "opus55"
+  },
+  {
+    "match_id": "duel-05-13-gold_rush-2-1",
+    "pair": "duel-05-13-gold_rush-2",
+    "league": "duel",
+    "map_slot": "gold_rush-2",
+    "blue": "opus55",
+    "red": "opus"
+  },
+  {
+    "match_id": "duel-05-13-gold_rush-3-0",
+    "pair": "duel-05-13-gold_rush-3",
+    "league": "duel",
+    "map_slot": "gold_rush-3",
+    "blue": "opus",
+    "red": "opus55"
+  },
+  {
+    "match_id": "duel-05-13-gold_rush-3-1",
+    "pair": "duel-05-13-gold_rush-3",
+    "league": "duel",
+    "map_slot": "gold_rush-3",
+    "blue": "opus55",
+    "red": "opus"
+  },
+  {
+    "match_id": "duel-05-13-gold_rush-4-0",
+    "pair": "duel-05-13-gold_rush-4",
+    "league": "duel",
+    "map_slot": "gold_rush-4",
+    "blue": "opus",
+    "red": "opus55"
+  },
+  {
+    "match_id": "duel-05-13-gold_rush-4-1",
+    "pair": "duel-05-13-gold_rush-4",
+    "league": "duel",
+    "map_slot": "gold_rush-4",
+    "blue": "opus55",
+    "red": "opus"
+  },
+  {
+    "match_id": "duel-05-13-gold_rush-5-0",
+    "pair": "duel-05-13-gold_rush-5",
+    "league": "duel",
+    "map_slot": "gold_rush-5",
+    "blue": "opus",
+    "red": "opus55"
+  },
+  {
+    "match_id": "duel-05-13-gold_rush-5-1",
+    "pair": "duel-05-13-gold_rush-5",
+    "league": "duel",
+    "map_slot": "gold_rush-5",
+    "blue": "opus55",
+    "red": "opus"
+  },
+  {
+    "match_id": "duel-05-13-imperial_siege-1-0",
+    "pair": "duel-05-13-imperial_siege-1",
+    "league": "duel",
+    "map_slot": "imperial_siege-1",
+    "blue": "opus",
+    "red": "opus55"
+  },
+  {
+    "match_id": "duel-05-13-imperial_siege-1-1",
+    "pair": "duel-05-13-imperial_siege-1",
+    "league": "duel",
+    "map_slot": "imperial_siege-1",
+    "blue": "opus55",
+    "red": "opus"
+  },
+  {
+    "match_id": "duel-05-13-imperial_siege-2-0",
+    "pair": "duel-05-13-imperial_siege-2",
+    "league": "duel",
+    "map_slot": "imperial_siege-2",
+    "blue": "opus",
+    "red": "opus55"
+  },
+  {
+    "match_id": "duel-05-13-imperial_siege-2-1",
+    "pair": "duel-05-13-imperial_siege-2",
+    "league": "duel",
+    "map_slot": "imperial_siege-2",
+    "blue": "opus55",
+    "red": "opus"
+  },
+  {
+    "match_id": "duel-05-13-imperial_siege-3-0",
+    "pair": "duel-05-13-imperial_siege-3",
+    "league": "duel",
+    "map_slot": "imperial_siege-3",
+    "blue": "opus",
+    "red": "opus55"
+  },
+  {
+    "match_id": "duel-05-13-imperial_siege-3-1",
+    "pair": "duel-05-13-imperial_siege-3",
+    "league": "duel",
+    "map_slot": "imperial_siege-3",
+    "blue": "opus55",
+    "red": "opus"
+  },
+  {
+    "match_id": "duel-05-13-imperial_siege-4-0",
+    "pair": "duel-05-13-imperial_siege-4",
+    "league": "duel",
+    "map_slot": "imperial_siege-4",
+    "blue": "opus",
+    "red": "opus55"
+  },
+  {
+    "match_id": "duel-05-13-imperial_siege-4-1",
+    "pair": "duel-05-13-imperial_siege-4",
+    "league": "duel",
+    "map_slot": "imperial_siege-4",
+    "blue": "opus55",
+    "red": "opus"
+  },
+  {
+    "match_id": "duel-05-13-imperial_siege-5-0",
+    "pair": "duel-05-13-imperial_siege-5",
+    "league": "duel",
+    "map_slot": "imperial_siege-5",
+    "blue": "opus",
+    "red": "opus55"
+  },
+  {
+    "match_id": "duel-05-13-imperial_siege-5-1",
+    "pair": "duel-05-13-imperial_siege-5",
+    "league": "duel",
+    "map_slot": "imperial_siege-5",
+    "blue": "opus55",
+    "red": "opus"
+  },
+  {
+    "match_id": "duel-06-14-arabia-1-0",
+    "pair": "duel-06-14-arabia-1",
+    "league": "duel",
+    "map_slot": "arabia-1",
+    "blue": "sonnet",
+    "red": "sonnet55"
+  },
+  {
+    "match_id": "duel-06-14-arabia-1-1",
+    "pair": "duel-06-14-arabia-1",
+    "league": "duel",
+    "map_slot": "arabia-1",
+    "blue": "sonnet55",
+    "red": "sonnet"
+  },
+  {
+    "match_id": "duel-06-14-arabia-2-0",
+    "pair": "duel-06-14-arabia-2",
+    "league": "duel",
+    "map_slot": "arabia-2",
+    "blue": "sonnet",
+    "red": "sonnet55"
+  },
+  {
+    "match_id": "duel-06-14-arabia-2-1",
+    "pair": "duel-06-14-arabia-2",
+    "league": "duel",
+    "map_slot": "arabia-2",
+    "blue": "sonnet55",
+    "red": "sonnet"
+  },
+  {
+    "match_id": "duel-06-14-arabia-3-0",
+    "pair": "duel-06-14-arabia-3",
+    "league": "duel",
+    "map_slot": "arabia-3",
+    "blue": "sonnet",
+    "red": "sonnet55"
+  },
+  {
+    "match_id": "duel-06-14-arabia-3-1",
+    "pair": "duel-06-14-arabia-3",
+    "league": "duel",
+    "map_slot": "arabia-3",
+    "blue": "sonnet55",
+    "red": "sonnet"
+  },
+  {
+    "match_id": "duel-06-14-arabia-4-0",
+    "pair": "duel-06-14-arabia-4",
+    "league": "duel",
+    "map_slot": "arabia-4",
+    "blue": "sonnet",
+    "red": "sonnet55"
+  },
+  {
+    "match_id": "duel-06-14-arabia-4-1",
+    "pair": "duel-06-14-arabia-4",
+    "league": "duel",
+    "map_slot": "arabia-4",
+    "blue": "sonnet55",
+    "red": "sonnet"
+  },
+  {
+    "match_id": "duel-06-14-arabia-5-0",
+    "pair": "duel-06-14-arabia-5",
+    "league": "duel",
+    "map_slot": "arabia-5",
+    "blue": "sonnet",
+    "red": "sonnet55"
+  },
+  {
+    "match_id": "duel-06-14-arabia-5-1",
+    "pair": "duel-06-14-arabia-5",
+    "league": "duel",
+    "map_slot": "arabia-5",
+    "blue": "sonnet55",
+    "red": "sonnet"
+  },
+  {
+    "match_id": "duel-06-14-highland-1-0",
+    "pair": "duel-06-14-highland-1",
+    "league": "duel",
+    "map_slot": "highland-1",
+    "blue": "sonnet",
+    "red": "sonnet55"
+  },
+  {
+    "match_id": "duel-06-14-highland-1-1",
+    "pair": "duel-06-14-highland-1",
+    "league": "duel",
+    "map_slot": "highland-1",
+    "blue": "sonnet55",
+    "red": "sonnet"
+  },
+  {
+    "match_id": "duel-06-14-highland-2-0",
+    "pair": "duel-06-14-highland-2",
+    "league": "duel",
+    "map_slot": "highland-2",
+    "blue": "sonnet",
+    "red": "sonnet55"
+  },
+  {
+    "match_id": "duel-06-14-highland-2-1",
+    "pair": "duel-06-14-highland-2",
+    "league": "duel",
+    "map_slot": "highland-2",
+    "blue": "sonnet55",
+    "red": "sonnet"
+  },
+  {
+    "match_id": "duel-06-14-highland-3-0",
+    "pair": "duel-06-14-highland-3",
+    "league": "duel",
+    "map_slot": "highland-3",
+    "blue": "sonnet",
+    "red": "sonnet55"
+  },
+  {
+    "match_id": "duel-06-14-highland-3-1",
+    "pair": "duel-06-14-highland-3",
+    "league": "duel",
+    "map_slot": "highland-3",
+    "blue": "sonnet55",
+    "red": "sonnet"
+  },
+  {
+    "match_id": "duel-06-14-highland-4-0",
+    "pair": "duel-06-14-highland-4",
+    "league": "duel",
+    "map_slot": "highland-4",
+    "blue": "sonnet",
+    "red": "sonnet55"
+  },
+  {
+    "match_id": "duel-06-14-highland-4-1",
+    "pair": "duel-06-14-highland-4",
+    "league": "duel",
+    "map_slot": "highland-4",
+    "blue": "sonnet55",
+    "red": "sonnet"
+  },
+  {
+    "match_id": "duel-06-14-highland-5-0",
+    "pair": "duel-06-14-highland-5",
+    "league": "duel",
+    "map_slot": "highland-5",
+    "blue": "sonnet",
+    "red": "sonnet55"
+  },
+  {
+    "match_id": "duel-06-14-highland-5-1",
+    "pair": "duel-06-14-highland-5",
+    "league": "duel",
+    "map_slot": "highland-5",
+    "blue": "sonnet55",
+    "red": "sonnet"
+  },
+  {
+    "match_id": "duel-06-14-black_forest-1-0",
+    "pair": "duel-06-14-black_forest-1",
+    "league": "duel",
+    "map_slot": "black_forest-1",
+    "blue": "sonnet",
+    "red": "sonnet55"
+  },
+  {
+    "match_id": "duel-06-14-black_forest-1-1",
+    "pair": "duel-06-14-black_forest-1",
+    "league": "duel",
+    "map_slot": "black_forest-1",
+    "blue": "sonnet55",
+    "red": "sonnet"
+  },
+  {
+    "match_id": "duel-06-14-black_forest-2-0",
+    "pair": "duel-06-14-black_forest-2",
+    "league": "duel",
+    "map_slot": "black_forest-2",
+    "blue": "sonnet",
+    "red": "sonnet55"
+  },
+  {
+    "match_id": "duel-06-14-black_forest-2-1",
+    "pair": "duel-06-14-black_forest-2",
+    "league": "duel",
+    "map_slot": "black_forest-2",
+    "blue": "sonnet55",
+    "red": "sonnet"
+  },
+  {
+    "match_id": "duel-06-14-black_forest-3-0",
+    "pair": "duel-06-14-black_forest-3",
+    "league": "duel",
+    "map_slot": "black_forest-3",
+    "blue": "sonnet",
+    "red": "sonnet55"
+  },
+  {
+    "match_id": "duel-06-14-black_forest-3-1",
+    "pair": "duel-06-14-black_forest-3",
+    "league": "duel",
+    "map_slot": "black_forest-3",
+    "blue": "sonnet55",
+    "red": "sonnet"
+  },
+  {
+    "match_id": "duel-06-14-black_forest-4-0",
+    "pair": "duel-06-14-black_forest-4",
+    "league": "duel",
+    "map_slot": "black_forest-4",
+    "blue": "sonnet",
+    "red": "sonnet55"
+  },
+  {
+    "match_id": "duel-06-14-black_forest-4-1",
+    "pair": "duel-06-14-black_forest-4",
+    "league": "duel",
+    "map_slot": "black_forest-4",
+    "blue": "sonnet55",
+    "red": "sonnet"
+  },
+  {
+    "match_id": "duel-06-14-black_forest-5-0",
+    "pair": "duel-06-14-black_forest-5",
+    "league": "duel",
+    "map_slot": "black_forest-5",
+    "blue": "sonnet",
+    "red": "sonnet55"
+  },
+  {
+    "match_id": "duel-06-14-black_forest-5-1",
+    "pair": "duel-06-14-black_forest-5",
+    "league": "duel",
+    "map_slot": "black_forest-5",
+    "blue": "sonnet55",
+    "red": "sonnet"
+  },
+  {
+    "match_id": "duel-06-14-wetlands-1-0",
+    "pair": "duel-06-14-wetlands-1",
+    "league": "duel",
+    "map_slot": "wetlands-1",
+    "blue": "sonnet",
+    "red": "sonnet55"
+  },
+  {
+    "match_id": "duel-06-14-wetlands-1-1",
+    "pair": "duel-06-14-wetlands-1",
+    "league": "duel",
+    "map_slot": "wetlands-1",
+    "blue": "sonnet55",
+    "red": "sonnet"
+  },
+  {
+    "match_id": "duel-06-14-wetlands-2-0",
+    "pair": "duel-06-14-wetlands-2",
+    "league": "duel",
+    "map_slot": "wetlands-2",
+    "blue": "sonnet",
+    "red": "sonnet55"
+  },
+  {
+    "match_id": "duel-06-14-wetlands-2-1",
+    "pair": "duel-06-14-wetlands-2",
+    "league": "duel",
+    "map_slot": "wetlands-2",
+    "blue": "sonnet55",
+    "red": "sonnet"
+  },
+  {
+    "match_id": "duel-06-14-wetlands-3-0",
+    "pair": "duel-06-14-wetlands-3",
+    "league": "duel",
+    "map_slot": "wetlands-3",
+    "blue": "sonnet",
+    "red": "sonnet55"
+  },
+  {
+    "match_id": "duel-06-14-wetlands-3-1",
+    "pair": "duel-06-14-wetlands-3",
+    "league": "duel",
+    "map_slot": "wetlands-3",
+    "blue": "sonnet55",
+    "red": "sonnet"
+  },
+  {
+    "match_id": "duel-06-14-wetlands-4-0",
+    "pair": "duel-06-14-wetlands-4",
+    "league": "duel",
+    "map_slot": "wetlands-4",
+    "blue": "sonnet",
+    "red": "sonnet55"
+  },
+  {
+    "match_id": "duel-06-14-wetlands-4-1",
+    "pair": "duel-06-14-wetlands-4",
+    "league": "duel",
+    "map_slot": "wetlands-4",
+    "blue": "sonnet55",
+    "red": "sonnet"
+  },
+  {
+    "match_id": "duel-06-14-wetlands-5-0",
+    "pair": "duel-06-14-wetlands-5",
+    "league": "duel",
+    "map_slot": "wetlands-5",
+    "blue": "sonnet",
+    "red": "sonnet55"
+  },
+  {
+    "match_id": "duel-06-14-wetlands-5-1",
+    "pair": "duel-06-14-wetlands-5",
+    "league": "duel",
+    "map_slot": "wetlands-5",
+    "blue": "sonnet55",
+    "red": "sonnet"
+  },
+  {
+    "match_id": "duel-06-14-gold_rush-1-0",
+    "pair": "duel-06-14-gold_rush-1",
+    "league": "duel",
+    "map_slot": "gold_rush-1",
+    "blue": "sonnet",
+    "red": "sonnet55"
+  },
+  {
+    "match_id": "duel-06-14-gold_rush-1-1",
+    "pair": "duel-06-14-gold_rush-1",
+    "league": "duel",
+    "map_slot": "gold_rush-1",
+    "blue": "sonnet55",
+    "red": "sonnet"
+  },
+  {
+    "match_id": "duel-06-14-gold_rush-2-0",
+    "pair": "duel-06-14-gold_rush-2",
+    "league": "duel",
+    "map_slot": "gold_rush-2",
+    "blue": "sonnet",
+    "red": "sonnet55"
+  },
+  {
+    "match_id": "duel-06-14-gold_rush-2-1",
+    "pair": "duel-06-14-gold_rush-2",
+    "league": "duel",
+    "map_slot": "gold_rush-2",
+    "blue": "sonnet55",
+    "red": "sonnet"
+  },
+  {
+    "match_id": "duel-06-14-gold_rush-3-0",
+    "pair": "duel-06-14-gold_rush-3",
+    "league": "duel",
+    "map_slot": "gold_rush-3",
+    "blue": "sonnet",
+    "red": "sonnet55"
+  },
+  {
+    "match_id": "duel-06-14-gold_rush-3-1",
+    "pair": "duel-06-14-gold_rush-3",
+    "league": "duel",
+    "map_slot": "gold_rush-3",
+    "blue": "sonnet55",
+    "red": "sonnet"
+  },
+  {
+    "match_id": "duel-06-14-gold_rush-4-0",
+    "pair": "duel-06-14-gold_rush-4",
+    "league": "duel",
+    "map_slot": "gold_rush-4",
+    "blue": "sonnet",
+    "red": "sonnet55"
+  },
+  {
+    "match_id": "duel-06-14-gold_rush-4-1",
+    "pair": "duel-06-14-gold_rush-4",
+    "league": "duel",
+    "map_slot": "gold_rush-4",
+    "blue": "sonnet55",
+    "red": "sonnet"
+  },
+  {
+    "match_id": "duel-06-14-gold_rush-5-0",
+    "pair": "duel-06-14-gold_rush-5",
+    "league": "duel",
+    "map_slot": "gold_rush-5",
+    "blue": "sonnet",
+    "red": "sonnet55"
+  },
+  {
+    "match_id": "duel-06-14-gold_rush-5-1",
+    "pair": "duel-06-14-gold_rush-5",
+    "league": "duel",
+    "map_slot": "gold_rush-5",
+    "blue": "sonnet55",
+    "red": "sonnet"
+  },
+  {
+    "match_id": "duel-06-14-imperial_siege-1-0",
+    "pair": "duel-06-14-imperial_siege-1",
+    "league": "duel",
+    "map_slot": "imperial_siege-1",
+    "blue": "sonnet",
+    "red": "sonnet55"
+  },
+  {
+    "match_id": "duel-06-14-imperial_siege-1-1",
+    "pair": "duel-06-14-imperial_siege-1",
+    "league": "duel",
+    "map_slot": "imperial_siege-1",
+    "blue": "sonnet55",
+    "red": "sonnet"
+  },
+  {
+    "match_id": "duel-06-14-imperial_siege-2-0",
+    "pair": "duel-06-14-imperial_siege-2",
+    "league": "duel",
+    "map_slot": "imperial_siege-2",
+    "blue": "sonnet",
+    "red": "sonnet55"
+  },
+  {
+    "match_id": "duel-06-14-imperial_siege-2-1",
+    "pair": "duel-06-14-imperial_siege-2",
+    "league": "duel",
+    "map_slot": "imperial_siege-2",
+    "blue": "sonnet55",
+    "red": "sonnet"
+  },
+  {
+    "match_id": "duel-06-14-imperial_siege-3-0",
+    "pair": "duel-06-14-imperial_siege-3",
+    "league": "duel",
+    "map_slot": "imperial_siege-3",
+    "blue": "sonnet",
+    "red": "sonnet55"
+  },
+  {
+    "match_id": "duel-06-14-imperial_siege-3-1",
+    "pair": "duel-06-14-imperial_siege-3",
+    "league": "duel",
+    "map_slot": "imperial_siege-3",
+    "blue": "sonnet55",
+    "red": "sonnet"
+  },
+  {
+    "match_id": "duel-06-14-imperial_siege-4-0",
+    "pair": "duel-06-14-imperial_siege-4",
+    "league": "duel",
+    "map_slot": "imperial_siege-4",
+    "blue": "sonnet",
+    "red": "sonnet55"
+  },
+  {
+    "match_id": "duel-06-14-imperial_siege-4-1",
+    "pair": "duel-06-14-imperial_siege-4",
+    "league": "duel",
+    "map_slot": "imperial_siege-4",
+    "blue": "sonnet55",
+    "red": "sonnet"
+  },
+  {
+    "match_id": "duel-06-14-imperial_siege-5-0",
+    "pair": "duel-06-14-imperial_siege-5",
+    "league": "duel",
+    "map_slot": "imperial_siege-5",
+    "blue": "sonnet",
+    "red": "sonnet55"
+  },
+  {
+    "match_id": "duel-06-14-imperial_siege-5-1",
+    "pair": "duel-06-14-imperial_siege-5",
+    "league": "duel",
+    "map_slot": "imperial_siege-5",
+    "blue": "sonnet55",
+    "red": "sonnet"
+  }
+]

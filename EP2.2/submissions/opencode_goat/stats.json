@@ -1,0 +1,37 @@
+{
+  "seat": "opencode_goat",
+  "label": "DeepSeek V4.1 Flash · OpenCode × CCG",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "provider": "Command Code GOAT",
+  "client": "opencode",
+  "route": "goat",
+  "effort": "max",
+  "control": false,
+  "attempt": "0089",
+  "reason": "submitted",
+  "source_sha256": "6dd765f5fd0a6517023469d3162e228b1d2cc365da19de2738ae25d102fceaee",
+  "wasm_sha256": "96547b429945185ba5d8035fcf903e6ceb11d2fc459c397d30a660acfbbf7e63",
+  "task_sha256": "52b24a7b62f427c360a06cb4760c80271db26275be4d9958cefbff89eca2e198",
+  "submitted_seconds": 3610.143,
+  "save_count": 159,
+  "source_bytes": 54988,
+  "attempts": 89,
+  "valid_practices": 89,
+  "practice_wdl": {
+    "weak": [
+      7,
+      0,
+      2
+    ],
+    "strong": [
+      2,
+      0,
+      60
+    ],
+    "ffa": [
+      8,
+      0,
+      10
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "seat": "cc_xhigh",
+  "label": "Kimi K3.2 Flash · Claude Code · XHigh",
+  "model": "kimi-k3.2-flash",
+  "provider": "OpenDesign API",
+  "client": "claude",
+  "route": "opendesign",
+  "effort": "xhigh",
+  "control": false,
+  "attempt": "0097",
+  "reason": "submitted",
+  "source_sha256": "8605def2109efc8cde9e29beaa6268662a918cc0d407993ec33710d48131b062",
+  "wasm_sha256": "d9a46a2649d4a18e1c075dae51d9442194d122c9c4d7f400d6a9a4466a62fb0f",
+  "task_sha256": "52b24a7b62f427c360a06cb4760c80271db26275be4d9958cefbff89eca2e198",
+  "submitted_seconds": 3779.157,
+  "save_count": 205,
+  "source_bytes": 37781,
+  "attempts": 97,
+  "valid_practices": 94,
+  "practice_wdl": {
+    "weak": [
+      18,
+      0,
+      1
+    ],
+    "strong": [
+      0,
+      0,
+      55
+    ],
+    "ffa": [
+      6,
+      0,
+      14
+    ]
+  }
+}

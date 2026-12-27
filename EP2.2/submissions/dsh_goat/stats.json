@@ -1,0 +1,37 @@
+{
+  "seat": "dsh_goat",
+  "label": "DeepSeek V4.1 Flash · dsh × CCG",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "provider": "Command Code GOAT",
+  "client": "dsh",
+  "route": "goat",
+  "effort": "max",
+  "control": false,
+  "attempt": "0070",
+  "reason": "submitted",
+  "source_sha256": "141264467d3ead8196d3b20933b872d7a59caffb380619986bf1506720032266",
+  "wasm_sha256": "b3f908d6c70a72ad3977ed0ce3be48041904a7d1c908cb467b566318e130d660",
+  "task_sha256": "52b24a7b62f427c360a06cb4760c80271db26275be4d9958cefbff89eca2e198",
+  "submitted_seconds": 3610.252,
+  "save_count": 153,
+  "source_bytes": 54364,
+  "attempts": 70,
+  "valid_practices": 70,
+  "practice_wdl": {
+    "weak": [
+      8,
+      0,
+      0
+    ],
+    "strong": [
+      2,
+      0,
+      39
+    ],
+    "ffa": [
+      9,
+      0,
+      12
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "seat": "opencode_go",
+  "label": "DeepSeek V4.1 Flash · OpenCode × OCG",
+  "model": "deepseek-v4.1-flash",
+  "provider": "OpenCode Go",
+  "client": "opencode",
+  "route": "go",
+  "effort": "max",
+  "control": false,
+  "attempt": "0090",
+  "reason": "submitted",
+  "source_sha256": "5e9c9989717db6d98aca43b2e61c85c8ed540a4179b59b1ba795c30def41ad1b",
+  "wasm_sha256": "bb88fc8aa379144bbd09a7248c323a5a38925276634f45492f3677620fa89cdc",
+  "task_sha256": "52b24a7b62f427c360a06cb4760c80271db26275be4d9958cefbff89eca2e198",
+  "submitted_seconds": 3622.013,
+  "save_count": 98,
+  "source_bytes": 46058,
+  "attempts": 90,
+  "valid_practices": 90,
+  "practice_wdl": {
+    "weak": [
+      9,
+      0,
+      1
+    ],
+    "strong": [
+      26,
+      0,
+      37
+    ],
+    "ffa": [
+      11,
+      0,
+      6
+    ]
+  }
+}

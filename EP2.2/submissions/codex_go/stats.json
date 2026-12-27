@@ -1,0 +1,37 @@
+{
+  "seat": "codex_go",
+  "label": "DeepSeek V4.1 Flash · Codex CLI × OCG",
+  "model": "deepseek-v4.1-flash",
+  "provider": "OpenCode Go",
+  "client": "codex",
+  "route": "go",
+  "effort": "max",
+  "control": false,
+  "attempt": "0074",
+  "reason": "submitted",
+  "source_sha256": "3ecd0113150de4f01cd09fa3e166bc66593feeb72072c61dad35da4d28f1c171",
+  "wasm_sha256": "3ee26931a32350caa6bb28f443a4a55c7139c525baaca7f15b506be2d91b877b",
+  "task_sha256": "52b24a7b62f427c360a06cb4760c80271db26275be4d9958cefbff89eca2e198",
+  "submitted_seconds": 4001.12,
+  "save_count": 119,
+  "source_bytes": 66774,
+  "attempts": 74,
+  "valid_practices": 74,
+  "practice_wdl": {
+    "weak": [
+      7,
+      0,
+      0
+    ],
+    "strong": [
+      12,
+      0,
+      47
+    ],
+    "ffa": [
+      4,
+      0,
+      4
+    ]
+  }
+}

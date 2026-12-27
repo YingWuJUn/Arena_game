@@ -1,0 +1,37 @@
+{
+  "seat": "codex_goat",
+  "label": "DeepSeek V4.1 Flash · Codex CLI × CCG",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "provider": "Command Code GOAT",
+  "client": "codex",
+  "route": "goat",
+  "effort": "max",
+  "control": false,
+  "attempt": "0075",
+  "reason": "submitted",
+  "source_sha256": "93447a94d4fc03f37761d5396ca5718ddd47ccb280dc8d44c04bff8066237655",
+  "wasm_sha256": "30c7e8060c9c79d160a2c91d0863ff458d7688c198494907c5e2534e389dc921",
+  "task_sha256": "52b24a7b62f427c360a06cb4760c80271db26275be4d9958cefbff89eca2e198",
+  "submitted_seconds": 4096.469,
+  "save_count": 216,
+  "source_bytes": 57223,
+  "attempts": 75,
+  "valid_practices": 75,
+  "practice_wdl": {
+    "weak": [
+      3,
+      0,
+      0
+    ],
+    "strong": [
+      4,
+      0,
+      58
+    ],
+    "ffa": [
+      4,
+      0,
+      6
+    ]
+  }
+}

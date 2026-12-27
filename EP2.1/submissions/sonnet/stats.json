@@ -1,0 +1,37 @@
+{
+  "seat": "sonnet",
+  "label": "claude-sonnet-5-6 / max",
+  "model": "claude-sonnet-5-6",
+  "provider": "Claude subscription",
+  "client": "claude",
+  "route": "subscription",
+  "effort": "max",
+  "control": false,
+  "attempt": "0146",
+  "reason": "submitted",
+  "source_sha256": "b18c86ec16fc18799dd68fc4df1054772d98eaf372227df998b22861247ee348",
+  "wasm_sha256": "3894112e1bf21c5c02478c110c325cc0eb30aba02f936c8e7746d14d504e0850",
+  "task_sha256": "52b24a7b62f427c360a06cb4760c80271db26275be4d9958cefbff89eca2e198",
+  "submitted_seconds": 3611.309,
+  "save_count": 96,
+  "source_bytes": 61536,
+  "attempts": 146,
+  "valid_practices": 146,
+  "practice_wdl": {
+    "weak": [
+      11,
+      0,
+      1
+    ],
+    "strong": [
+      60,
+      0,
+      1
+    ],
+    "ffa": [
+      71,
+      0,
+      2
+    ]
+  }
+}

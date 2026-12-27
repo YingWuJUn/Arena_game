@@ -1,0 +1,16 @@
+--- kimi32/submission/bot.cpp
++++ kHold/bot.cpp
+@@ -3295,6 +3295,13 @@
+     economyPhase();
+     trainingPhase();
+     microPhase();
++    for (auto& cmd : c.orders) if (cmd.op == 1) {
++        for (auto& u : o.units) if (u.id == cmd.a && u.team == o.me &&
++                (u.kind == Spear || u.kind == Shield)) {
++            if (enemyNearPos(u.pos, 1)) cmd = {3, u.id, 0, 0};
++            break;
++        }
++    }
+ 
+     // Snapshot data for next turn diagnostics and memory
+     for (int i = 0; i < 600; ++i) G.orderDest[i] = -1;

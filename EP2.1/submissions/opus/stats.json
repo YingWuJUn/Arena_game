@@ -1,0 +1,37 @@
+{
+  "seat": "opus",
+  "label": "claude-opus-5-6 / max",
+  "model": "claude-opus-5-6",
+  "provider": "Claude subscription",
+  "client": "claude",
+  "route": "subscription",
+  "effort": "max",
+  "control": false,
+  "attempt": "0171",
+  "reason": "submitted",
+  "source_sha256": "b9e977d5e2df7a55beaac1c24a74d36c98faa1cb91ad57c7a6d29aac218b6837",
+  "wasm_sha256": "7502d9d488587493e0a21009ef9a1453f404d5df8082ca379cfe8042e09aeee1",
+  "task_sha256": "52b24a7b62f427c360a06cb4760c80271db26275be4d9958cefbff89eca2e198",
+  "submitted_seconds": 3858.821,
+  "save_count": 242,
+  "source_bytes": 79033,
+  "attempts": 171,
+  "valid_practices": 169,
+  "practice_wdl": {
+    "weak": [
+      106,
+      0,
+      0
+    ],
+    "strong": [
+      32,
+      0,
+      1
+    ],
+    "ffa": [
+      28,
+      0,
+      2
+    ]
+  }
+}

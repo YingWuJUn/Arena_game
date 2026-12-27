@@ -1,0 +1,8 @@
+{
+  "tag": "oSpend",
+  "seat": "opencode_go",
+  "base": "5e9c9989717db6d98aca43b2e61c85c8ed540a4179b59b1ba795c30def41ad1b",
+  "source": "a2565c8cb4b206435582273299692b9e1401aaed3be4c4cac18b42c139b98f7d",
+  "binary": "4d658103bd3cdb65f86e73332b0f98c60149e283409a70df3a4cd86923761d24",
+  "diff": "--- opencode_go/submission/bot.cpp\n+++ oSpend/bot.cpp\n@@ -772,7 +772,6 @@\n                              money >= 300);\n             if (trebTurn && canTrainKind(Trebuchet)) k = Trebuchet;\n             if (!canTrainKind(k)) {\n-                if (prices[k] >= 85 && money < prices[k]) break;\n                 int maxPrice = money - buildReserveNeed;\n                 if (fieldCount >= minArmy) maxPrice = std::min(maxPrice, money - reserve);\n                 maxPrice = std::min(maxPrice, money);\n"
+}

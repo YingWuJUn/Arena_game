@@ -1,0 +1,8 @@
+{
+  "tag": "dBank",
+  "seat": "dsh_official",
+  "base": "424a7849ad2775471b513c12dc549c458235a86b33b98c93b19862c3951caf7f",
+  "source": "1380482304f169d59c417d1c4dfdf23bc41b54a34c96eb2c11ae6116aed7246d",
+  "binary": "01153edc9f8bddf684ffbad7c6813e0e62f1474f1bcf7e1337d1b2045843f7cb",
+  "diff": "--- dsh_official/submission/bot.cpp\n+++ dBank/bot.cpp\n@@ -476,7 +476,6 @@\n         if (k < 0 || k > arena::Trebuchet) continue;\n         if (want[k] <= 0.0f) continue;\n         if (!o.unlocked(k)) continue;\n-        if (budget >= 0 && arena::prices[k] > budget) continue;\n         float ratio = ((float)a.ownCounts[k] + 0.35f) / want[k];\n         int jitter = ((o.round * 31 + k * 17) % 100);\n         ratio += jitter * 0.0005f;\n"
+}

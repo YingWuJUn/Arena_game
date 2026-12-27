@@ -1,0 +1,37 @@
+{
+  "seat": "cc_medium",
+  "label": "Kimi K3.2 Flash · Claude Code · Medium",
+  "model": "kimi-k3.2-flash",
+  "provider": "OpenDesign API",
+  "client": "claude",
+  "route": "opendesign",
+  "effort": "medium",
+  "control": false,
+  "attempt": "0147",
+  "reason": "submitted",
+  "source_sha256": "383e6f367063c8deedffb034945cc08ce20a009f6b7da2819f08dd7abfee8019",
+  "wasm_sha256": "0db23d1aef37e6bf38d425fad1877a994f504258e2c317b67404721840f49263",
+  "task_sha256": "52b24a7b62f427c360a06cb4760c80271db26275be4d9958cefbff89eca2e198",
+  "submitted_seconds": 3627.347,
+  "save_count": 290,
+  "source_bytes": 60458,
+  "attempts": 147,
+  "valid_practices": 143,
+  "practice_wdl": {
+    "weak": [
+      6,
+      0,
+      1
+    ],
+    "strong": [
+      7,
+      0,
+      105
+    ],
+    "ffa": [
+      9,
+      0,
+      15
+    ]
+  }
+}

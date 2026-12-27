@@ -1,0 +1,29 @@
+--- dsh_goat/submission/bot.cpp
++++ gCycle/bot.cpp
+@@ -175,7 +175,7 @@
+     return 0;
+ }
+ 
+-int choose_train_kind(const arena::Obs& o, int army, int cycle) {
++int choose_train_kind(const arena::Obs& o, int army, int cycle, bool ready) {
+     int medics = count_own_kind(o, arena::Medic);
+     int sappers = count_own_kind(o, arena::Sapper);
+     int e_arch = count_enemy_kind(o, arena::Archer) + count_enemy_kind(o, arena::Rider) +
+@@ -187,7 +187,7 @@
+     bool heavy_knight = (e_knight >= 3 && e_knight * 2 >= e_arch);
+     bool heavy_arch = (e_arch >= 4 && e_arch >= e_melee * 2 && !heavy_knight);
+ 
+-    if (army >= 7 && medics < std::min(4, (army + 5) / 8)) return arena::Medic;
++    if (ready && army >= 7 && medics < std::min(4, (army + 5) / 8)) return arena::Medic;
+     if (army >= 12 && sappers < (o.age >= 3 ? 2 : (o.age == 2 ? 2 : 1))) return arena::Sapper;
+ 
+     if (o.age >= 3 && (o.mask & (1 << arena::Powder))) {
+@@ -666,7 +666,7 @@
+             k = arena::Scout;
+             scout_order = true;
+         } else {
+-            k = choose_train_kind(o, pop_local, g_train_cycle);
++            k = choose_train_kind(o, pop_local, g_train_cycle, o.round - g_last_medic_round >= 12);
+         }
+         if (!scout_order) {
+             if (k == arena::Medic) {

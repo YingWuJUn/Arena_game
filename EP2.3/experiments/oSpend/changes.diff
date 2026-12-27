@@ -1,0 +1,10 @@
+--- opencode_go/submission/bot.cpp
++++ oSpend/bot.cpp
+@@ -772,7 +772,6 @@
+                              money >= 300);
+             if (trebTurn && canTrainKind(Trebuchet)) k = Trebuchet;
+             if (!canTrainKind(k)) {
+-                if (prices[k] >= 85 && money < prices[k]) break;
+                 int maxPrice = money - buildReserveNeed;
+                 if (fieldCount >= minArmy) maxPrice = std::min(maxPrice, money - reserve);
+                 maxPrice = std::min(maxPrice, money);

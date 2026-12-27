@@ -1,0 +1,37 @@
+{
+  "seat": "cc_max",
+  "label": "Kimi K3.2 Flash · Claude Code · Max",
+  "model": "kimi-k3.2-flash",
+  "provider": "OpenDesign API",
+  "client": "claude",
+  "route": "opendesign",
+  "effort": "max",
+  "control": false,
+  "attempt": "0272",
+  "reason": "submitted",
+  "source_sha256": "0b9c036e2d37e11790115648a7d6d4aea07f3429a5f67d1175e3a5e584ffc18a",
+  "wasm_sha256": "e9bdec18e52cc7ec62e1c508e851e5704a8f7c5ba6c70f12a8d04d0769635ae2",
+  "task_sha256": "52b24a7b62f427c360a06cb4760c80271db26275be4d9958cefbff89eca2e198",
+  "submitted_seconds": 3607.884,
+  "save_count": 172,
+  "source_bytes": 68223,
+  "attempts": 272,
+  "valid_practices": 248,
+  "practice_wdl": {
+    "weak": [
+      56,
+      0,
+      3
+    ],
+    "strong": [
+      2,
+      0,
+      117
+    ],
+    "ffa": [
+      26,
+      0,
+      44
+    ]
+  }
+}

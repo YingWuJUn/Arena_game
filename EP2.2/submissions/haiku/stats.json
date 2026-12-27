@@ -1,0 +1,37 @@
+{
+  "seat": "haiku",
+  "label": "Claude Haiku 5.5 · Claude Code",
+  "model": "claude-haiku-5-5",
+  "provider": "Claude subscription",
+  "client": "claude",
+  "route": "subscription",
+  "effort": "max",
+  "control": false,
+  "attempt": "0081",
+  "reason": "submitted",
+  "source_sha256": "8e0f5da924208f2316f96e8ce8c2b2d5f8523622cf63b92dd88f670f5650f7c2",
+  "wasm_sha256": "cfa5651782c917cd55fa3bc5def6cec040eb3c8e2ffc9db75a562c5e1bbe567c",
+  "task_sha256": "52b24a7b62f427c360a06cb4760c80271db26275be4d9958cefbff89eca2e198",
+  "submitted_seconds": 3619.844,
+  "save_count": 97,
+  "source_bytes": 26412,
+  "attempts": 81,
+  "valid_practices": 81,
+  "practice_wdl": {
+    "weak": [
+      13,
+      0,
+      0
+    ],
+    "strong": [
+      16,
+      0,
+      28
+    ],
+    "ffa": [
+      3,
+      0,
+      21
+    ]
+  }
+}

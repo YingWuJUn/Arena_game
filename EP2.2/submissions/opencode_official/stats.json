@@ -1,0 +1,37 @@
+{
+  "seat": "opencode_official",
+  "label": "DeepSeek V4.1 Flash · OpenCode × 官方 API",
+  "model": "deepseek-flash",
+  "provider": "DeepSeek official API",
+  "client": "opencode",
+  "route": "official",
+  "effort": "max",
+  "control": false,
+  "attempt": "0134",
+  "reason": "submitted",
+  "source_sha256": "2d54c7e69939e1cab055ee4c8c39aa3d6cf70605791373aa543de1c2f2a2e997",
+  "wasm_sha256": "954d42a2555756f432791d52c6d3a5d7bdc2b304cd1963b0cc2fe5ada3cab242",
+  "task_sha256": "52b24a7b62f427c360a06cb4760c80271db26275be4d9958cefbff89eca2e198",
+  "submitted_seconds": 3607.71,
+  "save_count": 209,
+  "source_bytes": 51017,
+  "attempts": 134,
+  "valid_practices": 114,
+  "practice_wdl": {
+    "weak": [
+      9,
+      0,
+      8
+    ],
+    "strong": [
+      11,
+      0,
+      72
+    ],
+    "ffa": [
+      7,
+      0,
+      7
+    ]
+  }
+}

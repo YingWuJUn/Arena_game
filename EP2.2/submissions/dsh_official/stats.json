@@ -1,0 +1,37 @@
+{
+  "seat": "dsh_official",
+  "label": "DeepSeek V4.1 Flash · dsh × 官方 API",
+  "model": "deepseek-flash",
+  "provider": "DeepSeek official API",
+  "client": "dsh",
+  "route": "official",
+  "effort": "max",
+  "control": false,
+  "attempt": "0074",
+  "reason": "submitted",
+  "source_sha256": "424a7849ad2775471b513c12dc549c458235a86b33b98c93b19862c3951caf7f",
+  "wasm_sha256": "e8bdd9c4757a7d115223fe957f817b9ba296e098d8b45d456992fa2f53cb4764",
+  "task_sha256": "52b24a7b62f427c360a06cb4760c80271db26275be4d9958cefbff89eca2e198",
+  "submitted_seconds": 3608.249,
+  "save_count": 138,
+  "source_bytes": 62398,
+  "attempts": 74,
+  "valid_practices": 74,
+  "practice_wdl": {
+    "weak": [
+      5,
+      0,
+      0
+    ],
+    "strong": [
+      12,
+      0,
+      44
+    ],
+    "ffa": [
+      6,
+      0,
+      7
+    ]
+  }
+}

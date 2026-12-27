@@ -1,0 +1,554 @@
+{
+  "bt": {
+    "astra": 1679.7369207951374,
+    "sol": 1539.8111504043088,
+    "terra": 619.6866786926503,
+    "mythos": 1058.2729873841718,
+    "opus": 1644.9818700300207,
+    "sonnet": 1140.2785159487016,
+    "carbon": 1204.266062741887,
+    "neon": 1091.0801978486386,
+    "helium": 960.9758992600647,
+    "deepseek": 515.897919153396,
+    "kimi": 490.9104171680083,
+    "crux": 54.101380573015376
+  },
+  "duel": {
+    "astra": [
+      616,
+      0,
+      44
+    ],
+    "sol": [
+      565,
+      0,
+      95
+    ],
+    "terra": [
+      152,
+      0,
+      508
+    ],
+    "mythos": [
+      343,
+      0,
+      317
+    ],
+    "opus": [
+      604,
+      0,
+      56
+    ],
+    "sonnet": [
+      388,
+      0,
+      272
+    ],
+    "carbon": [
+      422,
+      0,
+      238
+    ],
+    "neon": [
+      361,
+      0,
+      299
+    ],
+    "helium": [
+      292,
+      0,
+      368
+    ],
+    "deepseek": [
+      113,
+      0,
+      547
+    ],
+    "kimi": [
+      104,
+      0,
+      556
+    ],
+    "crux": [
+      0,
+      0,
+      660
+    ]
+  },
+  "by_map": {
+    "astra": {
+      "arabia": [
+        108,
+        0,
+        2
+      ],
+      "highland": [
+        106,
+        0,
+        4
+      ],
+      "black_forest": [
+        104,
+        0,
+        6
+      ],
+      "wetlands": [
+        105,
+        0,
+        5
+      ],
+      "gold_rush": [
+        109,
+        0,
+        1
+      ],
+      "imperial_siege": [
+        84,
+        0,
+        26
+      ]
+    },
+    "sol": {
+      "arabia": [
+        94,
+        0,
+        16
+      ],
+      "highland": [
+        93,
+        0,
+        17
+      ],
+      "black_forest": [
+        93,
+        0,
+        17
+      ],
+      "wetlands": [
+        91,
+        0,
+        19
+      ],
+      "gold_rush": [
+        90,
+        0,
+        20
+      ],
+      "imperial_siege": [
+        104,
+        0,
+        6
+      ]
+    },
+    "terra": {
+      "arabia": [
+        22,
+        0,
+        88
+      ],
+      "highland": [
+        26,
+        0,
+        84
+      ],
+      "black_forest": [
+        19,
+        0,
+        91
+      ],
+      "wetlands": [
+        25,
+        0,
+        85
+      ],
+      "gold_rush": [
+        28,
+        0,
+        82
+      ],
+      "imperial_siege": [
+        32,
+        0,
+        78
+      ]
+    },
+    "mythos": {
+      "arabia": [
+        52,
+        0,
+        58
+      ],
+      "highland": [
+        54,
+        0,
+        56
+      ],
+      "black_forest": [
+        55,
+        0,
+        55
+      ],
+      "wetlands": [
+        56,
+        0,
+        54
+      ],
+      "gold_rush": [
+        69,
+        0,
+        41
+      ],
+      "imperial_siege": [
+        57,
+        0,
+        53
+      ]
+    },
+    "opus": {
+      "arabia": [
+        97,
+        0,
+        13
+      ],
+      "highland": [
+        99,
+        0,
+        11
+      ],
+      "black_forest": [
+        103,
+        0,
+        7
+      ],
+      "wetlands": [
+        101,
+        0,
+        9
+      ],
+      "gold_rush": [
+        101,
+        0,
+        9
+      ],
+      "imperial_siege": [
+        103,
+        0,
+        7
+      ]
+    },
+    "sonnet": {
+      "arabia": [
+        68,
+        0,
+        42
+      ],
+      "highland": [
+        65,
+        0,
+        45
+      ],
+      "black_forest": [
+        65,
+        0,
+        45
+      ],
+      "wetlands": [
+        65,
+        0,
+        45
+      ],
+      "gold_rush": [
+        59,
+        0,
+        51
+      ],
+      "imperial_siege": [
+        66,
+        0,
+        44
+      ]
+    },
+    "carbon": {
+      "arabia": [
+        78,
+        0,
+        32
+      ],
+      "highland": [
+        79,
+        0,
+        31
+      ],
+      "black_forest": [
+        71,
+        0,
+        39
+      ],
+      "wetlands": [
+        79,
+        0,
+        31
+      ],
+      "gold_rush": [
+        72,
+        0,
+        38
+      ],
+      "imperial_siege": [
+        43,
+        0,
+        67
+      ]
+    },
+    "neon": {
+      "arabia": [
+        54,
+        0,
+        56
+      ],
+      "highland": [
+        56,
+        0,
+        54
+      ],
+      "black_forest": [
+        62,
+        0,
+        48
+      ],
+      "wetlands": [
+        53,
+        0,
+        57
+      ],
+      "gold_rush": [
+        50,
+        0,
+        60
+      ],
+      "imperial_siege": [
+        86,
+        0,
+        24
+      ]
+    },
+    "helium": {
+      "arabia": [
+        49,
+        0,
+        61
+      ],
+      "highland": [
+        48,
+        0,
+        62
+      ],
+      "black_forest": [
+        47,
+        0,
+        63
+      ],
+      "wetlands": [
+        50,
+        0,
+        60
+      ],
+      "gold_rush": [
+        50,
+        0,
+        60
+      ],
+      "imperial_siege": [
+        48,
+        0,
+        62
+      ]
+    },
+    "deepseek": {
+      "arabia": [
+        20,
+        0,
+        90
+      ],
+      "highland": [
+        20,
+        0,
+        90
+      ],
+      "black_forest": [
+        18,
+        0,
+        92
+      ],
+      "wetlands": [
+        18,
+        0,
+        92
+      ],
+      "gold_rush": [
+        20,
+        0,
+        90
+      ],
+      "imperial_siege": [
+        17,
+        0,
+        93
+      ]
+    },
+    "kimi": {
+      "arabia": [
+        18,
+        0,
+        92
+      ],
+      "highland": [
+        14,
+        0,
+        96
+      ],
+      "black_forest": [
+        23,
+        0,
+        87
+      ],
+      "wetlands": [
+        17,
+        0,
+        93
+      ],
+      "gold_rush": [
+        12,
+        0,
+        98
+      ],
+      "imperial_siege": [
+        20,
+        0,
+        90
+      ]
+    },
+    "crux": {
+      "arabia": [
+        0,
+        0,
+        110
+      ],
+      "highland": [
+        0,
+        0,
+        110
+      ],
+      "black_forest": [
+        0,
+        0,
+        110
+      ],
+      "wetlands": [
+        0,
+        0,
+        110
+      ],
+      "gold_rush": [
+        0,
+        0,
+        110
+      ],
+      "imperial_siege": [
+        0,
+        0,
+        110
+      ]
+    }
+  },
+  "ffa": {
+    "astra": [
+      453,
+      0,
+      207
+    ],
+    "sol": [
+      368,
+      0,
+      292
+    ],
+    "terra": [
+      43,
+      0,
+      617
+    ],
+    "mythos": [
+      107,
+      0,
+      553
+    ],
+    "opus": [
+      127,
+      0,
+      533
+    ],
+    "sonnet": [
+      379,
+      0,
+      281
+    ],
+    "carbon": [
+      235,
+      0,
+      425
+    ],
+    "neon": [
+      77,
+      0,
+      583
+    ],
+    "helium": [
+      167,
+      0,
+      493
+    ],
+    "deepseek": [
+      7,
+      0,
+      653
+    ],
+    "kimi": [
+      17,
+      0,
+      643
+    ],
+    "crux": [
+      0,
+      0,
+      660
+    ]
+  },
+  "forfeits": {
+    "astra": 0,
+    "sol": 0,
+    "terra": 0,
+    "mythos": 0,
+    "opus": 0,
+    "sonnet": 0,
+    "carbon": 6,
+    "neon": 0,
+    "helium": 0,
+    "deepseek": 0,
+    "kimi": 0,
+    "crux": 0
+  },
+  "members": [
+    "astra",
+    "sol",
+    "terra",
+    "mythos",
+    "opus",
+    "sonnet",
+    "carbon",
+    "neon",
+    "helium",
+    "deepseek",
+    "kimi",
+    "crux"
+  ]
+}

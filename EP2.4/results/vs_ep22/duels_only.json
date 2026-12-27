@@ -1,0 +1,2763 @@
+{
+  "order": [
+    "helium",
+    "cc_high",
+    "opencode_go",
+    "claude_go",
+    "dsh_go",
+    "flashfast",
+    "haiku",
+    "codex_go",
+    "dsh_official",
+    "opencode_official",
+    "cc_max",
+    "claude_official",
+    "codex_official",
+    "opencode_goat",
+    "codex_goat",
+    "dsh_goat",
+    "luna",
+    "kimi32",
+    "kc_high"
+  ],
+  "rows": {
+    "opencode_official": {
+      "name": "OpenCode × 官方 API",
+      "bt": 900.743425366018,
+      "a": 33.30840361092428,
+      "b": 33.30840361092428,
+      "score": 33.30840361092428,
+      "duel": [
+        485,
+        0,
+        595
+      ],
+      "ffa": [
+        0,
+        0,
+        0
+      ],
+      "ffa_rate": 0.0,
+      "forfeits": 0,
+      "skipped": 16,
+      "maps": {
+        "arabia": [
+          93,
+          0,
+          87
+        ],
+        "highland": [
+          80,
+          0,
+          100
+        ],
+        "black_forest": [
+          111,
+          0,
+          69
+        ],
+        "wetlands": [
+          92,
+          0,
+          88
+        ],
+        "gold_rush": [
+          73,
+          0,
+          107
+        ],
+        "imperial_siege": [
+          36,
+          0,
+          144
+        ]
+      }
+    },
+    "opencode_goat": {
+      "name": "OpenCode × GOAT",
+      "bt": 749.4941581127069,
+      "a": 22.081619892350616,
+      "b": 22.081619892350616,
+      "score": 22.081619892350616,
+      "duel": [
+        339,
+        1,
+        740
+      ],
+      "ffa": [
+        0,
+        0,
+        0
+      ],
+      "ffa_rate": 0.0,
+      "forfeits": 0,
+      "skipped": 10,
+      "maps": {
+        "arabia": [
+          53,
+          0,
+          127
+        ],
+        "highland": [
+          61,
+          1,
+          118
+        ],
+        "black_forest": [
+          62,
+          0,
+          118
+        ],
+        "wetlands": [
+          54,
+          0,
+          126
+        ],
+        "gold_rush": [
+          59,
+          0,
+          121
+        ],
+        "imperial_siege": [
+          50,
+          0,
+          130
+        ]
+      }
+    },
+    "opencode_go": {
+      "name": "OpenCode × Go",
+      "bt": 1448.1337529572293,
+      "a": 73.93956122978003,
+      "b": 73.93956122978003,
+      "score": 73.93956122978003,
+      "duel": [
+        902,
+        0,
+        178
+      ],
+      "ffa": [
+        0,
+        0,
+        0
+      ],
+      "ffa_rate": 0.0,
+      "forfeits": 0,
+      "skipped": 5,
+      "maps": {
+        "arabia": [
+          154,
+          0,
+          26
+        ],
+        "highland": [
+          149,
+          0,
+          31
+        ],
+        "black_forest": [
+          140,
+          0,
+          40
+        ],
+        "wetlands": [
+          153,
+          0,
+          27
+        ],
+        "gold_rush": [
+          150,
+          0,
+          30
+        ],
+        "imperial_siege": [
+          156,
+          0,
+          24
+        ]
+      }
+    },
+    "codex_official": {
+      "name": "Codex CLI × 官方 API",
+      "bt": 823.8059119266313,
+      "a": 27.597560583947963,
+      "b": 27.597560583947963,
+      "score": 27.597560583947963,
+      "duel": [
+        411,
+        0,
+        669
+      ],
+      "ffa": [
+        0,
+        0,
+        0
+      ],
+      "ffa_rate": 0.0,
+      "forfeits": 0,
+      "skipped": 10,
+      "maps": {
+        "arabia": [
+          68,
+          0,
+          112
+        ],
+        "highland": [
+          67,
+          0,
+          113
+        ],
+        "black_forest": [
+          71,
+          0,
+          109
+        ],
+        "wetlands": [
+          76,
+          0,
+          104
+        ],
+        "gold_rush": [
+          61,
+          0,
+          119
+        ],
+        "imperial_siege": [
+          68,
+          0,
+          112
+        ]
+      }
+    },
+    "codex_goat": {
+      "name": "Codex CLI × GOAT",
+      "bt": 631.28924156688,
+      "a": 13.30762014589566,
+      "b": 13.30762014589566,
+      "score": 13.30762014589566,
+      "duel": [
+        232,
+        0,
+        848
+      ],
+      "ffa": [
+        0,
+        0,
+        0
+      ],
+      "ffa_rate": 0.0,
+      "forfeits": 0,
+      "skipped": 4,
+      "maps": {
+        "arabia": [
+          47,
+          0,
+          133
+        ],
+        "highland": [
+          45,
+          0,
+          135
+        ],
+        "black_forest": [
+          40,
+          0,
+          140
+        ],
+        "wetlands": [
+          43,
+          0,
+          137
+        ],
+        "gold_rush": [
+          51,
+          0,
+          129
+        ],
+        "imperial_siege": [
+          6,
+          0,
+          174
+        ]
+      }
+    },
+    "codex_go": {
+      "name": "Codex CLI × Go",
+      "bt": 1012.2859318516303,
+      "a": 41.587872453866105,
+      "b": 41.587872453866105,
+      "score": 41.587872453866105,
+      "duel": [
+        586,
+        0,
+        494
+      ],
+      "ffa": [
+        0,
+        0,
+        0
+      ],
+      "ffa_rate": 0.0,
+      "forfeits": 0,
+      "skipped": 8,
+      "maps": {
+        "arabia": [
+          97,
+          0,
+          83
+        ],
+        "highland": [
+          96,
+          0,
+          84
+        ],
+        "black_forest": [
+          94,
+          0,
+          86
+        ],
+        "wetlands": [
+          91,
+          0,
+          89
+        ],
+        "gold_rush": [
+          103,
+          0,
+          77
+        ],
+        "imperial_siege": [
+          105,
+          0,
+          75
+        ]
+      }
+    },
+    "claude_official": {
+      "name": "Claude Code × 官方 API",
+      "bt": 857.9119249828686,
+      "a": 30.12914859781878,
+      "b": 30.12914859781878,
+      "score": 30.12914859781878,
+      "duel": [
+        444,
+        0,
+        636
+      ],
+      "ffa": [
+        0,
+        0,
+        0
+      ],
+      "ffa_rate": 0.0,
+      "forfeits": 0,
+      "skipped": 4,
+      "maps": {
+        "arabia": [
+          69,
+          0,
+          111
+        ],
+        "highland": [
+          91,
+          0,
+          89
+        ],
+        "black_forest": [
+          61,
+          0,
+          119
+        ],
+        "wetlands": [
+          63,
+          0,
+          117
+        ],
+        "gold_rush": [
+          76,
+          0,
+          104
+        ],
+        "imperial_siege": [
+          84,
+          0,
+          96
+        ]
+      }
+    },
+    "claude_go": {
+      "name": "Claude Code × Go",
+      "bt": 1361.6686685566372,
+      "a": 67.52151491853473,
+      "b": 67.52151491853473,
+      "score": 67.52151491853473,
+      "duel": [
+        847,
+        0,
+        233
+      ],
+      "ffa": [
+        0,
+        0,
+        0
+      ],
+      "ffa_rate": 0.0,
+      "forfeits": 0,
+      "skipped": 10,
+      "maps": {
+        "arabia": [
+          133,
+          0,
+          47
+        ],
+        "highland": [
+          147,
+          0,
+          33
+        ],
+        "black_forest": [
+          151,
+          0,
+          29
+        ],
+        "wetlands": [
+          140,
+          0,
+          40
+        ],
+        "gold_rush": [
+          139,
+          0,
+          41
+        ],
+        "imperial_siege": [
+          137,
+          0,
+          43
+        ]
+      }
+    },
+    "dsh_official": {
+      "name": "dsh × 官方 API",
+      "bt": 908.678470338774,
+      "a": 33.89739842276088,
+      "b": 33.89739842276088,
+      "score": 33.89739842276088,
+      "duel": [
+        492,
+        1,
+        587
+      ],
+      "ffa": [
+        0,
+        0,
+        0
+      ],
+      "ffa_rate": 0.0,
+      "forfeits": 0,
+      "skipped": 44,
+      "maps": {
+        "arabia": [
+          76,
+          0,
+          104
+        ],
+        "highland": [
+          86,
+          1,
+          93
+        ],
+        "black_forest": [
+          94,
+          0,
+          86
+        ],
+        "wetlands": [
+          78,
+          0,
+          102
+        ],
+        "gold_rush": [
+          75,
+          0,
+          105
+        ],
+        "imperial_siege": [
+          83,
+          0,
+          97
+        ]
+      }
+    },
+    "dsh_goat": {
+      "name": "dsh × GOAT",
+      "bt": 628.9588509909631,
+      "a": 13.134642177468189,
+      "b": 13.134642177468189,
+      "score": 13.134642177468189,
+      "duel": [
+        230,
+        0,
+        850
+      ],
+      "ffa": [
+        0,
+        0,
+        0
+      ],
+      "ffa_rate": 0.0,
+      "forfeits": 0,
+      "skipped": 63,
+      "maps": {
+        "arabia": [
+          33,
+          0,
+          147
+        ],
+        "highland": [
+          30,
+          0,
+          150
+        ],
+        "black_forest": [
+          33,
+          0,
+          147
+        ],
+        "wetlands": [
+          41,
+          0,
+          139
+        ],
+        "gold_rush": [
+          24,
+          0,
+          156
+        ],
+        "imperial_siege": [
+          69,
+          0,
+          111
+        ]
+      }
+    },
+    "dsh_go": {
+      "name": "dsh × Go",
+      "bt": 1343.8706302749765,
+      "a": 66.2004194181615,
+      "b": 66.2004194181615,
+      "score": 66.2004194181615,
+      "duel": [
+        835,
+        0,
+        245
+      ],
+      "ffa": [
+        0,
+        0,
+        0
+      ],
+      "ffa_rate": 0.0,
+      "forfeits": 2,
+      "skipped": 85,
+      "maps": {
+        "arabia": [
+          140,
+          0,
+          40
+        ],
+        "highland": [
+          142,
+          0,
+          38
+        ],
+        "black_forest": [
+          129,
+          0,
+          51
+        ],
+        "wetlands": [
+          144,
+          0,
+          36
+        ],
+        "gold_rush": [
+          140,
+          0,
+          40
+        ],
+        "imperial_siege": [
+          140,
+          0,
+          40
+        ]
+      }
+    },
+    "flashfast": {
+      "name": "DeepSeek flash-fast（EP2 存档）",
+      "bt": 1284.7888040890134,
+      "a": 61.814951003446595,
+      "b": 61.814951003446595,
+      "score": 61.814951003446595,
+      "duel": [
+        794,
+        0,
+        286
+      ],
+      "ffa": [
+        0,
+        0,
+        0
+      ],
+      "ffa_rate": 0.0,
+      "forfeits": 0,
+      "skipped": 59,
+      "maps": {
+        "arabia": [
+          131,
+          0,
+          49
+        ],
+        "highland": [
+          127,
+          0,
+          53
+        ],
+        "black_forest": [
+          131,
+          0,
+          49
+        ],
+        "wetlands": [
+          125,
+          0,
+          55
+        ],
+        "gold_rush": [
+          136,
+          0,
+          44
+        ],
+        "imperial_siege": [
+          144,
+          0,
+          36
+        ]
+      }
+    },
+    "kimi32": {
+      "name": "Kimi · Kimi Code · Max（EP2.2，走 OpenCode Go）",
+      "bt": 481.75122025055623,
+      "a": 2.2078571287953292,
+      "b": 2.2078571287953292,
+      "score": 2.2078571287953292,
+      "duel": [
+        117,
+        0,
+        963
+      ],
+      "ffa": [
+        0,
+        0,
+        0
+      ],
+      "ffa_rate": 0.0,
+      "forfeits": 0,
+      "skipped": 91,
+      "maps": {
+        "arabia": [
+          16,
+          0,
+          164
+        ],
+        "highland": [
+          11,
+          0,
+          169
+        ],
+        "black_forest": [
+          24,
+          0,
+          156
+        ],
+        "wetlands": [
+          22,
+          0,
+          158
+        ],
+        "gold_rush": [
+          13,
+          0,
+          167
+        ],
+        "imperial_siege": [
+          31,
+          0,
+          149
+        ]
+      }
+    },
+    "haiku": {
+      "name": "Haiku 5.5",
+      "bt": 1246.8945374147495,
+      "a": 59.002172179114126,
+      "b": 59.002172179114126,
+      "score": 59.002172179114126,
+      "duel": [
+        767,
+        0,
+        313
+      ],
+      "ffa": [
+        0,
+        0,
+        0
+      ],
+      "ffa_rate": 0.0,
+      "forfeits": 0,
+      "skipped": 43,
+      "maps": {
+        "arabia": [
+          142,
+          0,
+          38
+        ],
+        "highland": [
+          124,
+          0,
+          56
+        ],
+        "black_forest": [
+          115,
+          0,
+          65
+        ],
+        "wetlands": [
+          136,
+          0,
+          44
+        ],
+        "gold_rush": [
+          129,
+          0,
+          51
+        ],
+        "imperial_siege": [
+          121,
+          0,
+          59
+        ]
+      }
+    },
+    "luna": {
+      "name": "GPT-6 Luna",
+      "bt": 512.3051650084512,
+      "a": 4.475785666734251,
+      "b": 4.475785666734251,
+      "score": 4.475785666734251,
+      "duel": [
+        138,
+        0,
+        942
+      ],
+      "ffa": [
+        0,
+        0,
+        0
+      ],
+      "ffa_rate": 0.0,
+      "forfeits": 1,
+      "skipped": 84,
+      "maps": {
+        "arabia": [
+          21,
+          0,
+          159
+        ],
+        "highland": [
+          21,
+          0,
+          159
+        ],
+        "black_forest": [
+          0,
+          0,
+          180
+        ],
+        "wetlands": [
+          11,
+          0,
+          169
+        ],
+        "gold_rush": [
+          63,
+          0,
+          117
+        ],
+        "imperial_siege": [
+          22,
+          0,
+          158
+        ]
+      }
+    },
+    "helium": {
+      "name": "Gemini Helium（EP2 存档）",
+      "bt": 1799.2247124966477,
+      "a": 99.99999999999999,
+      "b": 99.99999999999999,
+      "score": 99.99999999999999,
+      "duel": [
+        1055,
+        0,
+        25
+      ],
+      "ffa": [
+        0,
+        0,
+        0
+      ],
+      "ffa_rate": 0.0,
+      "forfeits": 0,
+      "skipped": 33,
+      "maps": {
+        "arabia": [
+          175,
+          0,
+          5
+        ],
+        "highland": [
+          177,
+          0,
+          3
+        ],
+        "black_forest": [
+          177,
+          0,
+          3
+        ],
+        "wetlands": [
+          177,
+          0,
+          3
+        ],
+        "gold_rush": [
+          175,
+          0,
+          5
+        ],
+        "imperial_siege": [
+          174,
+          0,
+          6
+        ]
+      }
+    },
+    "cc_max": {
+      "name": "Kimi · Claude Code · Max",
+      "bt": 894.4220953436711,
+      "a": 32.83919006520999,
+      "b": 32.83919006520999,
+      "score": 32.83919006520999,
+      "duel": [
+        479,
+        0,
+        601
+      ],
+      "ffa": [
+        0,
+        0,
+        0
+      ],
+      "ffa_rate": 0.0,
+      "forfeits": 0,
+      "skipped": 0,
+      "maps": {
+        "arabia": [
+          80,
+          0,
+          100
+        ],
+        "highland": [
+          65,
+          0,
+          115
+        ],
+        "black_forest": [
+          93,
+          0,
+          87
+        ],
+        "wetlands": [
+          83,
+          0,
+          97
+        ],
+        "gold_rush": [
+          63,
+          0,
+          117
+        ],
+        "imperial_siege": [
+          95,
+          0,
+          85
+        ]
+      }
+    },
+    "cc_high": {
+      "name": "Kimi · Claude Code · High",
+      "bt": 1661.7659300555465,
+      "a": 89.79684299494726,
+      "b": 89.79684299494726,
+      "score": 89.79684299494726,
+      "duel": [
+        1008,
+        0,
+        72
+      ],
+      "ffa": [
+        0,
+        0,
+        0
+      ],
+      "ffa_rate": 0.0,
+      "forfeits": 0,
+      "skipped": 0,
+      "maps": {
+        "arabia": [
+          171,
+          0,
+          9
+        ],
+        "highland": [
+          171,
+          0,
+          9
+        ],
+        "black_forest": [
+          165,
+          0,
+          15
+        ],
+        "wetlands": [
+          171,
+          0,
+          9
+        ],
+        "gold_rush": [
+          169,
+          0,
+          11
+        ],
+        "imperial_siege": [
+          161,
+          0,
+          19
+        ]
+      }
+    },
+    "kc_high": {
+      "name": "Kimi · Kimi Code · High",
+      "bt": 452.0065684160486,
+      "a": 0.0,
+      "b": 0.0,
+      "score": 0.0,
+      "duel": [
+        98,
+        0,
+        982
+      ],
+      "ffa": [
+        0,
+        0,
+        0
+      ],
+      "ffa_rate": 0.0,
+      "forfeits": 0,
+      "skipped": 0,
+      "maps": {
+        "arabia": [
+          11,
+          0,
+          169
+        ],
+        "highland": [
+          19,
+          0,
+          161
+        ],
+        "black_forest": [
+          19,
+          0,
+          161
+        ],
+        "wetlands": [
+          10,
+          0,
+          170
+        ],
+        "gold_rush": [
+          11,
+          0,
+          169
+        ],
+        "imperial_siege": [
+          28,
+          0,
+          152
+        ]
+      }
+    }
+  },
+  "versus": {
+    "opencode_official": {
+      "opencode_goat": [
+        50,
+        0,
+        10
+      ],
+      "opencode_go": [
+        3,
+        0,
+        57
+      ],
+      "codex_official": [
+        40,
+        0,
+        20
+      ],
+      "codex_goat": [
+        57,
+        0,
+        3
+      ],
+      "codex_go": [
+        27,
+        0,
+        33
+      ],
+      "claude_official": [
+        27,
+        0,
+        33
+      ],
+      "claude_go": [
+        6,
+        0,
+        54
+      ],
+      "dsh_official": [
+        16,
+        0,
+        44
+      ],
+      "dsh_goat": [
+        54,
+        0,
+        6
+      ],
+      "dsh_go": [
+        3,
+        0,
+        57
+      ],
+      "flashfast": [
+        0,
+        0,
+        60
+      ],
+      "kimi32": [
+        54,
+        0,
+        6
+      ],
+      "haiku": [
+        7,
+        0,
+        53
+      ],
+      "luna": [
+        57,
+        0,
+        3
+      ],
+      "helium": [
+        0,
+        0,
+        60
+      ],
+      "cc_max": [
+        28,
+        0,
+        32
+      ],
+      "cc_high": [
+        0,
+        0,
+        60
+      ],
+      "kc_high": [
+        56,
+        0,
+        4
+      ]
+    },
+    "opencode_goat": {
+      "opencode_official": [
+        10,
+        0,
+        50
+      ],
+      "opencode_go": [
+        0,
+        0,
+        60
+      ],
+      "codex_official": [
+        15,
+        0,
+        45
+      ],
+      "codex_goat": [
+        59,
+        0,
+        1
+      ],
+      "codex_go": [
+        1,
+        0,
+        59
+      ],
+      "claude_official": [
+        14,
+        0,
+        46
+      ],
+      "claude_go": [
+        0,
+        0,
+        60
+      ],
+      "dsh_official": [
+        12,
+        1,
+        47
+      ],
+      "dsh_goat": [
+        52,
+        0,
+        8
+      ],
+      "dsh_go": [
+        0,
+        0,
+        60
+      ],
+      "flashfast": [
+        0,
+        0,
+        60
+      ],
+      "kimi32": [
+        60,
+        0,
+        0
+      ],
+      "haiku": [
+        3,
+        0,
+        57
+      ],
+      "luna": [
+        36,
+        0,
+        24
+      ],
+      "helium": [
+        0,
+        0,
+        60
+      ],
+      "cc_max": [
+        19,
+        0,
+        41
+      ],
+      "cc_high": [
+        0,
+        0,
+        60
+      ],
+      "kc_high": [
+        58,
+        0,
+        2
+      ]
+    },
+    "opencode_go": {
+      "opencode_official": [
+        57,
+        0,
+        3
+      ],
+      "opencode_goat": [
+        60,
+        0,
+        0
+      ],
+      "codex_official": [
+        60,
+        0,
+        0
+      ],
+      "codex_goat": [
+        60,
+        0,
+        0
+      ],
+      "codex_go": [
+        60,
+        0,
+        0
+      ],
+      "claude_official": [
+        57,
+        0,
+        3
+      ],
+      "claude_go": [
+        26,
+        0,
+        34
+      ],
+      "dsh_official": [
+        59,
+        0,
+        1
+      ],
+      "dsh_goat": [
+        60,
+        0,
+        0
+      ],
+      "dsh_go": [
+        47,
+        0,
+        13
+      ],
+      "flashfast": [
+        48,
+        0,
+        12
+      ],
+      "kimi32": [
+        60,
+        0,
+        0
+      ],
+      "haiku": [
+        59,
+        0,
+        1
+      ],
+      "luna": [
+        60,
+        0,
+        0
+      ],
+      "helium": [
+        5,
+        0,
+        55
+      ],
+      "cc_max": [
+        54,
+        0,
+        6
+      ],
+      "cc_high": [
+        10,
+        0,
+        50
+      ],
+      "kc_high": [
+        60,
+        0,
+        0
+      ]
+    },
+    "codex_official": {
+      "opencode_official": [
+        20,
+        0,
+        40
+      ],
+      "opencode_goat": [
+        45,
+        0,
+        15
+      ],
+      "opencode_go": [
+        0,
+        0,
+        60
+      ],
+      "codex_goat": [
+        52,
+        0,
+        8
+      ],
+      "codex_go": [
+        8,
+        0,
+        52
+      ],
+      "claude_official": [
+        32,
+        0,
+        28
+      ],
+      "claude_go": [
+        0,
+        0,
+        60
+      ],
+      "dsh_official": [
+        7,
+        0,
+        53
+      ],
+      "dsh_goat": [
+        45,
+        0,
+        15
+      ],
+      "dsh_go": [
+        2,
+        0,
+        58
+      ],
+      "flashfast": [
+        0,
+        0,
+        60
+      ],
+      "kimi32": [
+        59,
+        0,
+        1
+      ],
+      "haiku": [
+        2,
+        0,
+        58
+      ],
+      "luna": [
+        53,
+        0,
+        7
+      ],
+      "helium": [
+        0,
+        0,
+        60
+      ],
+      "cc_max": [
+        26,
+        0,
+        34
+      ],
+      "cc_high": [
+        0,
+        0,
+        60
+      ],
+      "kc_high": [
+        60,
+        0,
+        0
+      ]
+    },
+    "codex_goat": {
+      "opencode_official": [
+        3,
+        0,
+        57
+      ],
+      "opencode_goat": [
+        1,
+        0,
+        59
+      ],
+      "opencode_go": [
+        0,
+        0,
+        60
+      ],
+      "codex_official": [
+        8,
+        0,
+        52
+      ],
+      "codex_go": [
+        0,
+        0,
+        60
+      ],
+      "claude_official": [
+        13,
+        0,
+        47
+      ],
+      "claude_go": [
+        0,
+        0,
+        60
+      ],
+      "dsh_official": [
+        1,
+        0,
+        59
+      ],
+      "dsh_goat": [
+        41,
+        0,
+        19
+      ],
+      "dsh_go": [
+        2,
+        0,
+        58
+      ],
+      "flashfast": [
+        0,
+        0,
+        60
+      ],
+      "kimi32": [
+        49,
+        0,
+        11
+      ],
+      "haiku": [
+        2,
+        0,
+        58
+      ],
+      "luna": [
+        46,
+        0,
+        14
+      ],
+      "helium": [
+        0,
+        0,
+        60
+      ],
+      "cc_max": [
+        20,
+        0,
+        40
+      ],
+      "cc_high": [
+        0,
+        0,
+        60
+      ],
+      "kc_high": [
+        46,
+        0,
+        14
+      ]
+    },
+    "codex_go": {
+      "opencode_official": [
+        33,
+        0,
+        27
+      ],
+      "opencode_goat": [
+        59,
+        0,
+        1
+      ],
+      "opencode_go": [
+        0,
+        0,
+        60
+      ],
+      "codex_official": [
+        52,
+        0,
+        8
+      ],
+      "codex_goat": [
+        60,
+        0,
+        0
+      ],
+      "claude_official": [
+        53,
+        0,
+        7
+      ],
+      "claude_go": [
+        0,
+        0,
+        60
+      ],
+      "dsh_official": [
+        52,
+        0,
+        8
+      ],
+      "dsh_goat": [
+        59,
+        0,
+        1
+      ],
+      "dsh_go": [
+        3,
+        0,
+        57
+      ],
+      "flashfast": [
+        0,
+        0,
+        60
+      ],
+      "kimi32": [
+        60,
+        0,
+        0
+      ],
+      "haiku": [
+        5,
+        0,
+        55
+      ],
+      "luna": [
+        60,
+        0,
+        0
+      ],
+      "helium": [
+        0,
+        0,
+        60
+      ],
+      "cc_max": [
+        30,
+        0,
+        30
+      ],
+      "cc_high": [
+        0,
+        0,
+        60
+      ],
+      "kc_high": [
+        60,
+        0,
+        0
+      ]
+    },
+    "claude_official": {
+      "opencode_official": [
+        33,
+        0,
+        27
+      ],
+      "opencode_goat": [
+        46,
+        0,
+        14
+      ],
+      "opencode_go": [
+        3,
+        0,
+        57
+      ],
+      "codex_official": [
+        28,
+        0,
+        32
+      ],
+      "codex_goat": [
+        47,
+        0,
+        13
+      ],
+      "codex_go": [
+        7,
+        0,
+        53
+      ],
+      "claude_go": [
+        0,
+        0,
+        60
+      ],
+      "dsh_official": [
+        46,
+        0,
+        14
+      ],
+      "dsh_goat": [
+        23,
+        0,
+        37
+      ],
+      "dsh_go": [
+        4,
+        0,
+        56
+      ],
+      "flashfast": [
+        0,
+        0,
+        60
+      ],
+      "kimi32": [
+        56,
+        0,
+        4
+      ],
+      "haiku": [
+        7,
+        0,
+        53
+      ],
+      "luna": [
+        58,
+        0,
+        2
+      ],
+      "helium": [
+        0,
+        0,
+        60
+      ],
+      "cc_max": [
+        26,
+        0,
+        34
+      ],
+      "cc_high": [
+        1,
+        0,
+        59
+      ],
+      "kc_high": [
+        59,
+        0,
+        1
+      ]
+    },
+    "claude_go": {
+      "opencode_official": [
+        54,
+        0,
+        6
+      ],
+      "opencode_goat": [
+        60,
+        0,
+        0
+      ],
+      "opencode_go": [
+        34,
+        0,
+        26
+      ],
+      "codex_official": [
+        60,
+        0,
+        0
+      ],
+      "codex_goat": [
+        60,
+        0,
+        0
+      ],
+      "codex_go": [
+        60,
+        0,
+        0
+      ],
+      "claude_official": [
+        60,
+        0,
+        0
+      ],
+      "dsh_official": [
+        60,
+        0,
+        0
+      ],
+      "dsh_goat": [
+        60,
+        0,
+        0
+      ],
+      "dsh_go": [
+        32,
+        0,
+        28
+      ],
+      "flashfast": [
+        31,
+        0,
+        29
+      ],
+      "kimi32": [
+        60,
+        0,
+        0
+      ],
+      "haiku": [
+        28,
+        0,
+        32
+      ],
+      "luna": [
+        60,
+        0,
+        0
+      ],
+      "helium": [
+        3,
+        0,
+        57
+      ],
+      "cc_max": [
+        58,
+        0,
+        2
+      ],
+      "cc_high": [
+        7,
+        0,
+        53
+      ],
+      "kc_high": [
+        60,
+        0,
+        0
+      ]
+    },
+    "dsh_official": {
+      "opencode_official": [
+        44,
+        0,
+        16
+      ],
+      "opencode_goat": [
+        47,
+        1,
+        12
+      ],
+      "opencode_go": [
+        1,
+        0,
+        59
+      ],
+      "codex_official": [
+        53,
+        0,
+        7
+      ],
+      "codex_goat": [
+        59,
+        0,
+        1
+      ],
+      "codex_go": [
+        8,
+        0,
+        52
+      ],
+      "claude_official": [
+        14,
+        0,
+        46
+      ],
+      "claude_go": [
+        0,
+        0,
+        60
+      ],
+      "dsh_goat": [
+        56,
+        0,
+        4
+      ],
+      "dsh_go": [
+        2,
+        0,
+        58
+      ],
+      "flashfast": [
+        0,
+        0,
+        60
+      ],
+      "kimi32": [
+        59,
+        0,
+        1
+      ],
+      "haiku": [
+        13,
+        0,
+        47
+      ],
+      "luna": [
+        38,
+        0,
+        22
+      ],
+      "helium": [
+        0,
+        0,
+        60
+      ],
+      "cc_max": [
+        38,
+        0,
+        22
+      ],
+      "cc_high": [
+        0,
+        0,
+        60
+      ],
+      "kc_high": [
+        60,
+        0,
+        0
+      ]
+    },
+    "dsh_goat": {
+      "opencode_official": [
+        6,
+        0,
+        54
+      ],
+      "opencode_goat": [
+        8,
+        0,
+        52
+      ],
+      "opencode_go": [
+        0,
+        0,
+        60
+      ],
+      "codex_official": [
+        15,
+        0,
+        45
+      ],
+      "codex_goat": [
+        19,
+        0,
+        41
+      ],
+      "codex_go": [
+        1,
+        0,
+        59
+      ],
+      "claude_official": [
+        37,
+        0,
+        23
+      ],
+      "claude_go": [
+        0,
+        0,
+        60
+      ],
+      "dsh_official": [
+        4,
+        0,
+        56
+      ],
+      "dsh_go": [
+        0,
+        0,
+        60
+      ],
+      "flashfast": [
+        0,
+        0,
+        60
+      ],
+      "kimi32": [
+        45,
+        0,
+        15
+      ],
+      "haiku": [
+        0,
+        0,
+        60
+      ],
+      "luna": [
+        52,
+        0,
+        8
+      ],
+      "helium": [
+        0,
+        0,
+        60
+      ],
+      "cc_max": [
+        2,
+        0,
+        58
+      ],
+      "cc_high": [
+        0,
+        0,
+        60
+      ],
+      "kc_high": [
+        41,
+        0,
+        19
+      ]
+    },
+    "dsh_go": {
+      "opencode_official": [
+        57,
+        0,
+        3
+      ],
+      "opencode_goat": [
+        60,
+        0,
+        0
+      ],
+      "opencode_go": [
+        13,
+        0,
+        47
+      ],
+      "codex_official": [
+        58,
+        0,
+        2
+      ],
+      "codex_goat": [
+        58,
+        0,
+        2
+      ],
+      "codex_go": [
+        57,
+        0,
+        3
+      ],
+      "claude_official": [
+        56,
+        0,
+        4
+      ],
+      "claude_go": [
+        28,
+        0,
+        32
+      ],
+      "dsh_official": [
+        58,
+        0,
+        2
+      ],
+      "dsh_goat": [
+        60,
+        0,
+        0
+      ],
+      "flashfast": [
+        53,
+        0,
+        7
+      ],
+      "kimi32": [
+        59,
+        0,
+        1
+      ],
+      "haiku": [
+        41,
+        0,
+        19
+      ],
+      "luna": [
+        58,
+        0,
+        2
+      ],
+      "helium": [
+        0,
+        0,
+        60
+      ],
+      "cc_max": [
+        56,
+        0,
+        4
+      ],
+      "cc_high": [
+        3,
+        0,
+        57
+      ],
+      "kc_high": [
+        60,
+        0,
+        0
+      ]
+    },
+    "flashfast": {
+      "opencode_official": [
+        60,
+        0,
+        0
+      ],
+      "opencode_goat": [
+        60,
+        0,
+        0
+      ],
+      "opencode_go": [
+        12,
+        0,
+        48
+      ],
+      "codex_official": [
+        60,
+        0,
+        0
+      ],
+      "codex_goat": [
+        60,
+        0,
+        0
+      ],
+      "codex_go": [
+        60,
+        0,
+        0
+      ],
+      "claude_official": [
+        60,
+        0,
+        0
+      ],
+      "claude_go": [
+        29,
+        0,
+        31
+      ],
+      "dsh_official": [
+        60,
+        0,
+        0
+      ],
+      "dsh_goat": [
+        60,
+        0,
+        0
+      ],
+      "dsh_go": [
+        7,
+        0,
+        53
+      ],
+      "kimi32": [
+        60,
+        0,
+        0
+      ],
+      "haiku": [
+        22,
+        0,
+        38
+      ],
+      "luna": [
+        60,
+        0,
+        0
+      ],
+      "helium": [
+        1,
+        0,
+        59
+      ],
+      "cc_max": [
+        60,
+        0,
+        0
+      ],
+      "cc_high": [
+        3,
+        0,
+        57
+      ],
+      "kc_high": [
+        60,
+        0,
+        0
+      ]
+    },
+    "kimi32": {
+      "opencode_official": [
+        6,
+        0,
+        54
+      ],
+      "opencode_goat": [
+        0,
+        0,
+        60
+      ],
+      "opencode_go": [
+        0,
+        0,
+        60
+      ],
+      "codex_official": [
+        1,
+        0,
+        59
+      ],
+      "codex_goat": [
+        11,
+        0,
+        49
+      ],
+      "codex_go": [
+        0,
+        0,
+        60
+      ],
+      "claude_official": [
+        4,
+        0,
+        56
+      ],
+      "claude_go": [
+        0,
+        0,
+        60
+      ],
+      "dsh_official": [
+        1,
+        0,
+        59
+      ],
+      "dsh_goat": [
+        15,
+        0,
+        45
+      ],
+      "dsh_go": [
+        1,
+        0,
+        59
+      ],
+      "flashfast": [
+        0,
+        0,
+        60
+      ],
+      "haiku": [
+        0,
+        0,
+        60
+      ],
+      "luna": [
+        31,
+        0,
+        29
+      ],
+      "helium": [
+        0,
+        0,
+        60
+      ],
+      "cc_max": [
+        0,
+        0,
+        60
+      ],
+      "cc_high": [
+        0,
+        0,
+        60
+      ],
+      "kc_high": [
+        47,
+        0,
+        13
+      ]
+    },
+    "haiku": {
+      "opencode_official": [
+        53,
+        0,
+        7
+      ],
+      "opencode_goat": [
+        57,
+        0,
+        3
+      ],
+      "opencode_go": [
+        1,
+        0,
+        59
+      ],
+      "codex_official": [
+        58,
+        0,
+        2
+      ],
+      "codex_goat": [
+        58,
+        0,
+        2
+      ],
+      "codex_go": [
+        55,
+        0,
+        5
+      ],
+      "claude_official": [
+        53,
+        0,
+        7
+      ],
+      "claude_go": [
+        32,
+        0,
+        28
+      ],
+      "dsh_official": [
+        47,
+        0,
+        13
+      ],
+      "dsh_goat": [
+        60,
+        0,
+        0
+      ],
+      "dsh_go": [
+        19,
+        0,
+        41
+      ],
+      "flashfast": [
+        38,
+        0,
+        22
+      ],
+      "kimi32": [
+        60,
+        0,
+        0
+      ],
+      "luna": [
+        59,
+        0,
+        1
+      ],
+      "helium": [
+        2,
+        0,
+        58
+      ],
+      "cc_max": [
+        54,
+        0,
+        6
+      ],
+      "cc_high": [
+        2,
+        0,
+        58
+      ],
+      "kc_high": [
+        59,
+        0,
+        1
+      ]
+    },
+    "luna": {
+      "opencode_official": [
+        3,
+        0,
+        57
+      ],
+      "opencode_goat": [
+        24,
+        0,
+        36
+      ],
+      "opencode_go": [
+        0,
+        0,
+        60
+      ],
+      "codex_official": [
+        7,
+        0,
+        53
+      ],
+      "codex_goat": [
+        14,
+        0,
+        46
+      ],
+      "codex_go": [
+        0,
+        0,
+        60
+      ],
+      "claude_official": [
+        2,
+        0,
+        58
+      ],
+      "claude_go": [
+        0,
+        0,
+        60
+      ],
+      "dsh_official": [
+        22,
+        0,
+        38
+      ],
+      "dsh_goat": [
+        8,
+        0,
+        52
+      ],
+      "dsh_go": [
+        2,
+        0,
+        58
+      ],
+      "flashfast": [
+        0,
+        0,
+        60
+      ],
+      "kimi32": [
+        29,
+        0,
+        31
+      ],
+      "haiku": [
+        1,
+        0,
+        59
+      ],
+      "helium": [
+        0,
+        0,
+        60
+      ],
+      "cc_max": [
+        10,
+        0,
+        50
+      ],
+      "cc_high": [
+        0,
+        0,
+        60
+      ],
+      "kc_high": [
+        16,
+        0,
+        44
+      ]
+    },
+    "helium": {
+      "opencode_official": [
+        60,
+        0,
+        0
+      ],
+      "opencode_goat": [
+        60,
+        0,
+        0
+      ],
+      "opencode_go": [
+        55,
+        0,
+        5
+      ],
+      "codex_official": [
+        60,
+        0,
+        0
+      ],
+      "codex_goat": [
+        60,
+        0,
+        0
+      ],
+      "codex_go": [
+        60,
+        0,
+        0
+      ],
+      "claude_official": [
+        60,
+        0,
+        0
+      ],
+      "claude_go": [
+        57,
+        0,
+        3
+      ],
+      "dsh_official": [
+        60,
+        0,
+        0
+      ],
+      "dsh_goat": [
+        60,
+        0,
+        0
+      ],
+      "dsh_go": [
+        60,
+        0,
+        0
+      ],
+      "flashfast": [
+        59,
+        0,
+        1
+      ],
+      "kimi32": [
+        60,
+        0,
+        0
+      ],
+      "haiku": [
+        58,
+        0,
+        2
+      ],
+      "luna": [
+        60,
+        0,
+        0
+      ],
+      "cc_max": [
+        60,
+        0,
+        0
+      ],
+      "cc_high": [
+        46,
+        0,
+        14
+      ],
+      "kc_high": [
+        60,
+        0,
+        0
+      ]
+    },
+    "cc_max": {
+      "opencode_official": [
+        32,
+        0,
+        28
+      ],
+      "opencode_goat": [
+        41,
+        0,
+        19
+      ],
+      "opencode_go": [
+        6,
+        0,
+        54
+      ],
+      "codex_official": [
+        34,
+        0,
+        26
+      ],
+      "codex_goat": [
+        40,
+        0,
+        20
+      ],
+      "codex_go": [
+        30,
+        0,
+        30
+      ],
+      "claude_official": [
+        34,
+        0,
+        26
+      ],
+      "claude_go": [
+        2,
+        0,
+        58
+      ],
+      "dsh_official": [
+        22,
+        0,
+        38
+      ],
+      "dsh_goat": [
+        58,
+        0,
+        2
+      ],
+      "dsh_go": [
+        4,
+        0,
+        56
+      ],
+      "flashfast": [
+        0,
+        0,
+        60
+      ],
+      "kimi32": [
+        60,
+        0,
+        0
+      ],
+      "haiku": [
+        6,
+        0,
+        54
+      ],
+      "luna": [
+        50,
+        0,
+        10
+      ],
+      "helium": [
+        0,
+        0,
+        60
+      ],
+      "cc_high": [
+        0,
+        0,
+        60
+      ],
+      "kc_high": [
+        60,
+        0,
+        0
+      ]
+    },
+    "cc_high": {
+      "opencode_official": [
+        60,
+        0,
+        0
+      ],
+      "opencode_goat": [
+        60,
+        0,
+        0
+      ],
+      "opencode_go": [
+        50,
+        0,
+        10
+      ],
+      "codex_official": [
+        60,
+        0,
+        0
+      ],
+      "codex_goat": [
+        60,
+        0,
+        0
+      ],
+      "codex_go": [
+        60,
+        0,
+        0
+      ],
+      "claude_official": [
+        59,
+        0,
+        1
+      ],
+      "claude_go": [
+        53,
+        0,
+        7
+      ],
+      "dsh_official": [
+        60,
+        0,
+        0
+      ],
+      "dsh_goat": [
+        60,
+        0,
+        0
+      ],
+      "dsh_go": [
+        57,
+        0,
+        3
+      ],
+      "flashfast": [
+        57,
+        0,
+        3
+      ],
+      "kimi32": [
+        60,
+        0,
+        0
+      ],
+      "haiku": [
+        58,
+        0,
+        2
+      ],
+      "luna": [
+        60,
+        0,
+        0
+      ],
+      "helium": [
+        14,
+        0,
+        46
+      ],
+      "cc_max": [
+        60,
+        0,
+        0
+      ],
+      "kc_high": [
+        60,
+        0,
+        0
+      ]
+    },
+    "kc_high": {
+      "opencode_official": [
+        4,
+        0,
+        56
+      ],
+      "opencode_goat": [
+        2,
+        0,
+        58
+      ],
+      "opencode_go": [
+        0,
+        0,
+        60
+      ],
+      "codex_official": [
+        0,
+        0,
+        60
+      ],
+      "codex_goat": [
+        14,
+        0,
+        46
+      ],
+      "codex_go": [
+        0,
+        0,
+        60
+      ],
+      "claude_official": [
+        1,
+        0,
+        59
+      ],
+      "claude_go": [
+        0,
+        0,
+        60
+      ],
+      "dsh_official": [
+        0,
+        0,
+        60
+      ],
+      "dsh_goat": [
+        19,
+        0,
+        41
+      ],
+      "dsh_go": [
+        0,
+        0,
+        60
+      ],
+      "flashfast": [
+        0,
+        0,
+        60
+      ],
+      "kimi32": [
+        13,
+        0,
+        47
+      ],
+      "haiku": [
+        1,
+        0,
+        59
+      ],
+      "luna": [
+        44,
+        0,
+        16
+      ],
+      "helium": [
+        0,
+        0,
+        60
+      ],
+      "cc_max": [
+        0,
+        0,
+        60
+      ],
+      "cc_high": [
+        0,
+        0,
+        60
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+--- kimi32/submission/bot.cpp
++++ kBank/bot.cpp
+@@ -1285,7 +1285,7 @@
+         if (w[k] <= 0.0 || !o.unlocked(k)) continue;
+         if (k == Ballista && have[Ballista] + t_balThisTurn >= 5) continue;
+         int cost = prices[k], wt = weight(k);
+-        if (moneyLeft - cost < floor || wt > popLeft) continue;
++        if (wt > popLeft) continue;
+         if (k == Trebuchet && moneyLeft - cost < floor + 40) continue;
+         double d = (g_cumTrained[k] + 0.5) / w[k];
+         if (d < bestD) { bestD = d; bestK = k; }

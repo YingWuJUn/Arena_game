@@ -1,0 +1,37 @@
+{
+  "seat": "kimi32",
+  "label": "Kimi K3.2 Flash · Kimi Code × OCG",
+  "model": "kimi-k3.2-flash",
+  "provider": "OpenCode Go",
+  "client": "kimi",
+  "route": "go",
+  "effort": "max",
+  "control": false,
+  "attempt": "0042",
+  "reason": "submitted",
+  "source_sha256": "12ba5939fa833c4226ee12d338044fda9a22f38fe24de478cba3c9f6ac0dad96",
+  "wasm_sha256": "42ebdfb23940a39e815b9b1e5d845511c152c160e2001aba52dfdbf162e4078c",
+  "task_sha256": "52b24a7b62f427c360a06cb4760c80271db26275be4d9958cefbff89eca2e198",
+  "submitted_seconds": 4434.4,
+  "save_count": 192,
+  "source_bytes": 147835,
+  "attempts": 42,
+  "valid_practices": 38,
+  "practice_wdl": {
+    "weak": [
+      8,
+      0,
+      0
+    ],
+    "strong": [
+      3,
+      0,
+      25
+    ],
+    "ffa": [
+      1,
+      0,
+      1
+    ]
+  }
+}

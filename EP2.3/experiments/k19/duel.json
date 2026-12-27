@@ -1,0 +1,28 @@
+{
+  "tag": "k19",
+  "seat": "kimi32",
+  "provenance": "existing attempt",
+  "path": "<local>",
+  "hash": "00e554a1405cb8d50578fe868089757ba388c998e2d299e104af72c33db4f3c9",
+  "referee": "058f9c23e9371bf499dc4869c39227554363fa64a10ac23fde1c0f4c41854531",
+  "source": "<local>",
+  "hashes": {
+    "opencode_official": "954d42a2555756f432791d52c6d3a5d7bdc2b304cd1963b0cc2fe5ada3cab242",
+    "opencode_goat": "96547b429945185ba5d8035fcf903e6ceb11d2fc459c397d30a660acfbbf7e63",
+    "opencode_go": "bb88fc8aa379144bbd09a7248c323a5a38925276634f45492f3677620fa89cdc",
+    "codex_official": "cdf5c965a06fb3fcba3d66fbbef614bac97d6166292c56e109b1fea074d6b9b7",
+    "codex_goat": "30c7e8060c9c79d160a2c91d0863ff458d7688c198494907c5e2534e389dc921",
+    "codex_go": "3ee26931a32350caa6bb28f443a4a55c7139c525baaca7f15b506be2d91b877b",
+    "claude_official": "204ad90d3bf5b3ee7190ce97fa50f1369fb9c8dc601d81df8c5ef2247584be49",
+    "claude_go": "7b8ef261315c53aa4e777c92ebd118d026332a81e9f1a8f8c4e43bd6c1a0223f",
+    "dsh_official": "e8bdd9c4757a7d115223fe957f817b9ba296e098d8b45d456992fa2f53cb4764",
+    "dsh_goat": "b3f908d6c70a72ad3977ed0ce3be48041904a7d1c908cb467b566318e130d660",
+    "dsh_go": "6f3cea3b7efd6375ff159df40d8dfae96e5daa8cd6e5efb1f2dbce5b3ac72f27",
+    "flashfast": "c6ad2205866f6709fd85418a8ddc0f1849e4263bbd3aebaba5ff6f535086d014",
+    "kimi32": "00e554a1405cb8d50578fe868089757ba388c998e2d299e104af72c33db4f3c9",
+    "haiku": "cfa5651782c917cd55fa3bc5def6cec040eb3c8e2ffc9db75a562c5e1bbe567c",
+    "luna": "befa3854b30a78df36f820768faba1f536d89732a42e176ce4e6b8f457fe22f0",
+    "helium": "52a3b4917b007c743a2de3bae5c5d91963b4b32e49e19a410236e94419714dd0"
+  },
+  "games": 900
+}

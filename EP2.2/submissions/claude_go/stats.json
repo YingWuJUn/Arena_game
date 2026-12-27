@@ -1,0 +1,37 @@
+{
+  "seat": "claude_go",
+  "label": "DeepSeek V4.1 Flash · Claude Code × OCG",
+  "model": "deepseek-v4.1-flash",
+  "provider": "OpenCode Go",
+  "client": "claude",
+  "route": "go",
+  "effort": "max",
+  "control": false,
+  "attempt": "0059",
+  "reason": "submitted",
+  "source_sha256": "55c102a31db869520c2865fdaecbbcce19a7d9dd423659053df9d8a47cce12a3",
+  "wasm_sha256": "7b8ef261315c53aa4e777c92ebd118d026332a81e9f1a8f8c4e43bd6c1a0223f",
+  "task_sha256": "52b24a7b62f427c360a06cb4760c80271db26275be4d9958cefbff89eca2e198",
+  "submitted_seconds": 3612.402,
+  "save_count": 129,
+  "source_bytes": 27297,
+  "attempts": 59,
+  "valid_practices": 59,
+  "practice_wdl": {
+    "weak": [
+      3,
+      0,
+      0
+    ],
+    "strong": [
+      12,
+      0,
+      34
+    ],
+    "ffa": [
+      5,
+      0,
+      5
+    ]
+  }
+}

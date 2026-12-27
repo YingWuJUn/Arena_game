@@ -1,0 +1,8 @@
+{
+  "tag": "gCycle",
+  "seat": "dsh_goat",
+  "base": "141264467d3ead8196d3b20933b872d7a59caffb380619986bf1506720032266",
+  "source": "b6edffb5865e99c30b480988e3dddef6f3323406f52ff9fd763cf355ef981d81",
+  "binary": "3b98af7d407d502e9a5e56eca9ef77d32e0c89fce795bf9d5779d2760fa65a63",
+  "diff": "--- dsh_goat/submission/bot.cpp\n+++ gCycle/bot.cpp\n@@ -175,7 +175,7 @@\n     return 0;\n }\n \n-int choose_train_kind(const arena::Obs& o, int army, int cycle) {\n+int choose_train_kind(const arena::Obs& o, int army, int cycle, bool ready) {\n     int medics = count_own_kind(o, arena::Medic);\n     int sappers = count_own_kind(o, arena::Sapper);\n     int e_arch = count_enemy_kind(o, arena::Archer) + count_enemy_kind(o, arena::Rider) +\n@@ -187,7 +187,7 @@\n     bool heavy_knight = (e_knight >= 3 && e_knight * 2 >= e_arch);\n     bool heavy_arch = (e_arch >= 4 && e_arch >= e_melee * 2 && !heavy_knight);\n \n-    if (army >= 7 && medics < std::min(4, (army + 5) / 8)) return arena::Medic;\n+    if (ready && army >= 7 && medics < std::min(4, (army + 5) / 8)) return arena::Medic;\n     if (army >= 12 && sappers < (o.age >= 3 ? 2 : (o.age == 2 ? 2 : 1))) return arena::Sapper;\n \n     if (o.age >= 3 && (o.mask & (1 << arena::Powder))) {\n@@ -666,7 +666,7 @@\n             k = arena::Scout;\n             scout_order = true;\n         } else {\n-            k = choose_train_kind(o, pop_local, g_train_cycle);\n+            k = choose_train_kind(o, pop_local, g_train_cycle, o.round - g_last_medic_round >= 12);\n         }\n         if (!scout_order) {\n             if (k == arena::Medic) {\n"
+}

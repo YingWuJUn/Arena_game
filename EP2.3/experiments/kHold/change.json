@@ -1,0 +1,8 @@
+{
+  "tag": "kHold",
+  "seat": "kimi32",
+  "base": "12ba5939fa833c4226ee12d338044fda9a22f38fe24de478cba3c9f6ac0dad96",
+  "source": "4f175182ce27a21ad6aa6cead66407d6f5bb5571d6fb5190af7ae576d458a6bb",
+  "binary": "01d2e4919a981165f341eff3eea4c531cc748e7ce5571a4bf9aacbed63fb3d16",
+  "diff": "--- kimi32/submission/bot.cpp\n+++ kHold/bot.cpp\n@@ -3295,6 +3295,13 @@\n     economyPhase();\n     trainingPhase();\n     microPhase();\n+    for (auto& cmd : c.orders) if (cmd.op == 1) {\n+        for (auto& u : o.units) if (u.id == cmd.a && u.team == o.me &&\n+                (u.kind == Spear || u.kind == Shield)) {\n+            if (enemyNearPos(u.pos, 1)) cmd = {3, u.id, 0, 0};\n+            break;\n+        }\n+    }\n \n     // Snapshot data for next turn diagnostics and memory\n     for (int i = 0; i < 600; ++i) G.orderDest[i] = -1;\n"
+}

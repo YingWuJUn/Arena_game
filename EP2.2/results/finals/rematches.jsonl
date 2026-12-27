@@ -1,0 +1,28 @@
+{"at": "2026-12-24T16:01:07+09:00", "game": "duel-10-12-highland-4-0", "rounds": 424, "forfeit": {}, "free_before": 10355, "free_after": 10306}
+{"at": "2026-12-24T16:01:08+09:00", "game": "duel-10-12-highland-4-1", "rounds": 391, "forfeit": {}, "free_before": 10300, "free_after": 10345}
+{"at": "2026-12-24T16:01:33+09:00", "game": "duel-10-13-black_forest-2-0", "rounds": 683, "forfeit": {}, "free_before": 10414, "free_after": 10538}
+{"at": "2026-12-24T16:01:34+09:00", "game": "duel-10-13-black_forest-2-1", "rounds": 434, "forfeit": {}, "free_before": 10538, "free_after": 10491}
+{"at": "2026-12-24T16:01:53+09:00", "game": "duel-10-13-imperial_siege-2-0", "rounds": 658, "forfeit": {}, "free_before": 10337, "free_after": 10378}
+{"at": "2026-12-24T16:01:55+09:00", "game": "duel-10-13-imperial_siege-2-1", "rounds": 775, "forfeit": {}, "free_before": 10363, "free_after": 10284}
+{"at": "2026-12-24T16:03:01+09:00", "game": "duel-11-12-imperial_siege-1-0", "rounds": 745, "forfeit": {}, "free_before": 9808, "free_after": 10183}
+{"at": "2026-12-24T16:03:01+09:00", "game": "duel-11-12-arabia-3-0", "rounds": 707, "forfeit": {}, "free_before": 10090, "free_after": 10179}
+{"at": "2026-12-24T16:03:02+09:00", "game": "duel-11-12-imperial_siege-1-1", "rounds": 845, "forfeit": {}, "free_before": 10183, "free_after": 10101}
+{"at": "2026-12-24T16:03:03+09:00", "game": "duel-11-12-arabia-3-1", "rounds": 762, "forfeit": {"dsh_go": "unresponsive"}, "free_before": 10179, "free_after": 10141}
+{"at": "2026-12-24T16:03:23+09:00", "game": "duel-11-12-gold_rush-4-0", "rounds": 645, "forfeit": {}, "free_before": 10244, "free_after": 10267}
+{"at": "2026-12-24T16:03:25+09:00", "game": "duel-11-12-gold_rush-4-1", "rounds": 924, "forfeit": {}, "free_before": 10267, "free_after": 10288}
+{"at": "2026-12-24T16:03:49+09:00", "game": "duel-11-13-gold_rush-1-0", "rounds": 683, "forfeit": {}, "free_before": 10345, "free_after": 10363}
+{"at": "2026-12-24T16:03:50+09:00", "game": "duel-11-13-gold_rush-1-1", "rounds": 555, "forfeit": {}, "free_before": 10363, "free_after": 10366}
+{"at": "2026-12-24T16:03:57+09:00", "game": "duel-11-14-gold_rush-3-0", "rounds": 729, "forfeit": {}, "free_before": 10339, "free_after": 10326}
+{"at": "2026-12-24T16:03:58+09:00", "game": "duel-11-14-gold_rush-3-1", "rounds": 470, "forfeit": {}, "free_before": 10326, "free_after": 10317}
+{"at": "2026-12-24T16:04:30+09:00", "game": "duel-11-14-imperial_siege-2-0", "rounds": 317, "forfeit": {}, "free_before": 10211, "free_after": 10294}
+{"at": "2026-12-24T16:04:32+09:00", "game": "duel-11-14-imperial_siege-2-1", "rounds": 773, "forfeit": {}, "free_before": 10294, "free_after": 10005}
+{"at": "2026-12-24T16:04:42+09:00", "game": "duel-11-15-highland-1-0", "rounds": 639, "forfeit": {}, "free_before": 10049, "free_after": 9693}
+{"at": "2026-12-24T16:04:44+09:00", "game": "duel-11-15-highland-1-1", "rounds": 709, "forfeit": {}, "free_before": 9693, "free_after": 9584}
+{"at": "2026-12-24T16:04:48+09:00", "game": "duel-11-15-highland-4-0", "rounds": 383, "forfeit": {"luna": "unresponsive"}, "free_before": 9424, "free_after": 9392}
+{"at": "2026-12-24T16:04:49+09:00", "game": "duel-11-15-highland-4-1", "rounds": 451, "forfeit": {"dsh_go": "unresponsive"}, "free_before": 9392, "free_after": 9717}
+{"at": "2026-12-24T16:04:56+09:00", "game": "duel-11-15-black_forest-2-0", "rounds": 853, "forfeit": {}, "free_before": 10647, "free_after": 10852}
+{"at": "2026-12-24T16:04:58+09:00", "game": "duel-11-15-black_forest-2-1", "rounds": 809, "forfeit": {}, "free_before": 10852, "free_after": 11053}
+{"at": "2026-12-24T16:06:09+09:00", "game": "duel-12-15-highland-1-0", "rounds": 421, "forfeit": {}, "free_before": 10393, "free_after": 10430}
+{"at": "2026-12-24T16:06:10+09:00", "game": "duel-12-15-highland-1-1", "rounds": 397, "forfeit": {}, "free_before": 10430, "free_after": 10453}
+{"at": "2026-12-24T16:06:29+09:00", "game": "duel-12-16-black_forest-2-0", "rounds": 313, "forfeit": {}, "free_before": 9797, "free_after": 10007}
+{"at": "2026-12-24T16:06:30+09:00", "game": "duel-12-16-black_forest-2-1", "rounds": 576, "forfeit": {}, "free_before": 10007, "free_after": 10630}
